@@ -1,0 +1,86 @@
+{
+  "record": "Re-check of the overlap between the V3-R1 training files and the golden test",
+  "checked_on": "2026-11-29",
+  "why": "The training and validation files are not in the repository, so the zero-overlap result of the training run was only a recorded figure. The files were rebuilt from the corpus and checked again, against the V3-R1 file the run used and against the V3-R2 file the results are reported on.",
+  "environment": {
+    "machine": "Google Colab runtime",
+    "python": "3.13.18"
+  },
+  "code_commit": "66d26070ba6b98ca3356e39914282bfc72326c76",
+  "code_commit_note": "The commit the training run was made from (docs/MODEL_CARD.md). In src/, only a docstring of data_prep.py and one line of evaluate.py differ from it at the time of this record.",
+  "commands": [
+    "python scripts/download_corpus.py",
+    "python -m src.data_prep --golden <golden file> --corpus-csv data/raw/multidialectal_travel_corpus.csv --corpus-limit 8000 --synthetic-n 2000 --seed 13 --out <folder>",
+    "python scripts/check_training_overlap.py --golden <golden file> --files <folder>/train.jsonl <folder>/val.jsonl"
+  ],
+  "corpus_file": {
+    "name": "multidialectal_travel_corpus.csv",
+    "source": "https://doi.org/10.5281/zenodo.17776617",
+    "bytes": 18375663,
+    "md5": "67eea3fcb2c7671963afff33787f8dd8",
+    "sha256": "ceab0017eb85bdf4b7435ed59cdce5f2718a41e59d675f32ca4338e12e6aacc8",
+    "rows": 50010
+  },
+  "rebuild": {
+    "against_v3_r1": {
+      "golden_sha256": "e1dbff1b7a8045dc061a622b1233d2ccee8ef4b5901202a2f6391e9c906ef8e6",
+      "train_sha256": "067e225812ccaf2ece1797fcb23f10e27e1d679d85255009813f6751b52d37e8",
+      "val_sha256": "ca1fc28d10b7199624bb4d0838fd8ebc92d44bc98f346d5b4f45bd34dfe4844f",
+      "train_rows": 8613,
+      "val_rows": 957,
+      "removed_for_golden_overlap": 107,
+      "removed_for_shared_fact": 0,
+      "overlap_remaining_after_filter": 0
+    },
+    "against_v3_r2": {
+      "golden_sha256": "415f40b7e754b006709d13c92a7f1b2eabbacdb03f7cf3e1dec3f40d12f26e76",
+      "train_sha256": "067e225812ccaf2ece1797fcb23f10e27e1d679d85255009813f6751b52d37e8",
+      "val_sha256": "ca1fc28d10b7199624bb4d0838fd8ebc92d44bc98f346d5b4f45bd34dfe4844f",
+      "train_rows": 8613,
+      "val_rows": 957,
+      "removed_for_golden_overlap": 107,
+      "removed_for_shared_fact": 0,
+      "overlap_remaining_after_filter": 0
+    },
+    "recorded_in": "review/v3_r1_preparation_summary.json",
+    "corpus_file_equals_the_recorded_digest": true,
+    "train_and_val_equal_the_recorded_digests": true,
+    "same_two_files_against_both_golden_versions": true
+  },
+  "second_check": {
+    "script": "scripts/check_training_overlap.py",
+    "script_sha256": "83d5501bb16337b8b5a94b46bb286446837d1ed4064061345d77578bd1e953e5",
+    "what_it_does": "Runs the project filter (GoldenIndex) on the written rows, and a check that shares no code with it: its own normalisation, exact copies and containment (each also with all spaces removed), and character 5-gram similarity against the source and reference of every golden row.",
+    "rows_checked": 9570,
+    "thresholds": {
+      "near_duplicate": 0.8,
+      "shared_content": 0.6,
+      "min_contained_chars": 12
+    },
+    "against_v3_r2": {
+      "golden_sha256": "415f40b7e754b006709d13c92a7f1b2eabbacdb03f7cf3e1dec3f40d12f26e76",
+      "project_filter_hits": 0,
+      "rows_flagged": {
+        "exact": 0,
+        "contained": 0,
+        "near_duplicate": 0,
+        "shared_content": 0
+      },
+      "max_jaccard": 0.381,
+      "max_coverage": 0.593
+    },
+    "against_v3_r1": {
+      "golden_sha256": "e1dbff1b7a8045dc061a622b1233d2ccee8ef4b5901202a2f6391e9c906ef8e6",
+      "project_filter_hits": 0,
+      "rows_flagged": {
+        "exact": 0,
+        "contained": 0,
+        "near_duplicate": 0,
+        "shared_content": 0
+      },
+      "max_jaccard": 0.381,
+      "max_coverage": 0.593
+    }
+  },
+  "limits": "String-based: it does not show that no training sentence means the same as a golden one. The rebuilt files were not kept and are not redistributed; the record holds digests and counts only."
+}

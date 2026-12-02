@@ -1,0 +1,195 @@
+{
+  "recorded_utc": "2026-11-29T00:16:47+00:00",
+  "benchmark": {
+    "file": "data/golden_v3_r2.jsonl",
+    "sha256": "415f40b7e754b006709d13c92a7f1b2eabbacdb03f7cf3e1dec3f40d12f26e76",
+    "commit": "f9715a6eaca7f6ba12b082ee1f4b58d17161a33d 2026-11-27T02:31:00+03:00"
+  },
+  "previous": {
+    "file": "data/golden_v3_r1_candidate.jsonl",
+    "sha256": "e1dbff1b7a8045dc061a622b1233d2ccee8ef4b5901202a2f6391e9c906ef8e6",
+    "read_from_commit": "bb4b3e358969bceae47fc6369d8a46c31115abaa"
+  },
+  "what_the_code_reads": {
+    "the models and the pipeline": [
+      "source",
+      "must_keep"
+    ],
+    "automatic checks, missing-detail rule, training-overlap filter": [
+      "source",
+      "reference",
+      "must_keep",
+      "missing"
+    ],
+    "rating keys and key-fact statistics only": [
+      "key_facts"
+    ]
+  },
+  "comparison": {
+    "rows": 100,
+    "same_ids_in_same_order": true,
+    "rows_identical_by_field": {
+      "confirmed_by": 100,
+      "control": 100,
+      "drafted_by": 0,
+      "key_facts": 4,
+      "missing": 100,
+      "must_keep": 100,
+      "notes": 100,
+      "reference": 100,
+      "reviewed_by": 100,
+      "source": 100,
+      "topic": 100
+    },
+    "fields_only_in_v3_r1": [
+      "drafted_by"
+    ],
+    "fields_that_differ": [
+      "key_facts"
+    ],
+    "key_fact_labels": 335,
+    "rows_with_reworded_labels": 96,
+    "labels_reworded": 274,
+    "label_count_per_row_unchanged": true,
+    "content_digests": {
+      "read_by_systems": {
+        "fields": [
+          "source",
+          "must_keep"
+        ],
+        "v3_r1": "7a8f1679b5beb59e77397842c0b0e73beab31ae61e5404feff68c28ab513551e",
+        "v3_r2": "7a8f1679b5beb59e77397842c0b0e73beab31ae61e5404feff68c28ab513551e"
+      },
+      "read_by_checks": {
+        "fields": [
+          "source",
+          "reference",
+          "must_keep",
+          "missing"
+        ],
+        "v3_r1": "3587ae68ea2eabbc48867555257b29f2a20e1a6c1435f78124b9e71119b77cca",
+        "v3_r2": "3587ae68ea2eabbc48867555257b29f2a20e1a6c1435f78124b9e71119b77cca"
+      }
+    }
+  },
+  "predictions": {
+    "made_with_golden_sha256": "e1dbff1b7a8045dc061a622b1233d2ccee8ef4b5901202a2f6391e9c906ef8e6",
+    "run_created_utc": "2026-11-25T22:37:15+00:00",
+    "clients": {
+      "baseline": "ollama:travel-v3-r1-base+fewshot",
+      "tuned": "ollama:travel-v3-r1-lora",
+      "full": "ollama:travel-v3-r1-lora+pipeline"
+    },
+    "sha256": {
+      "baseline": "36d5092ba1fdf8ad6674d52873ac4093103d596914aaefc0e85ecb7dc668e20c",
+      "tuned": "91adf0eadc99035cdfc3375230609e2930d558ebbd126f226f7dac78df9ab752",
+      "full": "de1d4d533d8d2f1600b70bdb1eb100625f5881b564c0148ce156370dc14bc4fe"
+    },
+    "equal_to_digests_recorded_by_the_run": true,
+    "edited": false,
+    "why_they_hold_for_v3_r2": "The systems read only the fields listed above, and those are identical in both files."
+  },
+  "rating_keys": {
+    "rated_texts": 206,
+    "distinct_v3_r2_keys": 206,
+    "keys_unchanged": 8
+  },
+  "ratings": {
+    "source_sheet": "judgments_2026-11-28.csv",
+    "source_sheet_sha256": "ad5d674fc33ac59b45da73cf71b2e427032ec4d2e39b32d2ba4736143be15a7e",
+    "rows": 206,
+    "status": "carried over by key and fact number; provisional until re-checked under the V3-R2 labels and settled",
+    "complete": false,
+    "recheck_rows": {
+      "1 a marked fact was reworded": 63,
+      "2 a fact is marked, another label was reworded": 17,
+      "3 labels reworded, no fact marked": 118
+    },
+    "rechecked_by_rater": {
+      "a": 0,
+      "b": 0,
+      "needed": 198
+    },
+    "rows_without_a_reworded_label": 8,
+    "open_rows": {
+      "verdicts": 16,
+      "lost_fact_marks": 37,
+      "rewrites": 51
+    },
+    "rows_with_an_empty_rating_cell": 0,
+    "word_list_decisions_open": 1,
+    "final_cells_filled": 0
+  },
+  "against_v3_r1_scores": {
+    "automatic_scoring_without_ratings": {
+      "scores_and_rows_identical": {
+        "baseline": true,
+        "tuned": true,
+        "full": true
+      },
+      "missing_detail_check_identical": true,
+      "guessing_table_identical": true
+    },
+    "scores_and_rows_identical": {
+      "baseline": true,
+      "tuned": true,
+      "full": true
+    },
+    "transitions_identical": true,
+    "checker_table_identical": true,
+    "missing_detail_check_identical": true,
+    "deployed_identical": true,
+    "label_statistics_that_changed": {
+      "baseline": {
+        "lost_checker_reads": {
+          "v3_r1": 5,
+          "v3_r2": 7
+        },
+        "lost_outside_checker": {
+          "v3_r1": 18,
+          "v3_r2": 16
+        },
+        "lost_although_found_automatically": {
+          "v3_r1": 1,
+          "v3_r2": 2
+        },
+        "not_found_automatically": {
+          "v3_r1": 86,
+          "v3_r2": 120
+        }
+      },
+      "tuned": {
+        "lost_checker_reads": {
+          "v3_r1": 3,
+          "v3_r2": 4
+        },
+        "lost_outside_checker": {
+          "v3_r1": 24,
+          "v3_r2": 23
+        },
+        "lost_although_found_automatically": {
+          "v3_r1": 3,
+          "v3_r2": 2
+        },
+        "not_found_automatically": {
+          "v3_r1": 82,
+          "v3_r2": 100
+        }
+      },
+      "full": {
+        "lost_checker_reads": {
+          "v3_r1": 2,
+          "v3_r2": 3
+        },
+        "lost_outside_checker": {
+          "v3_r1": 20,
+          "v3_r2": 19
+        },
+        "not_found_automatically": {
+          "v3_r1": 68,
+          "v3_r2": 84
+        }
+      }
+    }
+  }
+}

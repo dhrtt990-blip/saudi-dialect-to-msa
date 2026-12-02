@@ -1,0 +1,124 @@
+{
+  "what": "How the prompt of the untuned baseline was chosen: the figures of the diagnostic of 25 November 2026 and where its files are. Counts only; no message and no model output.",
+  "read_on": "2026-11-30",
+  "read_from": {
+    "hub_repository": "saudi-dialect/d2m-qwen3-1.7b-lora",
+    "hub_revision": "61a9f22ed71089e5d5cd55084e4f0078e057d146",
+    "access": "The repository is public with access on request. The files were read through a member's signed-in session.",
+    "files": {
+      "run_2026-11-25/diagnostics/baseline_prompt_diagnostic.json": {
+        "bytes": 1112,
+        "sha256": "7c41afe1452199a39c1977bdb18ad3b6e23bb7a499930af113274f273baa3f3a"
+      },
+      "run_2026-11-25/diagnostics/baseline_copy_diagnostic.json": {
+        "bytes": 584,
+        "sha256": "567d5a26a96ed90a162168cf2613c24acf03e8be0257ac849f47373a181e9d58"
+      },
+      "run_2026-11-25/diagnostics/scores_prompt_c.json": {
+        "bytes": 62002,
+        "sha256": "c1f819f64bc4b7f65ba07ec9ca84df7613dad265cbd3b8138b50b03002bdda02"
+      },
+      "run_2026-11-25/results/metrics.json": {
+        "bytes": 218451,
+        "sha256": "4abeecf46dace67add0864c99f14e4c96fb765d2f5afa5551dbafc7867d3a5f7"
+      }
+    }
+  },
+  "order_of_events": [
+    "First evaluation of the first run on the historical golden test v2.2: the untuned model passes 23 of 100.",
+    "Four formats are compared on 100 pairs of that run's validation file; variant C passes most.",
+    "Variant C on v2.2: 71 of 100, recorded as that run's baseline in results/public_summary.json (\"Corrected after initial evaluation, selected on validation data\")."
+  ],
+  "validation_comparison": {
+    "model": "d2m-qwen3-base (untuned, q8_0) through Ollama",
+    "sample": 100,
+    "sample_by_source": {
+      "corpus": 84,
+      "synthetic": 16
+    },
+    "sample_from": "data/processed/val.jsonl, pairs whose MSA side differs from the dialect side, shuffled with seed 13",
+    "sample_file_belongs_to": "the first training run of 25 November 2026; the V3-R1 run later wrote its own files to the same path",
+    "variants": {
+      "A": {
+        "name_in_the_file": "A. as in the evaluation (instruction as system prompt, 4 worked examples)",
+        "returned_unchanged": 86,
+        "fact_difference": 1,
+        "dialect_word_left": 39,
+        "passes_automatic_checks": 6,
+        "chrf_mean": 0.593
+      },
+      "B": {
+        "name_in_the_file": "B. the request inside the user turn, no examples",
+        "returned_unchanged": 22,
+        "fact_difference": 2,
+        "dialect_word_left": 25,
+        "passes_automatic_checks": 54,
+        "chrf_mean": 0.491
+      },
+      "C": {
+        "name_in_the_file": "C. the request inside the user turn, 3 worked examples",
+        "returned_unchanged": 14,
+        "fact_difference": 1,
+        "dialect_word_left": 3,
+        "passes_automatic_checks": 82,
+        "chrf_mean": 0.6256
+      },
+      "D": {
+        "name_in_the_file": "D. English system prompt, 3 worked examples",
+        "returned_unchanged": 25,
+        "fact_difference": 1,
+        "dialect_word_left": 7,
+        "passes_automatic_checks": 68,
+        "chrf_mean": 0.6332
+      }
+    },
+    "names_note": "\"The evaluation\" in these names is the first run's evaluation on the historical golden test v2.2.",
+    "copy_diagnostic_returned_unchanged": {
+      "worked examples as in the evaluation": 86,
+      "without the example whose answer is its input": 82,
+      "instruction only, no examples": 99
+    }
+  },
+  "chosen": "C",
+  "historical_golden_v2_2": {
+    "n": 100,
+    "automatic_passes_first_format": 23,
+    "automatic_passes_variant_c": 71,
+    "note": "Untuned model on the historical golden test v2.2, automatic checks only. 23 is the baseline in the first run's results file. 71 is the run with variant C; results/public_summary.json records it as that run's baseline, and its own scores file calls itself a diagnostic. v2.2 is not the V3-R2 benchmark."
+  },
+  "in_the_code": {
+    "file": "src/prompts.py",
+    "git_blob": "3a3e23ea644ca25492c96a3355490e8241abade5",
+    "last_changed": "commit 2cc24de, 2026-11-25 18:10:14 +0300; the same blob at the training commit 66d2607",
+    "baseline_system_prompt_sha256": "f975e78dcc5acc9f86c2d1c5e4bd533aad04b64238117f04daf1d03dba3efb88",
+    "baseline_request_sha256": "9b5e4113ed3df87b96444552354f01be815c1f41c744f3682b08b338d9bc3c55",
+    "same_text_as_variant_c": "The system line and the request of variant C, as stored in scores_prompt_c.json, have these two digests, and every user turn of variant C starts with the request.",
+    "worked_examples": {
+      "pairs_in_file": 5,
+      "used_by_the_baseline": 4
+    }
+  },
+  "worked_examples_against_v3_r2": {
+    "checked_on": "2026-11-30",
+    "golden_sha256": "415f40b7e754b006709d13c92a7f1b2eabbacdb03f7cf3e1dec3f40d12f26e76",
+    "checked_with": "scripts/check_training_overlap.py, the five pairs written as rows",
+    "project_filter_hits": 0,
+    "second_check_rows_flagged": 0,
+    "max_jaccard": 0.154,
+    "max_coverage": 0.315,
+    "thresholds": {
+      "near_duplicate": 0.8,
+      "shared_content": 0.6
+    }
+  },
+  "result_on_v3_r2": {
+    "automatic_passes": 82,
+    "of": 100,
+    "source": "results/public_v3_r2_summary.json"
+  },
+  "limits": [
+    "The four variants were compared in the setting of the first run: its validation file and three earlier worked examples that are not travel-desk messages. The V3-R1 run keeps the system line and the request of variant C and uses four travel-desk examples. Those examples were not put through the four-way comparison.",
+    "The diagnostic figures come from the first run's own files. They were read on the date above and not recomputed.",
+    "src/prompts.py names docs/TRAINING_RUN_2026-11-25.md for this choice. That file is not in this repository on any branch. The files listed here are the record."
+  ]
+}
