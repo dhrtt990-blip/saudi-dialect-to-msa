@@ -1,5 +1,10 @@
 # Saudi Dialect to Modern Standard Arabic (MSA) Rewriter
 
+**3 December 2026 — final adjudicated scores.** The frozen V3-R2 evaluation is complete. On 100 inputs, baseline / tuned / full correctness is 33 / 44 / 44. T1 and T2 missed their targets; T3 and T4 met theirs. Both sets completed 198 required rechecks and all 33 disagreements were settled. The earlier calibration notes below are historical. [Final score record](results/v3_r2_final_scores.json).
+
+**Calibration checkpoint — 2 December 2026.** The team leader approved nine technical fact-mark revisions (Abdulrahman 4/86, Musaad 5/94) after reviewing the method against Yasser's 112 earlier judgments. This is a leader-authorized calibration of existing ratings, not a new independent blind rating or a new personal review by Musaad. The original apply tool accepted all 180 targeted re-check cells; exactly nine marks across seven outputs changed, and all 112 Yasser marks, verdicts, sources and actual outputs were preserved. Set A 94/198, set B 198/198; Mohammed's 104 re-checks remain. Current disagreements: 16 verdicts, 21 fact marks, zero overlap (37 distinct outputs), plus t100 and exact-output confirmation t096. These are post-calibration counts, not independent inter-rater agreement or final system scores. See [calibration approval record](review/v3_r2_calibration_approval_2026-12-02.json).
+
+
 ## CURRENT TEAM WORK — Travel agency V3-R2 (FROZEN_ACTIVE)
 
 **Use only the frozen V3-R2 benchmark for new evaluation.** [Start here](docs/START_TRAVEL_V3_R2.md) and [current notebook](notebooks/train_qwen3_lora_colab.ipynb). [Active dataset](data/golden_v3_r2.jsonl), SHA-256 `415f40b7e754b006709d13c92a7f1b2eabbacdb03f7cf3e1dec3f40d12f26e76`, freeze commit `31b8de5d38e5c44bc7eb7fcc92ea0b59d06cae71`. Team approval and final leader authorization are recorded. Earlier datasets and results are historical; old benchmark files are removed from the current branch and retained in the [immutable historical snapshot](https://github.com/dhrtt990-blip/saudi-dialect-to-msa/tree/bb4b3e358969bceae47fc6369d8a46c31115abaa). Do not transfer scores or judgments without verification. Run the preflight and verify data isolation before any training or final evaluation.
@@ -116,7 +121,7 @@ Taken from the commit history, the golden-test review tables, the rating sheets 
 
 Who presents which part is in [docs/PRESENTATION_PLAN.md](docs/PRESENTATION_PLAN.md).
 
-## Human evaluation status (28 November 2026)
+## Human evaluation — historical checkpoint (28 November 2026)
 
 Two rounds are recorded for the 206 distinct V3-R1 rewrites. Round 1 (26 November): 78.6% verdict agreement (162 of 206), Cohen's kappa 0.659, 82.0% on identifying missing facts, below the 0.80 gate. Set A labels were assigned directly by the team members listed above. Set B labels began from AI-suggested labels that team members then reviewed and edited; set B is therefore not an independent human rater. Round 2 (28 November): both sheets were saved again with revised verdicts, and agreement between the revised sheets is 92.2% (190 of 206), kappa 0.864. Round 2 followed the first comparison, so round 1 is the figure to quote; both rounds measure agreement between the two label sets, not between two independent human raters.
 
@@ -124,12 +129,12 @@ Still open: 16 verdicts and 37 lost-fact marks, 51 rewrites in all. Scores, targ
 
 ## Course submission
 
-The team's deadline is **21 November 2026**. A public repository does not itself prove submission to Blackboard.
+The official final submission deadline is **14 December 2026, 11:59 PM** (one team submission through Blackboard by the group leader). Submit a PDF report (25 marks), a recorded screen-and-voice video (10 marks), the GitHub URL (3 marks), and the Hugging Face model URL with model card (2 marks). Follow the detailed video table's 5–8 minute limit, which also satisfies the announcement's 5–10 minute range. The last commit before the deadline is the one marked. A public repository does not itself prove submission. See [final submission checklist](docs/FINAL_SUBMISSION_CHECKLIST.md).
 
 ## Historical status — 25 November 2026
 
 The historical V2.2 evaluation has recorded automatic pass counts (71 baseline, 85 tuned, 85 full pipeline out of 100) in [results/public_summary.json](results/public_summary.json). These are not human semantic accuracy. The travel-agency V3 benchmark was separately team-reviewed on 25 November; see [V3 approval](docs/GOLDEN_V3_TEAM_APPROVAL.md) and [manifest](GOLDEN_V3_RELEASE_MANIFEST.json). V2.2 remains frozen and is not replaced. This paragraph is a historical status snapshot; later V3-R1 execution and rating records are documented above. Licensing and final V3-R2 assessment remain pending. On 25 November 2026, the team leader reported that the supervising instructor had reviewed the complete presented results and approved the project. This is a leader-reported approval, not a directly supplied instructor record. It does not establish approval of a specific V3 file hash or results of experiments not yet performed. Earlier text in this README describing planned work reflects the pre-training snapshot.
 
-## Current closure status — 28 November 2026
+## Closure status and latest progress
 
-See [closure checklist](docs/V3_R2_CLOSURE_STATUS.md). Use the frozen dataset commit `31b8de5d38e5c44bc7eb7fcc92ea0b59d06cae71`, activation commit `bb4b3e358969bceae47fc6369d8a46c31115abaa` and cleanup commit `07340b20f29f58470b6da49357c35317906b0e9a` for exact version references.
+See [closure checklist](docs/V3_R2_CLOSURE_STATUS.md) and [2 December progress record](review/v3_r2_group_b_approval_2026-12-02.json). Use the frozen dataset commit `31b8de5d38e5c44bc7eb7fcc92ea0b59d06cae71`, activation commit `bb4b3e358969bceae47fc6369d8a46c31115abaa` and cleanup commit `07340b20f29f58470b6da49357c35317906b0e9a` for exact version references.

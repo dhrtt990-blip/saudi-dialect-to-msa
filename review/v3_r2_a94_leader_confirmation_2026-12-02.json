@@ -1,0 +1,35 @@
+{
+  "date": "2026-12-02",
+  "status": "leader_confirmed_revision_of_set_a_94",
+  "approval_basis": "Team leader explicitly confirms revised five marks on behalf of assigned reviewer. Earlier human review reported by leader; revised marks are technical suggestions accepted by leader, not a new personal review by Musaad or independent blind rating.",
+  "supersedes": "review/v3_r2_musaad_approval_2026-12-02.json",
+  "rechecked": {
+    "a": 94,
+    "b": 198,
+    "a_pending": 104,
+    "needed_per_set": 198
+  },
+  "open": {
+    "verdict_disagreements": 16,
+    "lost_fact_disagreements": 27,
+    "overlap": 0,
+    "distinct_rewrites": 43,
+    "word_list_decision": "t100",
+    "exact_output_confirmation": "t096"
+  },
+  "verification": {
+    "rated_outputs": 206,
+    "changed_rows": 5,
+    "other_rows_unchanged": 201,
+    "all_b_preserved": true,
+    "zero_final_decisions": true,
+    "tool": "human_eval_v3_r2.py apply"
+  },
+  "private_evidence_sha256": {
+    "V3_R2_A_Musaad_final_review_2026-12-02.xlsx": "a41063f49d9826be1aefbb0fa19f6faef5e00dced7139a5d55ef631dd7a99224",
+    "V3_R2_judgments_B_and_Musaad_applied_2026-12-02.csv": "11373329658e95479b2b43103cb31e34349da4d4b18b8e70366cc28135edc31b",
+    "V3_R2_A_Musaad_94_leader_confirmed_answers.csv": "0e1bbf2edce003e2a1eb2715bf402cb0b93ec2ce018674e9da3bb91df7a10431",
+    "V3_R2_judgments_B_and_A94_leader_confirmed_2026-12-02.csv": "7c791b8bb94e36c750d1d586dd9a85b5431fc1dd19850a759e4d7bdb5528076e"
+  },
+  "publication": "Aggregate record only; private workbooks and per-output judgments are not published."
+}

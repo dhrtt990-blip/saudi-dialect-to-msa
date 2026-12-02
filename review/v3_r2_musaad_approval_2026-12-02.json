@@ -1,0 +1,40 @@
+{
+  "date": "2026-12-02",
+  "status": "group_a_musaad_recheck_human_approved_reported_by_team_leader",
+  "approval_basis": "Team leader attests Musaad reviewed, checked and approved the initially suggested answers under his supervision. This is a human-approved assisted review, not a new independent blind rating.",
+  "benchmark": "V3-R2",
+  "golden_sha256": "415f40b7e754b006709d13c92a7f1b2eabbacdb03f7cf3e1dec3f40d12f26e76",
+  "rechecked": {
+    "a": 94,
+    "a_musaad": 94,
+    "a_mohammed_pending": 104,
+    "b": 198,
+    "needed_per_set": 198
+  },
+  "rated_outputs": 206,
+  "open": {
+    "verdict_disagreements": 16,
+    "lost_fact_disagreements": 25,
+    "overlap": 0,
+    "distinct_rewrites": 41,
+    "word_list_decision": "t100",
+    "exact_output_verdict_confirmation": "t096"
+  },
+  "verification": {
+    "original_rows_matched": 94,
+    "unchanged_other_rows": 112,
+    "group_b_answers_preserved": 198,
+    "final_cells_filled": 0,
+    "scope": "Applied with original team apply tool. No final adjudication or system scoring performed."
+  },
+  "private_evidence_sha256": {
+    "V3_R2_A_Musaad_94_J_completed.xlsx": "f183ec16fdaa2f23e3dd03ef62452c7818fc436143dcc9565707e5cc638fdad8",
+    "V3_R2_judgments_B_applied_2026-12-02.csv": "82a629f1d46f0d6413ae1c9a0170f858134a975093fb5a6f1aae933b8e5f3f66",
+    "V3_R2_A_Musaad_94_approved_answers.csv": "fa371b02d1f7546f55aa8aa87ad90d4ddf2e17c190355f3819392dfa5528e811",
+    "V3_R2_judgments_B_and_Musaad_applied_2026-12-02.csv": "11373329658e95479b2b43103cb31e34349da4d4b18b8e70366cc28135edc31b",
+    "V3_R2_A_Mohammed_104_pending.csv": "4ea01b1ae86b5a44d45e7c9f3e2b2860d3e03f8a37316d64f0b2ec6de5113c0c",
+    "V3_R2_A_Musaad_94_approved_2026-12-02.xlsx": "107310bbd781ceb3eefffb1e1157fe987bbce084a24474f2738eb9dc4959aab0",
+    "V3_R2_A_Mohammed_104_pending.xlsx": "341431e016cd7009d4deb56228e316a37b11e2af3a5c86c497929206475346b0"
+  },
+  "publication": "Only the progress record and digests are public; private workbooks and outputs are not uploaded."
+}

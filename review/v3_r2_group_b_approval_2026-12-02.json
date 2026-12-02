@@ -1,0 +1,36 @@
+{
+  "date": "2026-12-02",
+  "benchmark": "V3-R2",
+  "golden_sha256": "415f40b7e754b006709d13c92a7f1b2eabbacdb03f7cf3e1dec3f40d12f26e76",
+  "status": "group_b_human_approved_recheck_complete_final_evaluation_pending",
+  "approval_basis": "Participant-reported human review, checking and approval of initial suggestions. The review was suggestion-assisted, not a fully independent blind assessment.",
+  "rechecked": {
+    "needed_per_set": 198,
+    "a_accepted": 0,
+    "b": 198,
+    "b_yasser": 112,
+    "b_abdulrahman": 86
+  },
+  "verification": {
+    "unique_judgment_keys": 206,
+    "group_b_workbook_answers_matching_applied_sheet": 198,
+    "yasser_answers_matching_original_csv": 112,
+    "abdulrahman_answers_matching_approved_csv": 86,
+    "final_cells_filled": 0
+  },
+  "open": {
+    "verdict_disagreements": 16,
+    "lost_fact_disagreements": 37,
+    "overlap": 1,
+    "distinct_rewrites": 52,
+    "word_list_decision": "t100",
+    "exact_output_verdict_confirmation": "t096"
+  },
+  "private_evidence_sha256": {
+    "V3_R2_B_review_human_approved_2026-12-02.xlsx": "326e2e2bc73d8c277264f86f65f6090befff2d3e4c903e246ac5eb25394dae68",
+    "V3_R2_B_Abdulrahman_approved_answers.csv": "b782fa1463870c6271a77f88e3ac90a02e3a2834c30203e0edae4adade284bb7",
+    "V3_R2_judgments_B_applied_2026-12-02.csv": "82a629f1d46f0d6413ae1c9a0170f858134a975093fb5a6f1aae933b8e5f3f66"
+  },
+  "publication": "Only progress and digests are public; workbooks, answers and output texts remain in the private team evidence.",
+  "metrics": "No system metrics recomputed at this checkpoint. Preserve prior aggregate and linkage as the dated carried-over provisional snapshot until joint adjudication."
+}

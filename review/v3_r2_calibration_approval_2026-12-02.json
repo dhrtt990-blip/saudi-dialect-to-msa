@@ -1,0 +1,55 @@
+{
+  "date": "2026-12-02",
+  "status": "team_leader_authorized_technical_calibration",
+  "approval_basis": "Team leader explicitly authorized nine technical revisions based on Yasser's 112 earlier judgments; not an independent blind rating or new personal review by Musaad.",
+  "supersedes": "review/v3_r2_a94_leader_confirmation_2026-12-02.json",
+  "reference_count": 112,
+  "member_counts": {
+    "Abdulrahman": {
+      "reviewed": 86,
+      "changed": 4,
+      "kept": 82,
+      "no_lost_facts": 59
+    },
+    "Musaad": {
+      "reviewed": 94,
+      "changed": 5,
+      "kept": 89,
+      "no_lost_facts": 64
+    }
+  },
+  "rechecked": {
+    "a": 94,
+    "b": 198,
+    "pending_a": 104,
+    "required_per_set": 198
+  },
+  "verification": {
+    "rated_outputs": 206,
+    "changed_fact_marks": 9,
+    "changed_unique_outputs": 7,
+    "yasser_marks_unchanged": 112,
+    "other_fields_preserved": true,
+    "final_decisions_empty": true,
+    "tool": "human_eval_v3_r2.py apply"
+  },
+  "open": {
+    "verdict_disagreements": 16,
+    "lost_fact_disagreements": 21,
+    "overlap": 0,
+    "distinct_rewrites": 37,
+    "word_list_decision": "t100",
+    "exact_output_confirmation": "t096"
+  },
+  "private_evidence_sha256": {
+    "V3_R2_Yasser_Method_Calibration_Audit_2026-12-02.xlsx": "4ac74a0394f6c0219cbaf81acb4edc875a795c4c4a1d86463b3192c6ae1d78b8",
+    "V3_R2_judgments_B_and_A94_leader_confirmed_2026-12-02.csv": "7c791b8bb94e36c750d1d586dd9a85b5431fc1dd19850a759e4d7bdb5528076e",
+    "V3_R2_B_Abdulrahman_final_calibrated_2026-12-02.csv": "7ff64993d9007dc0212ffb7bd480c5437e8a70af838b62f3016b4804bb59b4b1",
+    "V3_R2_B_Abdulrahman_final_calibrated_2026-12-02.xlsx": "49ae28e90ca8a03031a9f5274822c56dd5502009aba3a60550a362579517d10f",
+    "V3_R2_A_Musaad_final_calibrated_2026-12-02.csv": "a0c1e45ae94ed14a5f36beb53ca7ae0e8d6cd593842a4dbb8a61054c32850217",
+    "V3_R2_A_Musaad_final_calibrated_2026-12-02.xlsx": "77ec0bd06e1e4609e5e4c9e5de5c9aa690da669175e2d71e467d0ba4e0c791ec",
+    "V3_R2_judgments_calibrated_2026-12-02.csv": "4c6bb70de6bd421219c143c389bed32f94c9ceeec55b0323e2ef12c5bdecdaf1"
+  },
+  "publication": "Aggregate approval and hashes only; detailed judgments and workbooks remain private.",
+  "no_final_scoring": true
+}

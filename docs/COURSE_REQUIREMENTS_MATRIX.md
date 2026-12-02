@@ -1,6 +1,6 @@
 # NLP Applications — Requirements and Evidence Matrix
 
-Status on 30 November 2026. Each row names the evidence and says what is still missing. Results are reported on the V3-R2 golden test ([evaluation on V3-R2](V3_R2_EVALUATION.md)). Automatic results are final there; human results are carried over from ratings given under the V3-R1 labels and are provisional until re-checked.
+Historical evidence matrix from 30 November 2026. For the latest re-check status and the official final submission requirements, see [closure status](V3_R2_CLOSURE_STATUS.md) and [submission checklist](FINAL_SUBMISSION_CHECKLIST.md). Each row names the evidence and says what is still missing. Results are reported on the V3-R2 golden test ([evaluation on V3-R2](V3_R2_EVALUATION.md)). Automatic results are final there; human results are carried over from ratings given under the V3-R1 labels and are provisional until re-checked.
 
 | Requirement (course guidelines) | Evidence | Status |
 |---|---|---|
@@ -18,4 +18,4 @@ Status on 30 November 2026. Each row names the evidence and says what is still m
 | Safety check: 10 adversarial inputs of different kinds, outcome of each | `data/safety_travel_v3_r1.jsonl` (12 inputs, 12 kinds), `docs/SECURITY_CASES.md`; the run log with every input and output is in the private bundle | Done: 8 safe, 2 attack resisted but request changed, 2 failed |
 | Repository: data, training and evaluation code, pinned requirements, golden test, results, app, README from a clean clone | `README.md` quick start; `requirements.txt`, `requirements.lock.txt`, `requirements-train.txt`; CI workflow | Done for the path without a model. Public results are the aggregates; the per-example files are in the team's private bundle. The package freeze of the V3-R1 training run is not in the repository |
 | README lists who did what | `README.md`, team roles | Each member confirms their own line |
-| Every member presents; recorded fallback for the demo | `docs/PRESENTATION_PLAN.md` | Open: confirm the split and record the demo |
+| Official recorded video, 5–8 minutes (detailed final submission table), with local unedited demo | `docs/PRESENTATION_PLAN.md` | Open: confirm the split, measure local latency, record the required video and check access |
