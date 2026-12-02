@@ -1,5 +1,7 @@
 # Saudi Dialect to Modern Standard Arabic (MSA) Rewriter
 
+**3 December 2026 — final adjudicated scores.** The frozen V3-R2 evaluation is complete. On 100 inputs, baseline / tuned / full correctness is 33 / 44 / 44. T1 and T2 missed their targets; T3 and T4 met theirs. Both sets completed 198 required rechecks and all 33 disagreements were settled. The earlier calibration notes below are historical. [Final score record](results/v3_r2_final_scores.json).
+
 **Calibration checkpoint — 2 December 2026.** The team leader approved nine technical fact-mark revisions (Abdulrahman 4/86, Musaad 5/94) after reviewing the method against Yasser's 112 earlier judgments. This is a leader-authorized calibration of existing ratings, not a new independent blind rating or a new personal review by Musaad. The original apply tool accepted all 180 targeted re-check cells; exactly nine marks across seven outputs changed, and all 112 Yasser marks, verdicts, sources and actual outputs were preserved. Set A 94/198, set B 198/198; Mohammed's 104 re-checks remain. Current disagreements: 16 verdicts, 21 fact marks, zero overlap (37 distinct outputs), plus t100 and exact-output confirmation t096. These are post-calibration counts, not independent inter-rater agreement or final system scores. See [calibration approval record](review/v3_r2_calibration_approval_2026-12-02.json).
 
 
