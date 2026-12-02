@@ -1,4 +1,6 @@
-# V3-R2 closure checklist — 29 November 2026
+# V3-R2 closure checklist — updated 2 December 2026
+
+**Progress update — 2 December 2026.** Set B has completed its V3-R2 key-fact re-check (198/198: Yasser 112, Abdulrahman 86). Abdulrahman reported reviewing, checking and approving his proposed answers; initial suggestions were reviewed by the participants, so this is human-approved review, not a new fully independent blind rating. The private applied judgment sheet preserves 206 keys. Set A has 0/198 accepted re-checks at this checkpoint. Before joint adjudication there are 16 verdict disagreements and 37 lost-fact disagreements, with one overlap (52 distinct rewrites), plus the open t100 word-list decision. The t096 verdict on the exact run output still needs confirmation. These are progress counts, not recalculated system scores. The 28 November tables and linked aggregate remain their historical provisional snapshot until both sets and joint adjudication are complete. See the [dated approval record](../review/v3_r2_group_b_approval_2026-12-02.json).
 
 ## Version and evidence
 
@@ -14,7 +16,7 @@
 |---|---|---|
 | V3-R2 data freeze | Complete | Recorded digest and commit |
 | Historical aggregate evidence | Integrated | Exact source commit, preserved records |
-| Human evaluation | Ratings carried to V3-R2 keys (206 of 206) and marked provisional: 198 rated rewrites to re-check under the V3-R2 wording, 51 unsettled on the 28 November sheets ([evaluation on V3-R2](V3_R2_EVALUATION.md), [rounds](HUMAN_EVAL_V3_R1.md)) | Blind re-check by each rater set, then `final` and `facts_lost_final`; the first-round sheet of set A if the first-round sheets are to be scored; one sentence on how round 2 was carried out |
+| Human evaluation | Set B re-check complete (198/198); set A accepted re-checks 0/198. At the B-only checkpoint: 52 unsettled rewrites and one open word-list decision; system scores remain provisional. | Complete set A re-check, confirm t096, regenerate the joint adjudication sheet, settle `final` and `facts_lost_final` and t100, then run the team's `apply` and `relink` commands. |
 | T1–T3 | On the carried-over ratings: T1 not met and open, T2 not met, T3 within its limits ([error analysis](ERROR_ANALYSIS_V3_R2.md)). Listed as pending in the V3-R2 aggregate | Re-check and settle, then score the V3-R2 sheet without changing the targets |
 | T4 | Met on V3-R2: 32/40 exact, 1/60 needless, recomputed on the V3-R2 file | — |
 | 12 safety cases | Per-case outcomes documented from the run log ([safety cases](SECURITY_CASES.md)) | The team confirms each reading |

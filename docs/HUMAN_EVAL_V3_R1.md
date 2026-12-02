@@ -1,5 +1,7 @@
 # Human evaluation — V3-R1 outputs (26 November 2026)
 
+**Progress update — 2 December 2026.** Set B has completed its V3-R2 key-fact re-check (198/198: Yasser 112, Abdulrahman 86). Abdulrahman reported reviewing, checking and approving his proposed answers; initial suggestions were reviewed by the participants, so this is human-approved review, not a new fully independent blind rating. The private applied judgment sheet preserves 206 keys. Set A has 0/198 accepted re-checks at this checkpoint. Before joint adjudication there are 16 verdict disagreements and 37 lost-fact disagreements, with one overlap (52 distinct rewrites), plus the open t100 word-list decision. The t096 verdict on the exact run output still needs confirmation. These are progress counts, not recalculated system scores. The 28 November tables and linked aggregate remain their historical provisional snapshot until both sets and joint adjudication are complete. See the [dated approval record](../review/v3_r2_group_b_approval_2026-12-02.json).
+
 **Benchmark note (27 November 2026):** the active frozen benchmark is now **V3-R2** (`data/golden_v3_r2.jsonl`, SHA-256 `415f40b7e754b006709d13c92a7f1b2eabbacdb03f7cf3e1dec3f40d12f26e76`, 100 records, 335 labelled key facts). The ratings below cover **V3-R1 outputs** against the historical V3-R1 benchmark. They must not be transferred to V3-R2 without verification; re-mapping and review of the ratings against V3-R2 is pending.
 
 ## What was rated

@@ -1,5 +1,7 @@
 # Saudi Dialect to Modern Standard Arabic (MSA) Rewriter
 
+**Progress update — 2 December 2026.** Set B has completed its V3-R2 key-fact re-check (198/198: Yasser 112, Abdulrahman 86). Abdulrahman reported reviewing, checking and approving his proposed answers; initial suggestions were reviewed by the participants, so this is human-approved review, not a new fully independent blind rating. The private applied judgment sheet preserves 206 keys. Set A has 0/198 accepted re-checks at this checkpoint. Before joint adjudication there are 16 verdict disagreements and 37 lost-fact disagreements, with one overlap (52 distinct rewrites), plus the open t100 word-list decision. The t096 verdict on the exact run output still needs confirmation. These are progress counts, not recalculated system scores. The 28 November tables and linked aggregate remain their historical provisional snapshot until both sets and joint adjudication are complete. See the [dated approval record](review/v3_r2_group_b_approval_2026-12-02.json).
+
 ## CURRENT TEAM WORK — Travel agency V3-R2 (FROZEN_ACTIVE)
 
 **Use only the frozen V3-R2 benchmark for new evaluation.** [Start here](docs/START_TRAVEL_V3_R2.md) and [current notebook](notebooks/train_qwen3_lora_colab.ipynb). [Active dataset](data/golden_v3_r2.jsonl), SHA-256 `415f40b7e754b006709d13c92a7f1b2eabbacdb03f7cf3e1dec3f40d12f26e76`, freeze commit `31b8de5d38e5c44bc7eb7fcc92ea0b59d06cae71`. Team approval and final leader authorization are recorded. Earlier datasets and results are historical; old benchmark files are removed from the current branch and retained in the [immutable historical snapshot](https://github.com/dhrtt990-blip/saudi-dialect-to-msa/tree/bb4b3e358969bceae47fc6369d8a46c31115abaa). Do not transfer scores or judgments without verification. Run the preflight and verify data isolation before any training or final evaluation.
@@ -116,7 +118,7 @@ Taken from the commit history, the golden-test review tables, the rating sheets 
 
 Who presents which part is in [docs/PRESENTATION_PLAN.md](docs/PRESENTATION_PLAN.md).
 
-## Human evaluation status (28 November 2026)
+## Human evaluation — historical checkpoint (28 November 2026)
 
 Two rounds are recorded for the 206 distinct V3-R1 rewrites. Round 1 (26 November): 78.6% verdict agreement (162 of 206), Cohen's kappa 0.659, 82.0% on identifying missing facts, below the 0.80 gate. Set A labels were assigned directly by the team members listed above. Set B labels began from AI-suggested labels that team members then reviewed and edited; set B is therefore not an independent human rater. Round 2 (28 November): both sheets were saved again with revised verdicts, and agreement between the revised sheets is 92.2% (190 of 206), kappa 0.864. Round 2 followed the first comparison, so round 1 is the figure to quote; both rounds measure agreement between the two label sets, not between two independent human raters.
 
@@ -130,6 +132,6 @@ The team's deadline is **21 November 2026**. A public repository does not itself
 
 The historical V2.2 evaluation has recorded automatic pass counts (71 baseline, 85 tuned, 85 full pipeline out of 100) in [results/public_summary.json](results/public_summary.json). These are not human semantic accuracy. The travel-agency V3 benchmark was separately team-reviewed on 25 November; see [V3 approval](docs/GOLDEN_V3_TEAM_APPROVAL.md) and [manifest](GOLDEN_V3_RELEASE_MANIFEST.json). V2.2 remains frozen and is not replaced. This paragraph is a historical status snapshot; later V3-R1 execution and rating records are documented above. Licensing and final V3-R2 assessment remain pending. On 25 November 2026, the team leader reported that the supervising instructor had reviewed the complete presented results and approved the project. This is a leader-reported approval, not a directly supplied instructor record. It does not establish approval of a specific V3 file hash or results of experiments not yet performed. Earlier text in this README describing planned work reflects the pre-training snapshot.
 
-## Current closure status — 28 November 2026
+## Closure status and latest progress
 
-See [closure checklist](docs/V3_R2_CLOSURE_STATUS.md). Use the frozen dataset commit `31b8de5d38e5c44bc7eb7fcc92ea0b59d06cae71`, activation commit `bb4b3e358969bceae47fc6369d8a46c31115abaa` and cleanup commit `07340b20f29f58470b6da49357c35317906b0e9a` for exact version references.
+See [closure checklist](docs/V3_R2_CLOSURE_STATUS.md) and [2 December progress record](review/v3_r2_group_b_approval_2026-12-02.json). Use the frozen dataset commit `31b8de5d38e5c44bc7eb7fcc92ea0b59d06cae71`, activation commit `bb4b3e358969bceae47fc6369d8a46c31115abaa` and cleanup commit `07340b20f29f58470b6da49357c35317906b0e9a` for exact version references.
