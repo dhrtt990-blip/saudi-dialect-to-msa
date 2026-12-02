@@ -1,5 +1,7 @@
 # Final submission checklist — 2 December 2026
 
+**Revised checkpoint — 2 December 2026.** The team leader confirmed the revised five fact-loss marks on behalf of the assigned reviewer (Musaad's 94-row allocation). The earlier human review remains recorded; the five revisions are technical suggestions accepted by the leader, not a new personal review by Musaad or a new independent blind assessment. The original team apply tool accepted all 94 cells, changed exactly five fact-loss marks and preserved the other 201 rated outputs and all set B judgments. Set A 94/198, set B 198/198; 104 Mohammed re-checks remain. Current open counts: 16 verdict disagreements, 27 fact-mark disagreements, no overlap (43 distinct outputs), plus t100 and exact-output confirmation t096. No final adjudication or system scoring has been performed. See [revised approval record](../review/v3_r2_a94_leader_confirmation_2026-12-02.json).
+
 Source: NLP Course Project: Final Submission Guidelines, two pages, and the instructor's Blackboard announcement supplied by the team leader. The official deadline is 14 December 2026 at 11:59 PM; one submission per team through Blackboard by the group leader. The detailed video table specifies 5–8 minutes, which satisfies the announcement's 5–10 minute window.
 
 | Deliverable | Marks | Acceptance |
