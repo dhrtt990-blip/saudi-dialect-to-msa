@@ -1,6 +1,6 @@
 # V3-R2 closure checklist — updated 2 December 2026
 
-**Revised checkpoint — 2 December 2026.** The team leader confirmed the revised five fact-loss marks on behalf of the assigned reviewer (Musaad's 94-row allocation). The earlier human review remains recorded; the five revisions are technical suggestions accepted by the leader, not a new personal review by Musaad or a new independent blind assessment. The original team apply tool accepted all 94 cells, changed exactly five fact-loss marks and preserved the other 201 rated outputs and all set B judgments. Set A 94/198, set B 198/198; 104 Mohammed re-checks remain. Current open counts: 16 verdict disagreements, 27 fact-mark disagreements, no overlap (43 distinct outputs), plus t100 and exact-output confirmation t096. No final adjudication or system scoring has been performed. See [revised approval record](../review/v3_r2_a94_leader_confirmation_2026-12-02.json).
+**Calibration checkpoint — 2 December 2026.** The team leader approved nine technical fact-mark revisions (Abdulrahman 4/86, Musaad 5/94) after reviewing the method against Yasser's 112 earlier judgments. This is a leader-authorized calibration of existing ratings, not a new independent blind rating or a new personal review by Musaad. The original apply tool accepted all 180 targeted re-check cells; exactly nine marks across seven outputs changed, and all 112 Yasser marks, verdicts, sources and actual outputs were preserved. Set A 94/198, set B 198/198; Mohammed's 104 re-checks remain. Current disagreements: 16 verdicts, 21 fact marks, zero overlap (37 distinct outputs), plus t100 and exact-output confirmation t096. These are post-calibration counts, not independent inter-rater agreement or final system scores. See [calibration approval record](../review/v3_r2_calibration_approval_2026-12-02.json).
 
 
 ## Version and evidence
@@ -17,7 +17,7 @@
 |---|---|---|
 | V3-R2 data freeze | Complete | Recorded digest and commit |
 | Historical aggregate evidence | Integrated | Exact source commit, preserved records |
-| Human evaluation | Set B complete (198/198); set A accepted 94/198, all of Musaad's assigned re-checks. At the revised checkpoint 43 distinct unsettled rewrites plus one word-list decision; system scores remain provisional. | Mohammed's 104 re-checks; confirm t096, regenerate the joint adjudication sheet, settle `final` and `facts_lost_final` and t100, then run the team's `apply` and `relink` commands. |
+| Human evaluation | Set B complete (198/198); set A accepted 94/198, all of Musaad's assigned re-checks. At the calibration checkpoint 37 distinct unsettled rewrites plus one word-list decision; system scores remain provisional. | Mohammed's 104 re-checks; confirm t096, regenerate the joint adjudication sheet, settle `final` and `facts_lost_final` and t100, then run the team's `apply` and `relink` commands. |
 | T1–T3 | On the carried-over ratings: T1 not met and open, T2 not met, T3 within its limits ([error analysis](ERROR_ANALYSIS_V3_R2.md)). Listed as pending in the V3-R2 aggregate | Re-check and settle, then score the V3-R2 sheet without changing the targets |
 | T4 | Met on V3-R2: 32/40 exact, 1/60 needless, recomputed on the V3-R2 file | — |
 | 12 safety cases | Per-case outcomes documented from the run log ([safety cases](SECURITY_CASES.md)) | The team confirms each reading |
