@@ -1,8 +1,10 @@
 # Saudi Dialect to Modern Standard Arabic (MSA) Rewriter
 
-**3 December 2026 — final adjudicated scores.** The frozen V3-R2 evaluation is complete. On 100 inputs, baseline / tuned / full correctness is 33 / 44 / 44. T1 and T2 missed their targets; T3 and T4 met theirs. Both sets completed 198 required rechecks and all 33 disagreements were settled. The earlier calibration notes below are historical. [Final score record](results/v3_r2_final_scores.json).
+**Evidence status — 3 December 2026.** PR #11 reports completed re-checks (198/198 per set) and zero open disputes. Its published aggregate is internally consistent, but the final private rating sheet, Mohammed's 104-row workbook, adjudication decisions, and the scoring log have not yet been received for independent reproduction. Treat the scores as team-reported adjudicated results pending this evidence check; do not present them as independently verified. See [evidence audit](docs/V3_R2_FINAL_EVIDENCE_AUDIT.md) and [published scores](results/v3_r2_final_scores.json).
 
-**Calibration checkpoint — 2 December 2026.** The team leader approved nine technical fact-mark revisions (Abdulrahman 4/86, Musaad 5/94) after reviewing the method against Yasser's 112 earlier judgments. This is a leader-authorized calibration of existing ratings, not a new independent blind rating or a new personal review by Musaad. The original apply tool accepted all 180 targeted re-check cells; exactly nine marks across seven outputs changed, and all 112 Yasser marks, verdicts, sources and actual outputs were preserved. Set A 94/198, set B 198/198; Mohammed's 104 re-checks remain. Current disagreements: 16 verdicts, 21 fact marks, zero overlap (37 distinct outputs), plus t100 and exact-output confirmation t096. These are post-calibration counts, not independent inter-rater agreement or final system scores. See [calibration approval record](review/v3_r2_calibration_approval_2026-12-02.json).
+**3 December 2026 — team-reported adjudicated scores.** PR #11 publishes the 33 / 44 / 44 comparison. The aggregate check passed; row-level reproduction and approval records remain outstanding. Historical calibration notes below are not the current status.
+
+**Historical calibration checkpoint — 2 December 2026.** The team leader approved nine technical fact-mark revisions (Abdulrahman 4/86, Musaad 5/94) after reviewing the method against Yasser's 112 earlier judgments. This is a leader-authorized calibration of existing ratings, not a new independent blind rating or a new personal review by Musaad. The original apply tool accepted all 180 targeted re-check cells; exactly nine marks across seven outputs changed, and all 112 Yasser marks, verdicts, sources and actual outputs were preserved. Set A 94/198, set B 198/198; Mohammed's 104 re-checks remain. Current disagreements: 16 verdicts, 21 fact marks, zero overlap (37 distinct outputs), plus t100 and exact-output confirmation t096. These are post-calibration counts, not independent inter-rater agreement or final system scores. See [calibration approval record](review/v3_r2_calibration_approval_2026-12-02.json).
 
 
 ## CURRENT TEAM WORK — Travel agency V3-R2 (FROZEN_ACTIVE)
@@ -62,31 +64,22 @@ Step 2 is the team's recorded procedure from `scripts/make_modelfile.py`. It nee
 
 ## Results on the V3-R2 golden test
 
-All numbers are reported on the **V3-R2 golden test** (`data/golden_v3_r2.jsonl`, 100 messages). Its messages, references and protected facts are those of V3-R1, which was committed in `51127bd` 23 minutes before training started; V3-R2 rewords 274 of the 335 key-fact labels the raters use, and that was done after the outputs existed. Each system was run once, on 26 November 2026, and the prediction files are unchanged. [Evaluation on V3-R2](docs/V3_R2_EVALUATION.md) has the proof.
+All three systems used the same 100 messages. The sources, references and protected facts were frozen before training in V3-R1; V3-R2 reworded 274 fact labels after the outputs existed. The recorded prediction digests are unchanged. See [evaluation history](docs/V3_R2_EVALUATION.md).
 
-The automatic column is final for V3-R2, apart from one open word-list decision on `t100` that can raise the untuned count to 83. The human column is carried over from the two rating sheets of the second round (28 November), given under the V3-R1 labels: it is provisional until the raters re-check the 198 rated rewrites whose labels were reworded and settle the open rows. A rewrite with an open rater disagreement counts as not correct, so on these sheets the counts can only rise, to at most 39, 50 and 50 (40 for the untuned model if the team also overrules the word list on `t100`).
+| System | Released / 100 | Automatic passes / 100 | Reported human-correct / 100 |
+|---|---:|---:|---:|
+| Untuned + full prompt | 100 | 82 | 33 |
+| LoRA alone | 100 | 88 | 44 |
+| Full pipeline | 90 | 89 | 44 |
 
-| System | Released | Passed the automatic checks (final) | Correct by both raters (carried over) |
-|---|---|---|---|
-| Untuned Qwen3-1.7B + full prompt with worked examples | 100 | 82 | 33 |
-| LoRA-tuned model alone | 100 | 88 | 41 |
-| Tuned model inside the checking pipeline | 90 | 89 | 41 |
-
-- The untuned baseline has its own prompt format: a one-line system prompt, the request in every user turn and four worked examples. The team chose it on 25 November on 100 validation pairs of the first run, where the untuned model passed the automatic checks on 82 pairs in this format (with three earlier examples) and on 6 in the first format, with the instruction as system prompt. That 82 is not the 82 of the table above, and the travel-desk examples were not compared again ([how it was chosen](docs/V3_R2_EVALUATION.md#3-automatic-results-on-v3-r2), [record](review/baseline_prompt_choice.json)).
-- From untuned to tuned, 21 messages went from wrong to right and 13 from right to wrong (sign test p = 0.23). 51 rated rewrites still have an open disagreement, so this can move.
-- The pipeline withheld 10 rewrites: 7 rightly, 1 needlessly, 2 unsettled. It released at least 38 rewrites in which both raters found the meaning changed (25 of them with every mark settled).
-- Agreement between the two label sets was 78.6% (kappa 0.659) in the first round, the figure to quote, and 92.2% (kappa 0.864) in the second, after the verdicts were revised. Set B began from AI-suggested labels, so neither figure is agreement between two independent human raters.
-
-**Targets.** They are the team's own, recorded before the three systems were evaluated (recovered unchanged from the team's plan; T4, a rule check, had already been scored, so the record is not a new preregistration); [what each one means, why T1 and T2 are not met and what can still change](docs/V3_R2_EVALUATION.md#5-targets-on-v3-r2).
-
-| Target | Outcome on V3-R2 |
+| Target | Outcome reported in PR #11 |
 |---|---|
-| T1: at least 10 more correct rewrites after fine-tuning, sign test p < 0.05 | **Not met** on the present ratings: +8, p = 0.23. Provisional |
-| T2: at most 3 released rewrites with an error | **Not met**: at least 38 of 90 |
-| T3: at most 15 withheld, at most 5 of them without need | Met: 10 withheld, at most 2 of them without need on the present ratings |
-| T4: missing details asked for exactly in at least 80% of cases, needless questions in at most 10% | Met, final: 32 of 40 and 1 of 60 |
+| T1 | Not met: +11 correct, 21 improved and 10 regressed, exact two-sided p = 0.07075554598122835 (threshold < 0.05) |
+| T2 | Not met: 40 problematic releases of 90 (limit 3) |
+| T3 | Met: 10 withheld, 1 needless (limits 15 and 5) |
+| T4 | Met: 32/40 exact missing-detail requests, 1/60 needless |
 
-Details: [evaluation on V3-R2](docs/V3_R2_EVALUATION.md), [error analysis](docs/ERROR_ANALYSIS_V3_R2.md), [human evaluation](docs/HUMAN_EVAL_V3_R1.md), [safety cases](docs/SECURITY_CASES.md), [requirements and evidence](docs/COURSE_REQUIREMENTS_MATRIX.md).
+Automatic passes do not establish semantic correctness. The original first-round verdict agreement was 78.6% (kappa 0.659); set B began with suggestions and later reviews were not independent. The revised aggregate reports 190/206 verdict agreement and 189/206 fact-mark agreement; these are pre-adjudication marks in a revised sheet, not an independent validation study. The baseline prompt-choice result on 100 earlier validation pairs is a separate experiment. See [evidence audit](docs/V3_R2_FINAL_EVIDENCE_AUDIT.md), [published score record](results/v3_r2_final_scores.json), and [historical error analysis](docs/ERROR_ANALYSIS_V3_R2.md).
 
 ## Historical Golden Test — team-approved v2.2 (20 November 2026)
 

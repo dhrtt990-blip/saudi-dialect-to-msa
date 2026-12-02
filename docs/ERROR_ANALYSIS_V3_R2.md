@@ -1,5 +1,7 @@
 # Error analysis — V3-R2 golden test
 
+**Evidence status — 3 December 2026.** PR #11 reports completed re-checks (198/198 per set) and zero open disputes. Its published aggregate is internally consistent, but the final private rating sheet, Mohammed's 104-row workbook, adjudication decisions, and the scoring log have not yet been received for independent reproduction. Treat the scores as team-reported adjudicated results pending this evidence check; do not present them as independently verified. See [evidence audit](V3_R2_FINAL_EVIDENCE_AUDIT.md) and [published scores](../results/v3_r2_final_scores.json).
+
 Every number on this page is measured on the **V3-R2 golden test** (100 messages, 335 labelled key facts, 40 messages that lack a needed detail; SHA-256 `415f40b7e754b006709d13c92a7f1b2eabbacdb03f7cf3e1dec3f40d12f26e76`). Its messages, references and protected facts are those of V3-R1, which was frozen in commit `51127bd` before the training run; V3-R2 rewords 274 of the 335 key-fact labels, and that was done after the outputs existed. [Evaluation on V3-R2](V3_R2_EVALUATION.md) gives the proof and the limits of this link.
 
 The three systems were run once, on 26 November 2026, and their prediction files are unchanged (digests in [`results/public_v3_r2_summary.json`](../results/public_v3_r2_summary.json)). Two kinds of number follow:
@@ -9,7 +11,16 @@ The three systems were run once, on 26 November 2026, and their prediction files
 
 The per-example report with the actual texts, three examples per error type taken in golden-test order and not picked by hand, is `results/v3_r2/report.md`. It is kept in the team's private bundle with the other per-example files.
 
-## 1. Automatic pass against human correctness
+## Reported adjudicated checker counts (3 December)
+
+| Decision | No substantive problem | Substantive problem |
+|---|---:|---:|
+| Released | 50 (TN) | 40 (FN) |
+| Withheld | 1 (FP) | 9 (TP) |
+
+Withhold is the positive call. Precision is 9/10 = 90%; recall is 9/49 = 18.37%. A released rewrite with only residual dialect may fail overall correctness without being a substantive checker problem. These counts are derived from the PR #11 aggregate, not a new human review. The error examples, repair details and provisional breakdowns below describe the earlier 28 November checkpoint; do not mix its counts with this table. The row-level final analysis still needs the private final sheet.
+
+## 1. Automatic pass against human correctness — historical checkpoint
 
 | System | Released | Passed the automatic checks | Correct by both raters (carried over) | Waiting only for a rater disagreement |
 |---|---|---|---|---|

@@ -1,9 +1,28 @@
 # Evaluation on the V3-R2 golden test
 
-**Calibration checkpoint — 2 December 2026.** The team leader approved nine technical fact-mark revisions (Abdulrahman 4/86, Musaad 5/94) after reviewing the method against Yasser's 112 earlier judgments. This is a leader-authorized calibration of existing ratings, not a new independent blind rating or a new personal review by Musaad. The original apply tool accepted all 180 targeted re-check cells; exactly nine marks across seven outputs changed, and all 112 Yasser marks, verdicts, sources and actual outputs were preserved. Set A 94/198, set B 198/198; Mohammed's 104 re-checks remain. Current disagreements: 16 verdicts, 21 fact marks, zero overlap (37 distinct outputs), plus t100 and exact-output confirmation t096. These are post-calibration counts, not independent inter-rater agreement or final system scores. See [calibration approval record](../review/v3_r2_calibration_approval_2026-12-02.json).
+**Evidence status — 3 December 2026.** PR #11 reports completed re-checks (198/198 per set) and zero open disputes. Its published aggregate is internally consistent, but the final private rating sheet, Mohammed's 104-row workbook, adjudication decisions, and the scoring log have not yet been received for independent reproduction. Treat the scores as team-reported adjudicated results pending this evidence check; do not present them as independently verified. See [evidence audit](V3_R2_FINAL_EVIDENCE_AUDIT.md) and [published scores](../results/v3_r2_final_scores.json).
+
+**Historical calibration checkpoint — 2 December 2026.** The team leader approved nine technical fact-mark revisions (Abdulrahman 4/86, Musaad 5/94) after reviewing the method against Yasser's 112 earlier judgments. This is a leader-authorized calibration of existing ratings, not a new independent blind rating or a new personal review by Musaad. The original apply tool accepted all 180 targeted re-check cells; exactly nine marks across seven outputs changed, and all 112 Yasser marks, verdicts, sources and actual outputs were preserved. Set A 94/198, set B 198/198; Mohammed's 104 re-checks remain. Current disagreements: 16 verdicts, 21 fact marks, zero overlap (37 distinct outputs), plus t100 and exact-output confirmation t096. These are post-calibration counts, not independent inter-rater agreement or final system scores. See [calibration approval record](../review/v3_r2_calibration_approval_2026-12-02.json).
 
 
-Status on 28 November 2026. V3-R2 is the benchmark of record: every result of this project is reported on it. This page says what V3-R2 is, why the saved predictions hold for it, which numbers are final and which still wait for the raters.
+The numbered sections below are a historical snapshot dated 28 November 2026; their provisional counts and open items are not the 3 December aggregate. V3-R2 is the benchmark of record: every result of this project is reported on it. This page says what V3-R2 is, why the saved predictions hold for it, which numbers are final and which still wait for the raters.
+
+## Current published aggregate (PR #11)
+
+| System | Released / 100 | Automatic passes / 100 | Reported human-correct / 100 |
+|---|---:|---:|---:|
+| Untuned + full prompt | 100 | 82 | 33 |
+| LoRA alone | 100 | 88 | 44 |
+| Full pipeline | 90 | 89 | 44 |
+
+| Target | Outcome reported in PR #11 |
+|---|---|
+| T1 | Not met: +11 correct, 21 improved and 10 regressed, exact two-sided p = 0.07075554598122835 (threshold < 0.05) |
+| T2 | Not met: 40 problematic releases of 90 (limit 3) |
+| T3 | Met: 10 withheld, 1 needless (limits 15 and 5) |
+| T4 | Met: 32/40 exact missing-detail requests, 1/60 needless |
+
+The public score file is preserved byte-for-byte. The earlier sections below remain a historical record of the methodology and pre-adjudication state. The final private sheet and scoring log are necessary before certifying the reported settlement.
 
 ## 1. The benchmark
 
