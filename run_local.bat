@@ -46,7 +46,7 @@ echo [4/6] Running the unit tests ...
 echo [4/6] pytest exit code: %ERRORLEVEL% >> "%LOG%"
 
 echo [5/6] Dry runs with the mock client (no model needed) ...
-".venv\Scripts\python.exe" -m src.evaluate --client mock --golden data\golden_test.jsonl --min-rows 100 >> "%LOG%" 2>&1
+".venv\Scripts\python.exe" -m src.evaluate --client mock --golden data\golden_v3_r2.jsonl --min-rows 100 >> "%LOG%" 2>&1
 echo [5/6] evaluate exit code: %ERRORLEVEL% >> "%LOG%"
 ".venv\Scripts\python.exe" -m src.safety_check --client mock >> "%LOG%" 2>&1
 echo [5/6] safety_check exit code: %ERRORLEVEL% >> "%LOG%"
@@ -77,7 +77,7 @@ ollama pull qwen3:1.7b
 echo [6/6] pull exit code: %ERRORLEVEL% >> "%LOG%"
 if errorlevel 1 goto :finish
 echo        Running the untuned model on the template sentences (smoke test, not a result) ...
-".venv\Scripts\python.exe" -m src.evaluate --systems baseline --base-model qwen3:1.7b --golden data\golden_test.jsonl --min-rows 100 --out results\smoke_base_model >> "%LOG%" 2>&1
+".venv\Scripts\python.exe" -m src.evaluate --systems baseline --base-model qwen3:1.7b --golden data\golden_v3_r2.jsonl --min-rows 100 --out results\smoke_base_model >> "%LOG%" 2>&1
 echo [6/6] smoke test exit code: %ERRORLEVEL% >> "%LOG%"
 
 :finish

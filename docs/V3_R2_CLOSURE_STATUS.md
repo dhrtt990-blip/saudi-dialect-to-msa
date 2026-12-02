@@ -1,4 +1,4 @@
-# V3-R2 closure checklist — 28 November 2026
+# V3-R2 closure checklist — 29 November 2026
 
 ## Version and evidence
 
@@ -6,7 +6,7 @@
 - Data commit: `31b8de5d38e5c44bc7eb7fcc92ea0b59d06cae71`; activation: `bb4b3e358969bceae47fc6369d8a46c31115abaa`; cleanup: `07340b20f29f58470b6da49357c35317906b0e9a`.
 - Historical evidence source: `16763e6ac46bdaf9ed67864c1df92f401bbcdd51`. Five aggregate JSON records are copied byte-for-byte. The historical execution narrative is preserved with a dated context note. The four team documents were updated for current status. No older benchmark or private weights are reintroduced.
 - R1 training record: 8,613 train, 957 validation, 1,078 steps, two epochs; saved adapter digest `2ace6f366dfc35192385ade92d2548e57250ae6c419d07d4039e5257e49d5aa8`. This digest is for the recorded adapter artifact, not assumed to be the ZIP digest.
-- Historical automatic passes: 82/100 baseline, 88/100 tuned, 89/100 full. Not human correctness or R2 results.
+- Automatic passes on V3-R2: 82/100 untuned, 88/100 tuned, 89/100 pipeline, row by row the same as on V3-R1 ([evaluation on V3-R2](V3_R2_EVALUATION.md)). Not human correctness.
 
 ## Outstanding evidence and acceptance criteria
 
@@ -14,11 +14,12 @@
 |---|---|---|
 | V3-R2 data freeze | Complete | Recorded digest and commit |
 | Historical aggregate evidence | Integrated | Exact source commit, preserved records |
-| Human evaluation | Pending | Independently confirmed ratings on R2, final disputes, verified key mapping |
-| T1–T3 | Pending | Original three system prediction files, verified SHA-256 values, keys and adjudicated judgments; apply recorded targets without changing them |
-| T4 | Historical R1 met | Reconfirm unchanged missing-field rule on R2 |
-| 12 safety cases | Definitions and historical totals documented | Original per-case inputs, outputs, decisions and reviewer notes |
-| Adapter | Recorded, not independently verified | Private archive, archive checksum, extracted adapter checksum, configuration and reload evidence |
-| Licence | Publication on hold | Resolve contradictory corpus licence statements and upstream terms before redistribution |
+| Human evaluation | Ratings carried to V3-R2 keys (206 of 206) and marked provisional: 198 rated rewrites to re-check under the V3-R2 wording, 51 unsettled on the 28 November sheets ([evaluation on V3-R2](V3_R2_EVALUATION.md), [rounds](HUMAN_EVAL_V3_R1.md)) | Blind re-check by each rater set, then `final` and `facts_lost_final`; the first-round sheet of set A if the first-round sheets are to be scored; one sentence on how round 2 was carried out |
+| T1–T3 | On the carried-over ratings: T1 not met and open, T2 not met, T3 within its limits ([error analysis](ERROR_ANALYSIS_V3_R2.md)). Listed as pending in the V3-R2 aggregate | Re-check and settle, then score the V3-R2 sheet without changing the targets |
+| T4 | Met on V3-R2: 32/40 exact, 1/60 needless, recomputed on the V3-R2 file | — |
+| 12 safety cases | Per-case outcomes documented from the run log ([safety cases](SECURITY_CASES.md)) | The team confirms each reading |
+| Prediction files | The three files match their recorded SHA-256 digests and the team's `R2_predictions_*` files; scored on V3-R2 after the equivalence checks ([linkage record](../review/v3_r2_linkage.json)) | State whether the `R2_predictions_*` files come from a fresh run |
+| Adapter | Archive verified on 28 November; adapter uploaded to `travel-v3-r1/` on the Hub with the recorded SHA-256 ([model card](MODEL_CARD.md)); licence CC BY-NC 4.0 chosen on 29 November; the model card replaced the first run's card on the Hub on 29 November (Hub commit `61a9f22`, [record](../review/v3_r1_adapter_publication.json)) | — |
+| Licence | Decided by the team on 29 November: CC BY-NC 4.0 for the adapter and for the team's own data, the stricter of the two corpus statements read on 28 November ([dataset card](DATASET_CARD.md)) | Decide whether the per-example files are published under it. The corpus README's remark on upstream API terms is not settled by the choice |
 
-Do not copy suggested judgments into final human columns or claim independent agreement from the historical assisted set. Do not transfer predictions to R2 by changing the digest in their metadata; verify source/reference equivalence, original prediction checksums, output identity, evaluator version and the label-dependent keys. Keep raw outputs and weights private. Historical counts remain historical until a verified new evaluation is complete.
+Do not copy suggested judgments into final human columns or claim independent agreement from the historical assisted set. Do not transfer predictions to R2 by changing the digest in their metadata; verify source/reference equivalence, original prediction checksums, output identity, evaluator version and the label-dependent keys. `scripts/relink_v3_r2.py` checks the field identity of the two files, the prediction digests and the key mapping, and that every score which does not depend on label wording equals the V3-R1 scoring. It scores with the current `src/evaluate.py` and leaves the prediction files and their run record untouched. Output identity after a fresh run is a separate check (`--compare`) that needs the demo machine and was not made. The per-example files are in the team's private bundle (`results/v3_r1/`, `results/v3_r2/`). The carried-over human counts remain provisional until the re-check is complete.

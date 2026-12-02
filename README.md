@@ -16,7 +16,72 @@ This project aims to rewrite short Saudi-dialect messages into formal Modern Sta
 - Output: an MSA rewrite plus deterministic checks of important facts.
 - Safety workflow: validate the rewrite, attempt a bounded repair if applicable, and return the original if fact preservation cannot be verified by the implemented checks.
 
-A rule-based checker **cannot guarantee full semantic or factual preservation**. V3-R1 training and the three-system automatic comparison are documented in the historical execution record. Final V3-R2 evaluation and human correctness are pending.
+A rule-based checker **cannot guarantee full semantic or factual preservation**: on the V3-R2 golden test the pipeline released at least 38 rewrites in which both raters found the meaning changed. The training run, the three-system comparison and the human ratings are reported below, on V3-R2.
+
+## Quick start from a clean clone
+
+Checked on 30 November 2026 on Linux with Python 3.13, from a fresh clone and a new virtual environment. Python 3.11 or newer is needed. Use a normal clone, not a shallow one: 35 of the 295 tests read historical benchmark files from the git history and stop with an error in a `--depth 1` clone.
+
+```bash
+git clone https://github.com/dhrtt990-blip/saudi-dialect-to-msa
+cd saudi-dialect-to-msa
+python -m venv .venv
+source .venv/bin/activate                                  # Windows: .venv\Scripts\activate
+pip install -r requirements.txt                            # pinned: streamlit 1.67.0, requests 2.34.2, pytest 9.2.0
+python -m pytest -q                                        # 294 passed, 1 skipped (it needs the private result files)
+python -m src.validate_golden data/golden_v3_r2.jsonl      # 100 rows, 0 errors
+python scripts/relink_v3_r2.py                             # V3-R2 against the pre-training freeze: only label wording differs
+D2M_APP_ENGINE=mock streamlit run app/streamlit_app.py     # the app without a model
+```
+
+`D2M_APP_ENGINE=mock` starts the app with a rule-based stand-in, and the app says so on screen. It shows the right-to-left interface, the missing-detail questions and the fact table, but not the model's quality. On Windows, set the variable on its own line (`set D2M_APP_ENGINE=mock`) before `streamlit run app\streamlit_app.py`; `run_local.bat` runs the tests and the dry runs in one step. The Windows path was not re-checked on 28 November.
+
+**With the model (the live demo).** Only the fine-tuned model has to run locally. It is served by Ollama; the team used Ollama 0.40.18 on macOS.
+
+1. Get the two Q8_0 GGUF files, the tuned model and the untuned base. The [model card](docs/MODEL_CARD.md) says what is published and where.
+2. Create the two Ollama models and check the prompt format:
+
+```bash
+python scripts/make_modelfile.py --gguf models/<base>.gguf --name d2m-qwen3-base --out Modelfile.base
+ollama create d2m-qwen3-base -f Modelfile.base
+python scripts/make_modelfile.py --gguf models/<tuned>.gguf
+ollama create d2m-qwen3-lora -f Modelfile
+python scripts/make_modelfile.py --check d2m-qwen3-base d2m-qwen3-lora
+```
+
+3. Run `streamlit run app/streamlit_app.py`. The sidebar shows whether the tuned model is reachable, and the model names can be changed there.
+
+Step 2 is the team's recorded procedure from `scripts/make_modelfile.py`. It needs Ollama and the GGUF files and was not re-run in the 28 November check.
+
+**Check the benchmark and rebuild the reported tables without a model:** `python scripts/relink_v3_r2.py` runs the benchmark checks; the last section of [the error analysis](docs/ERROR_ANALYSIS_V3_R2.md) gives the full rebuild.
+
+## Results on the V3-R2 golden test
+
+All numbers are reported on the **V3-R2 golden test** (`data/golden_v3_r2.jsonl`, 100 messages). Its messages, references and protected facts are those of V3-R1, which was committed in `51127bd` 23 minutes before training started; V3-R2 rewords 274 of the 335 key-fact labels the raters use, and that was done after the outputs existed. Each system was run once, on 26 November 2026, and the prediction files are unchanged. [Evaluation on V3-R2](docs/V3_R2_EVALUATION.md) has the proof.
+
+The automatic column is final for V3-R2, apart from one open word-list decision on `t100` that can raise the untuned count to 83. The human column is carried over from the two rating sheets of the second round (28 November), given under the V3-R1 labels: it is provisional until the raters re-check the 198 rated rewrites whose labels were reworded and settle the open rows. A rewrite with an open rater disagreement counts as not correct, so on these sheets the counts can only rise, to at most 39, 50 and 50 (40 for the untuned model if the team also overrules the word list on `t100`).
+
+| System | Released | Passed the automatic checks (final) | Correct by both raters (carried over) |
+|---|---|---|---|
+| Untuned Qwen3-1.7B + full prompt with worked examples | 100 | 82 | 33 |
+| LoRA-tuned model alone | 100 | 88 | 41 |
+| Tuned model inside the checking pipeline | 90 | 89 | 41 |
+
+- The untuned baseline has its own prompt format: a one-line system prompt, the request in every user turn and four worked examples. The team chose it on 25 November on 100 validation pairs of the first run, where the untuned model passed the automatic checks on 82 pairs in this format (with three earlier examples) and on 6 in the first format, with the instruction as system prompt. That 82 is not the 82 of the table above, and the travel-desk examples were not compared again ([how it was chosen](docs/V3_R2_EVALUATION.md#3-automatic-results-on-v3-r2), [record](review/baseline_prompt_choice.json)).
+- From untuned to tuned, 21 messages went from wrong to right and 13 from right to wrong (sign test p = 0.23). 51 rated rewrites still have an open disagreement, so this can move.
+- The pipeline withheld 10 rewrites: 7 rightly, 1 needlessly, 2 unsettled. It released at least 38 rewrites in which both raters found the meaning changed (25 of them with every mark settled).
+- Agreement between the two label sets was 78.6% (kappa 0.659) in the first round, the figure to quote, and 92.2% (kappa 0.864) in the second, after the verdicts were revised. Set B began from AI-suggested labels, so neither figure is agreement between two independent human raters.
+
+**Targets.** They are the team's own, recorded before the three systems were evaluated (recovered unchanged from the team's plan; T4, a rule check, had already been scored, so the record is not a new preregistration); [what each one means, why T1 and T2 are not met and what can still change](docs/V3_R2_EVALUATION.md#5-targets-on-v3-r2).
+
+| Target | Outcome on V3-R2 |
+|---|---|
+| T1: at least 10 more correct rewrites after fine-tuning, sign test p < 0.05 | **Not met** on the present ratings: +8, p = 0.23. Provisional |
+| T2: at most 3 released rewrites with an error | **Not met**: at least 38 of 90 |
+| T3: at most 15 withheld, at most 5 of them without need | Met: 10 withheld, at most 2 of them without need on the present ratings |
+| T4: missing details asked for exactly in at least 80% of cases, needless questions in at most 10% | Met, final: 32 of 40 and 1 of 60 |
+
+Details: [evaluation on V3-R2](docs/V3_R2_EVALUATION.md), [error analysis](docs/ERROR_ANALYSIS_V3_R2.md), [human evaluation](docs/HUMAN_EVAL_V3_R1.md), [safety cases](docs/SECURITY_CASES.md), [requirements and evidence](docs/COURSE_REQUIREMENTS_MATRIX.md).
 
 ## Historical Golden Test — team-approved v2.2 (20 November 2026)
 
@@ -36,26 +101,26 @@ The historical V3-R1 comparison used a fixed prompted baseline, a LoRA-adapted m
 
 ## Repository state
 
-The current working dataset is frozen V3-R2. Historical execution records from the team's branch are retained separately as [V3-R1 evidence](docs/V3_R1_EXECUTION.md), including [training](review/v3_r1_training_summary.json), [preparation](review/v3_r1_preparation_summary.json) and [automatic results](results/public_v3_r1_summary.json). Raw predictions, adapter archive and per-case safety outputs are not included; they must be verified privately.
+The benchmark of record is frozen V3-R2, and results are reported on it: [aggregate](results/public_v3_r2_summary.json), [linkage record](review/v3_r2_linkage.json). Historical execution records from the team's branch are retained separately as [V3-R1 evidence](docs/V3_R1_EXECUTION.md), including [training](review/v3_r1_training_summary.json), [preparation](review/v3_r1_preparation_summary.json), the [overlap re-check of 29 November](review/v3_r2_training_overlap_recheck.json) and [automatic results](results/public_v3_r1_summary.json). The saved predictions, the rating sheets, the per-example report and the safety run log are per-example files: they stay in the team's private bundle (`results/v3_r1/`, `results/v3_r2/`). The adapter and its state on the Hugging Face Hub are described in the [model card](docs/MODEL_CARD.md).
+
+**Licence.** By the team's decision of 29 November 2026, the adapter and the team's own data (golden test, safety inputs, synthetic templates) are under CC BY-NC 4.0. The training corpus keeps its own terms; its two licence statements and the attribution are in the [dataset card](docs/DATASET_CARD.md).
 
 ## Team roles and contributions
 
-Recorded contributions; entries marked "to confirm" still need the team's confirmation before submission.
+Taken from the commit history, the golden-test review tables, the rating sheets and the run records. Each member confirms their own line before submission; items marked "to confirm" have no record in the repository.
 
-- **Abdulrahman Al-Harthi (project leader)** — human output ratings, sheet B (90 of the 206 items); historical V2.2 Golden Test: 25 approvals and 25 peer reviews (reciprocal pair with Yasser Al-Hajlah). Remaining responsibilities to confirm.
-- **Yasser Al-Hajlah** — human output ratings, sheet B (116 of the 206 items); historical V2.2 Golden Test: 25 approvals and 25 peer reviews (reciprocal pair with Abdulrahman Al-Harthi). Remaining responsibilities to confirm.
-- **Musaed Al-Qahtani** — human output ratings, sheet A (98 of the 206 items); historical V2.2 Golden Test: 25 approvals and 25 peer reviews (reciprocal pair with Mohammed Al-Rashidi). Remaining responsibilities to confirm.
-- **Mohammed Al-Rashidi** — V3-R1 training execution and evaluation run (Colab, Tesla T4; PR #5); human output ratings, sheet A (108 of the 206 items); historical V2.2 Golden Test: 25 approvals and 25 peer reviews (reciprocal pair with Musaed Al-Qahtani). Remaining responsibilities to confirm.
+- **Abdulrahman Al-Harthi (project leader)** — owns and maintains the repository (`dhrtt990-blip`): project setup, the code upload of 20 November, the golden-test freezes (v2.2, V3, V3-R1, V3-R2) with their review records, and the documentation. V3 golden test: reviewed t001–t025 and confirmed t026–t050. Human output ratings, sheet B (90 of the 206 rewrites). Historical v2.2 golden test: 25 approvals and 25 peer reviews, paired with Yasser Al-Hajlah.
+- **Mohammed Al-Rashidi** — training data preparation, the V3-R1 LoRA training run (Colab, Tesla T4), export and GGUF conversion, the three-system evaluation and the safety run on his MacBook, the local Streamlit demonstration, and the rating and reproduction scripts (branch `codex/v3-r1-execution`, PR #5, still open on 28 November); merged PRs #2 to #4. V3 golden test: reviewed t051–t075 and confirmed t076–t100. Human output ratings, sheet A (108 of the 206). Historical v2.2: 25 approvals and 25 peer reviews, paired with Musaed Al-Qahtani.
+- **Musaed Al-Qahtani** — V3 golden test: reviewed t076–t100 and confirmed t051–t075. Human output ratings, sheet A (98 of the 206). Historical v2.2: 25 approvals and 25 peer reviews, paired with Mohammed Al-Rashidi. Other responsibilities to confirm.
+- **Yasser Al-Hajlah** — V3 golden test: reviewed t026–t050 and confirmed t001–t025. Human output ratings, sheet B (116 of the 206). Hosts the Hugging Face Hub repository and uploaded the V3-R1 adapter to it (28 November). Audit of the project against the course requirements, scoring of the saved predictions with the human ratings, the link of the evaluation to V3-R2 (`scripts/relink_v3_r2.py`, its tests and the linkage record), error analysis and closure documents (28 November). Rebuild and re-check of the training overlap (`scripts/check_training_overlap.py`) and the V3-R2 model card on the Hub (29 November). Project topic and first proposal draft: to confirm. Historical v2.2: 25 approvals and 25 peer reviews, paired with Abdulrahman Al-Harthi.
 
-Proposal and report authorship, presentation preparation, and remaining code contributions are to confirm.
+Who presents which part is in [docs/PRESENTATION_PLAN.md](docs/PRESENTATION_PLAN.md).
 
-## Human evaluation status (27 November 2026)
+## Human evaluation status (28 November 2026)
 
-The 206 distinct V3-R1 rewrites were rated in two label sets. Set A labels were assigned directly by the team members listed above. Set B labels began from AI-suggested labels that team members then reviewed and edited; set B is therefore not an independent human rater, and the figures below describe agreement between the two recorded label sets.
+Two rounds are recorded for the 206 distinct V3-R1 rewrites. Round 1 (26 November): 78.6% verdict agreement (162 of 206), Cohen's kappa 0.659, 82.0% on identifying missing facts, below the 0.80 gate. Set A labels were assigned directly by the team members listed above. Set B labels began from AI-suggested labels that team members then reviewed and edited; set B is therefore not an independent human rater. Round 2 (28 November): both sheets were saved again with revised verdicts, and agreement between the revised sheets is 92.2% (190 of 206), kappa 0.864. Round 2 followed the first comparison, so round 1 is the figure to quote; both rounds measure agreement between the two label sets, not between two independent human raters.
 
-- Direct agreement between the two sets: **78.6%** (162 of 206); Cohen's kappa **0.659**; agreement on identifying missing facts **82.0%**. Details: [docs/HUMAN_EVAL_V3_R1.md](docs/HUMAN_EVAL_V3_R1.md).
-- 67 distinct cases differ on the overall verdict, on missing-fact identification, or both: 30 verdict-only, 23 missing-fact-only, 14 both (the 44 verdict disagreements are 30 + 14).
-- These ratings cover **V3-R1 outputs** against the historical V3-R1 benchmark. The active benchmark is V3-R2; scores and judgments must not be transferred without verification. Adjudication of the disagreements, per-system human correctness, and the final V3-R2 evaluation are pending.
+Still open: 16 verdicts and 37 lost-fact marks, 51 rewrites in all. Scores, targets and details: [docs/HUMAN_EVAL_V3_R1.md](docs/HUMAN_EVAL_V3_R1.md). The ratings were given under the V3-R1 labels. They are carried over to V3-R2 by key and fact number and are provisional there: 198 rated rewrites await a re-check under the V3-R2 wording ([evaluation on V3-R2](docs/V3_R2_EVALUATION.md)).
 
 ## Course submission
 

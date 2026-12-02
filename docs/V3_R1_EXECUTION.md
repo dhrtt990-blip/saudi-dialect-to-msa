@@ -28,6 +28,10 @@ Training initialization found optional `torchao 0.10.0` incompatible with PEFT's
 
 Detailed model predictions, blind rating sheets and error examples stay in the private team bundle. Public publication covers code and aggregate results only. No new weights are published while corpus licensing remains unresolved.
 
+Update, 28 November 2026: the per-example files remain in the private team bundle, and the results are now reported on V3-R2 from aggregates ([evaluation on V3-R2](V3_R2_EVALUATION.md)). One point changed: the V3-R1 adapter was uploaded to the Hub on 28 November, so the team decides that repository's visibility until the licence is settled. See the [model card](MODEL_CARD.md) and the [dataset card](DATASET_CARD.md).
+
+Update, 29 November 2026: the team chose CC BY-NC 4.0 for the adapter and for its own data; the adapter stays on the Hub under that licence.
+
 ## Completed R1 training and export
 
 Run `travel-v3-r1-20261125T195842Z` completed 1,078 steps and two epochs on the Tesla T4. Trainer runtime was 7,042.7243 seconds; the final adapter was saved after 7,044.2135 seconds. Validation loss was 0.0969375 after epoch one and 0.0879845 after epoch two. These losses do not establish Golden quality. Both epoch checkpoints and the final adapter are saved locally. The complete downloaded training ZIP passed SHA-256 and ZIP CRC checks.

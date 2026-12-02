@@ -1,0 +1,242 @@
+{
+  "release": "Golden V3-R2",
+  "golden_sha256": "415f40b7e754b006709d13c92a7f1b2eabbacdb03f7cf3e1dec3f40d12f26e76",
+  "linkage_record": "review/v3_r2_linkage.json",
+  "clients": {
+    "baseline": "ollama:travel-v3-r1-base+fewshot (saved predictions)",
+    "tuned": "ollama:travel-v3-r1-lora (saved predictions)",
+    "full": "ollama:travel-v3-r1-lora+pipeline (saved predictions)"
+  },
+  "prediction_sha256": {
+    "baseline": "36d5092ba1fdf8ad6674d52873ac4093103d596914aaefc0e85ecb7dc668e20c",
+    "tuned": "91adf0eadc99035cdfc3375230609e2930d558ebbd126f226f7dac78df9ab752",
+    "full": "de1d4d533d8d2f1600b70bdb1eb100625f5881b564c0148ce156370dc14bc4fe"
+  },
+  "systems": {
+    "baseline": {
+      "n": 100,
+      "released": 100,
+      "withheld": 0,
+      "no_output": 0,
+      "repaired": 0,
+      "auto_pass": 82,
+      "correct": 33,
+      "fully_judged": true,
+      "judged": 100,
+      "released_with_fact_error": 10,
+      "released_with_added_fact": 4,
+      "key_facts": {
+        "labelled": 335,
+        "judged": 335,
+        "lost": 23,
+        "lost_checker_reads": 7,
+        "lost_outside_checker": 16,
+        "lost_although_found_automatically": 2,
+        "disputed": 21,
+        "not_found_automatically": 120
+      },
+      "error_counts": {
+        "no_output": 0,
+        "withheld": 0,
+        "dropped_fact": 6,
+        "changed_fact": 3,
+        "added_fact": 1,
+        "name_lost": 0,
+        "dialect_left": 13,
+        "copied_input": 2,
+        "meaning_changed": 48,
+        "content_added": 0,
+        "key_fact_lost": 21,
+        "raters_disagree": 23
+      },
+      "chrf_mean": 0.5807,
+      "human_judgment_status": "carried_over_provisional"
+    },
+    "tuned": {
+      "n": 100,
+      "released": 100,
+      "withheld": 0,
+      "no_output": 0,
+      "repaired": 0,
+      "auto_pass": 88,
+      "correct": 41,
+      "fully_judged": true,
+      "judged": 100,
+      "released_with_fact_error": 11,
+      "released_with_added_fact": 7,
+      "key_facts": {
+        "labelled": 335,
+        "judged": 335,
+        "lost": 27,
+        "lost_checker_reads": 4,
+        "lost_outside_checker": 23,
+        "lost_although_found_automatically": 2,
+        "disputed": 23,
+        "not_found_automatically": 100
+      },
+      "error_counts": {
+        "no_output": 0,
+        "withheld": 0,
+        "dropped_fact": 4,
+        "changed_fact": 1,
+        "added_fact": 6,
+        "name_lost": 0,
+        "dialect_left": 3,
+        "copied_input": 0,
+        "meaning_changed": 47,
+        "content_added": 0,
+        "key_fact_lost": 25,
+        "raters_disagree": 27
+      },
+      "chrf_mean": 0.6596,
+      "human_judgment_status": "carried_over_provisional"
+    },
+    "full": {
+      "n": 100,
+      "released": 90,
+      "withheld": 10,
+      "no_output": 0,
+      "repaired": 1,
+      "auto_pass": 89,
+      "correct": 41,
+      "fully_judged": true,
+      "judged": 90,
+      "released_with_fact_error": 0,
+      "released_with_added_fact": 0,
+      "key_facts": {
+        "labelled": 300,
+        "judged": 300,
+        "lost": 22,
+        "lost_checker_reads": 3,
+        "lost_outside_checker": 19,
+        "lost_although_found_automatically": 3,
+        "disputed": 18,
+        "not_found_automatically": 84
+      },
+      "error_counts": {
+        "no_output": 0,
+        "withheld": 10,
+        "dropped_fact": 0,
+        "changed_fact": 0,
+        "added_fact": 0,
+        "name_lost": 0,
+        "dialect_left": 3,
+        "copied_input": 0,
+        "meaning_changed": 38,
+        "content_added": 0,
+        "key_fact_lost": 19,
+        "raters_disagree": 22
+      },
+      "chrf_mean": 0.6678,
+      "human_judgment_status": "carried_over_provisional"
+    }
+  },
+  "targets": {
+    "T1": {
+      "status": "pending_human_judgments"
+    },
+    "T2": {
+      "status": "pending_human_judgments"
+    },
+    "T3": {
+      "withheld": 10,
+      "denominator": 100,
+      "withholding_limit_met": true,
+      "status": "pending_human_judgments"
+    },
+    "T4": {
+      "exact_requests": 32,
+      "incomplete": 40,
+      "needless_requests": 1,
+      "complete": 60,
+      "status": "met"
+    }
+  },
+  "needs": {
+    "incomplete": 40,
+    "complete": 60,
+    "asked_on_incomplete": 33,
+    "asked_exactly": 32,
+    "needless_asks": 1,
+    "per_detail": {
+      "date": {
+        "labelled": 13,
+        "asked": 13,
+        "both": 13
+      },
+      "destination": {
+        "labelled": 9,
+        "asked": 11,
+        "both": 9
+      },
+      "booking_reference": {
+        "labelled": 22,
+        "asked": 15,
+        "both": 15
+      }
+    }
+  },
+  "interpretation": "Automatic passes do not establish semantic correctness. Unjudged human outcomes are null or pending, never zero.",
+  "human_ratings": {
+    "status": "carried_over_provisional",
+    "basis": "Ratings given under the V3-R1 labels, carried to V3-R2 by key and fact number. They become V3-R2 ratings only when the raters have re-checked the rows whose labels were reworded and settled the open rows.",
+    "recheck_rows": {
+      "1 a marked fact was reworded": 63,
+      "2 a fact is marked, another label was reworded": 17,
+      "3 labels reworded, no fact marked": 118
+    },
+    "rechecked_by_rater": {
+      "a": 0,
+      "b": 0,
+      "needed": 198
+    },
+    "open_rows": {
+      "verdicts": 16,
+      "lost_fact_marks": 37,
+      "rewrites": 51
+    },
+    "agreement": {
+      "judged_by_both": 206,
+      "agree": 190,
+      "rate": 0.9223300970873787,
+      "facts_judged_by_both": 206,
+      "facts_agree": 169
+    },
+    "transitions": [
+      {
+        "before": "baseline",
+        "after": "tuned",
+        "key": "correct",
+        "wrong_to_right": 21,
+        "right_to_wrong": 13,
+        "stayed_right": 20,
+        "stayed_wrong": 46
+      },
+      {
+        "before": "tuned",
+        "after": "full",
+        "key": "correct",
+        "wrong_to_right": 0,
+        "right_to_wrong": 0,
+        "stayed_right": 41,
+        "stayed_wrong": 59
+      }
+    ],
+    "untuned_to_tuned": {
+      "measured_on": "correct",
+      "wrong_to_right": 21,
+      "right_to_wrong": 13,
+      "net": 8,
+      "two_sided_sign_test_p": 0.22948101302608848
+    },
+    "checker": {
+      "released_fine": 43,
+      "released_problem": 25,
+      "released_not_judged": 22,
+      "withheld_fine": 1,
+      "withheld_problem": 7,
+      "withheld_not_judged": 2,
+      "no_output": 0
+    }
+  }
+}
