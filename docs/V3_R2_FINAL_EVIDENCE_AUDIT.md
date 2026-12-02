@@ -21,3 +21,7 @@ The latest private sheet available to the audit is `V3_R2_judgments_calibrated_2
 4. Replay `scripts/relink_v3_r2.py` with the original saved predictions and final judgment CSV; compare the generated scores, agreement, targets and checker counts to PR #11. Keep private files outside the public repository.
 
 The aggregate is not rejected or altered; its row-level provenance remains unverified. Do not claim independent reproduction or completed human approval from the aggregate alone. Other remaining deliverables: measured local latency, safety case confirmation, final PDF report, 5–8 minute video with one unedited local demo, marker access to the model and evidence, and upstream licensing clarification.
+
+## Reproduce the public consistency check
+
+Run `python scripts/check_final_score_aggregate.py` from a clean clone. The check uses only public files and explicitly does not replace replay of the private judgment sheet. Its regression tests are in `tests/test_final_score_aggregate.py`.
