@@ -1,7 +1,10 @@
 # Training environment (Google Colab, GPU). Colab's own PyTorch is used, so torch is not pinned here.
-# These were the latest versions on PyPI on 2026-11-15. The combination has not been run yet.
-# After the first successful run, commit requirements-train.lock.txt (written by the notebook's last step):
-# that file is the real record of the versions the adapter was trained with.
+# These were the latest versions on PyPI on 2026-11-15. Both training runs of 25 November 2026 used this
+# combination on Colab with torch 2.14.1+cu130 (review/v3_r1_training_summary.json).
+# Colab's preinstalled torchao 0.10.0 is rejected by PEFT 0.21.3; remove it first: pip uninstall -y torchao
+# The full package freeze of the first run is on the Hub (saudi-dialect/d2m-qwen3-1.7b-lora,
+# run_2026-11-25/requirements-train.lock.txt). The freeze of the V3-R1 run, written by the notebook's
+# last step, is not in the repository yet.
 transformers==5.23.0
 peft==0.21.3
 trl==1.18.0

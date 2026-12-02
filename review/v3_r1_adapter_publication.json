@@ -1,0 +1,119 @@
+{
+  "date": "2026-11-28",
+  "source": "Executed Colab notebook NLP_travel_v3_r1_adapter_verify.ipynb; archive read from the team Drive folder by file id",
+  "archive": {
+    "name": "adapter.zip",
+    "bytes": 66702569,
+    "sha256": "cc56086c2e12322f3483212994aee5c6d8f612985f12616d8a0e030a72949c65",
+    "drive_created_utc": "2026-11-28T11:33:07.377Z",
+    "equals_drive_sha256Checksum": true,
+    "equals_recorded_adapter_zip_sha256": true,
+    "zip_crc": "ok"
+  },
+  "files_in_archive": {
+    "README.md": {
+      "bytes": 5196,
+      "sha256": "1778a9535a67bb675da3dc0590b00ea9b3a501c0a71d48cc9e477b4fa21697b2"
+    },
+    "adapter_config.json": {
+      "bytes": 1171,
+      "sha256": "2a45c250718f6a53d86f3ab770161706de70fc388a9bf0959c89884585970fac"
+    },
+    "adapter_model.safetensors": {
+      "bytes": 69782384,
+      "sha256": "2ace6f366dfc35192385ade92d2548e57250ae6c419d07d4039e5257e49d5aa8"
+    },
+    "chat_template.jinja": {
+      "bytes": 4168,
+      "sha256": "a55ee1b1660128b7098723e0abcd92caa0788061051c62d51cbe87d9cf1974d8"
+    },
+    "tokenizer.json": {
+      "bytes": 11422650,
+      "sha256": "be75606093db2094d7cd20f3c2f385c212750648bd6ea4fb2bf507a6a4c55506"
+    },
+    "tokenizer_config.json": {
+      "bytes": 694,
+      "sha256": "04b1682c59acbd057f4c9072297faa73d56fc9de053094c659cdb4c464f58f86"
+    },
+    "training_args.bin": {
+      "bytes": 5841,
+      "sha256": "9f611361a457b5e01e06dafb7dde58ad86a54c1ca080b3b8d5ab59a14c278ee0"
+    }
+  },
+  "adapter_equals_training_record": true,
+  "adapter_config_equals_export_manifest": true,
+  "adapter_config": {
+    "base_model_name_or_path": "Qwen/Qwen3-1.7B",
+    "peft_type": "LORA",
+    "peft_version": "0.21.3",
+    "r": 16,
+    "lora_alpha": 32,
+    "lora_dropout": 0.05,
+    "target_modules": [
+      "gate_proj",
+      "o_proj",
+      "up_proj",
+      "k_proj",
+      "q_proj",
+      "v_proj",
+      "down_proj"
+    ],
+    "task_type": "CAUSAL_LM"
+  },
+  "safetensors": {
+    "tensors": 392,
+    "lora_ranks": [
+      16
+    ],
+    "parameters": 17432576
+  },
+  "hub": {
+    "repo": "saudi-dialect/d2m-qwen3-1.7b-lora",
+    "path_in_repo": "travel-v3-r1",
+    "account": "saudi-dialect",
+    "commit": "4c556f5107b8befa805a7004e00a28c017c169a8",
+    "commit_utc": "2026-11-28T18:42:29Z",
+    "adapter_lfs_sha256_read_from_hub": "2ace6f366dfc35192385ade92d2548e57250ae6c419d07d4039e5257e49d5aa8",
+    "files_uploaded": [
+      "adapter_config.json",
+      "adapter_model.safetensors",
+      "chat_template.jinja",
+      "tokenizer.json",
+      "tokenizer_config.json"
+    ],
+    "root_adapter_unchanged_sha256": "a7a5556c8ffc05485ebd3506115f23c80ad32536d66ab021875550a9c74415cc",
+    "model_card": {
+      "uploaded_on": "2026-11-29",
+      "commit": "61a9f22ed71089e5d5cd55084e4f0078e057d146",
+      "commit_utc": "2026-11-29T12:47:31Z",
+      "file": "README.md at the root of the Hub repository",
+      "bytes": 15150,
+      "sha256": "95f6a9ec73998b3fc935ed2a832de6bba38ef5d719f9de0789c408336b944ded",
+      "source": "docs/MODEL_CARD.md of this repository; its relative links are written as repository paths, and the sentence on where the files are says that the documents of 28 and 29 November reach the repository with the branch review/v3-r2-closure-evidence",
+      "licence_tag": "cc-by-nc-4.0",
+      "read_back": "The raw file read from the Hub after the upload has this SHA-256. Read without credentials, the Hub API reports the new head commit, private false, gated auto and the licence tag.",
+      "replaces": "the card of the first training run (Hub head 4c556f5 before the upload)"
+    }
+  },
+  "reload_check": {
+    "what": "PeftModel.from_pretrained(base, repo, subfolder='travel-v3-r1') on Colab CPU, float32, thinking off, greedy, max 96 new tokens",
+    "runtime": "python 3.13.18 | torch 2.14.1+cpu",
+    "prompt_code_commit": "07340b20f29f58470b6da49357c35317906b0e9a",
+    "note": "A reload smoke check, not an evaluation. Colab's torchao 0.10.0 had to be uninstalled first.",
+    "rewrites": [
+      {
+        "input": "ابغى احجز تذكرتين لجدة يوم 19/4 الساعة 10:30",
+        "seconds": 42,
+        "output_sha256": "243cd266965ac79ec89bb94bd5f48a5d63001806e596cc81c9c76d2d19a27a92",
+        "output_chars": 53
+      },
+      {
+        "input": "نبي نغير الحجز 55120 من يوم الاحد ليوم الثلاثاء",
+        "seconds": 34,
+        "output_sha256": "2171670786e080e062be7869098166dfbc7ac6aefacdddec27e53ae119a6f677",
+        "output_chars": 51
+      }
+    ],
+    "outputs": "The two rewrites are not printed here: model outputs stay in the team's private bundle (results/v3_r1/adapter_reload_check.json). Each is identified by the SHA-256 of its UTF-8 text."
+  }
+}
