@@ -1,6 +1,4 @@
 ---
-**Progress update — 2 December 2026.** Set B has completed its V3-R2 key-fact re-check (198/198: Yasser 112, Abdulrahman 86). Abdulrahman reported reviewing, checking and approving his proposed answers; initial suggestions were reviewed by the participants, so this is human-approved review, not a new fully independent blind rating. The private applied judgment sheet preserves 206 keys. Set A has 0/198 accepted re-checks at this checkpoint. Before joint adjudication there are 16 verdict disagreements and 37 lost-fact disagreements, with one overlap (52 distinct rewrites), plus the open t100 word-list decision. The t096 verdict on the exact run output still needs confirmation. These are progress counts, not recalculated system scores. The 28 November tables and linked aggregate remain their historical provisional snapshot until both sets and joint adjudication are complete. See the [dated approval record](../review/v3_r2_group_b_approval_2026-12-02.json).
-
 license: cc-by-nc-4.0
 base_model: Qwen/Qwen3-1.7B
 library_name: peft
@@ -16,6 +14,8 @@ tags:
 ---
 
 # Model card — Travel desk V3-R1 Qwen3-1.7B LoRA
+
+**Current progress — 2 December 2026 (after the set B checkpoint).** V3-R2 key-fact re-checks: set B 198/198 (Yasser 112, Abdulrahman 86); set A 94/198 (Musaad 94, Mohammed 104 pending). The team leader reports that Musaad checked and approved his proposed answers under the leader's supervision. This is human-approved review of initial suggestions, not a new independent blind assessment. The team's original `apply` command accepted all 94 answers and preserved all other rows and the 198 set B answers. Across 206 rated outputs there are currently 16 open verdict disagreements, 25 open lost-fact disagreements, no overlap (41 distinct rewrites), plus the t100 word-list decision. Confirm t096 on the actual output; regenerate adjudication after Mohammed's re-check. These are intermediate counts, not final scores. Earlier tables and public scoring aggregates are retained as their dated provisional snapshots. See the [current approval record](../review/v3_r2_musaad_approval_2026-12-02.json).
 
 **Which test set:** every evaluation result of this adapter is reported on the **V3-R2 golden test** (`data/golden_v3_r2.jsonl`, 100 messages, 335 labelled key facts, SHA-256 `415f40b7e754b006709d13c92a7f1b2eabbacdb03f7cf3e1dec3f40d12f26e76`). Its messages, references and protected facts are those of V3-R1 (SHA-256 `e1dbff1b7a8045dc061a622b1233d2ccee8ef4b5901202a2f6391e9c906ef8e6`), which was frozen in commit `51127bd` 23 minutes before this adapter's training run started. V3-R2 rewords 274 of the key-fact labels the raters use and was committed on 27 November 2026, after the outputs existed. The systems read only the message and the protected facts, so the prediction files of the run are unchanged; [evaluation on V3-R2](V3_R2_EVALUATION.md) has the proof.
 

@@ -1,6 +1,7 @@
 # V3-R2 closure checklist — updated 2 December 2026
 
-**Progress update — 2 December 2026.** Set B has completed its V3-R2 key-fact re-check (198/198: Yasser 112, Abdulrahman 86). Abdulrahman reported reviewing, checking and approving his proposed answers; initial suggestions were reviewed by the participants, so this is human-approved review, not a new fully independent blind rating. The private applied judgment sheet preserves 206 keys. Set A has 0/198 accepted re-checks at this checkpoint. Before joint adjudication there are 16 verdict disagreements and 37 lost-fact disagreements, with one overlap (52 distinct rewrites), plus the open t100 word-list decision. The t096 verdict on the exact run output still needs confirmation. These are progress counts, not recalculated system scores. The 28 November tables and linked aggregate remain their historical provisional snapshot until both sets and joint adjudication are complete. See the [dated approval record](../review/v3_r2_group_b_approval_2026-12-02.json).
+**Current progress — 2 December 2026 (after the set B checkpoint).** V3-R2 key-fact re-checks: set B 198/198 (Yasser 112, Abdulrahman 86); set A 94/198 (Musaad 94, Mohammed 104 pending). The team leader reports that Musaad checked and approved his proposed answers under the leader's supervision. This is human-approved review of initial suggestions, not a new independent blind assessment. The team's original `apply` command accepted all 94 answers and preserved all other rows and the 198 set B answers. Across 206 rated outputs there are currently 16 open verdict disagreements, 25 open lost-fact disagreements, no overlap (41 distinct rewrites), plus the t100 word-list decision. Confirm t096 on the actual output; regenerate adjudication after Mohammed's re-check. These are intermediate counts, not final scores. Earlier tables and public scoring aggregates are retained as their dated provisional snapshots. See the [current approval record](../review/v3_r2_musaad_approval_2026-12-02.json).
+
 
 ## Version and evidence
 
@@ -16,7 +17,7 @@
 |---|---|---|
 | V3-R2 data freeze | Complete | Recorded digest and commit |
 | Historical aggregate evidence | Integrated | Exact source commit, preserved records |
-| Human evaluation | Set B re-check complete (198/198); set A accepted re-checks 0/198. At the B-only checkpoint: 52 unsettled rewrites and one open word-list decision; system scores remain provisional. | Complete set A re-check, confirm t096, regenerate the joint adjudication sheet, settle `final` and `facts_lost_final` and t100, then run the team's `apply` and `relink` commands. |
+| Human evaluation | Set B complete (198/198); set A accepted 94/198, all of Musaad's assigned re-checks. At this checkpoint 41 distinct unsettled rewrites plus one word-list decision; system scores remain provisional. | Mohammed's 104 re-checks; confirm t096, regenerate the joint adjudication sheet, settle `final` and `facts_lost_final` and t100, then run the team's `apply` and `relink` commands. |
 | T1–T3 | On the carried-over ratings: T1 not met and open, T2 not met, T3 within its limits ([error analysis](ERROR_ANALYSIS_V3_R2.md)). Listed as pending in the V3-R2 aggregate | Re-check and settle, then score the V3-R2 sheet without changing the targets |
 | T4 | Met on V3-R2: 32/40 exact, 1/60 needless, recomputed on the V3-R2 file | — |
 | 12 safety cases | Per-case outcomes documented from the run log ([safety cases](SECURITY_CASES.md)) | The team confirms each reading |
