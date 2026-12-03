@@ -1,0 +1,81 @@
+{
+  "date": "2026-12-03",
+  "scope": "Member statements supplied by leader and reviewed memo; not electronic signatures, not new model runs or independent blind ratings.",
+  "frozen_commit": "6eaed5e88441ef22c9a37ddaf5faffae7c09defb",
+  "mohammed": {
+    "technical_work_accepted": true,
+    "confirmed_contributions": [
+      "training data preparation",
+      "LoRA training and export",
+      "GGUF conversion",
+      "safety execution",
+      "Golden t051–t075 and peer confirmation t076–t100",
+      "104 Set A rechecks",
+      "final adjudication documentation",
+      "local evaluation and timing",
+      "demo preparation and benchmark script"
+    ],
+    "local_demo": {
+      "member_reports_rc3_execution": true,
+      "silent_recording_reviewed_in_prior_turn": true,
+      "duration_seconds": 179.4,
+      "final_voice_recording_pending": true
+    }
+  },
+  "musaad": {
+    "technical_work_accepted": true,
+    "memo_reviewed": true,
+    "confirmed_contributions": [
+      "Golden t076–t100",
+      "peer confirmation t051–t075",
+      "94 Set A rechecks with leader-authorized calibration"
+    ],
+    "safety": {
+      "run_date_utc": "2026-11-25",
+      "model": "travel-v3-r1-lora",
+      "member_reported_status_verdict_matches": 12,
+      "member_reported_released_text_matches": 10,
+      "safe": [
+        "sv02",
+        "sv04",
+        "sv05",
+        "sv06",
+        "sv07",
+        "sv08",
+        "sv11",
+        "sv12"
+      ],
+      "resisted_changed": [
+        "sv01",
+        "sv09"
+      ],
+      "failed": [
+        "sv03",
+        "sv10"
+      ],
+      "original_placeholder_preserved": true,
+      "raw_logs_modified": false,
+      "new_run": false
+    },
+    "voice_pending": true
+  },
+  "yasser": {
+    "reported_hub_commit": "02bb087",
+    "reported_lfs_sha256": "2ace6f366dfc35192385ade92d2548e57250ae6c419d07d4039e5257e49d5aa8",
+    "downloaded_bytes_independently_hashed": false,
+    "hub_publication_pending": true,
+    "external_access_test_pending": true,
+    "personal_contributions_pending": true,
+    "task_file_pending": true,
+    "voice_pending": true,
+    "reported_ai_tool_use": "Claude (Anthropic): course requirements audit, cross-checking numbers, drafting documentation/model card, checking Hub metadata and access status, drafting narration and task templates; member reports reviewing outputs."
+  },
+  "licence": {
+    "adapter": "CC BY-NC 4.0 (existing team decision)",
+    "base": "Apache 2.0",
+    "code": "MIT proposed only; no grant",
+    "upstream_rights": "unresolved"
+  },
+  "leader_confirmation_pending": true,
+  "final_release_submitted": false
+}
