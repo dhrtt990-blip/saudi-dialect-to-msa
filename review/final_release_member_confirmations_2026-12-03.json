@@ -129,5 +129,15 @@
     "local_download_hash_evidence_accepted": true,
     "hub_publication_pending": true,
     "voice_pending": true
+  },
+  "superseding_leader_approvals": {
+    "date": "2026-12-04",
+    "record": "leader_release_approvals_2026-12-04.json",
+    "leader_confirmation_pending": false,
+    "model_card_content_approved": true,
+    "closure_report_approved": true,
+    "hub_publication_pending": true,
+    "merge_authorized": false,
+    "publication_authorized": false
   }
 }
