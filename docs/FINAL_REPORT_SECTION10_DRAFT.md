@@ -1,6 +1,6 @@
 # Section 10 — report revision and approval history
 
-Current status (4 December): Closure Review report approved by the leader. A status-only submission candidate is verified but awaits approval of its exact new file digests ([candidate receipt](../review/submission_report_candidate_2026-12-04.json)). The following dated review receipts are retained for traceability.
+Current status (4 December): Closure Review report approved by the leader. A status-only submission candidate is verified but has received approval of its exact new file digests on 4 December ([candidate receipt](../review/submission_report_candidate_2026-12-04.json)). The following dated review receipts are retained for traceability.
 
 Applied to a separate documentation-review copy of the exact editable RC3 source after checking its SHA-256, existing wording and preserving all eight tables. See the report receipt below. Do not replace the report with this excerpt. This is a draft, not an adopted submission report.
 
@@ -59,4 +59,4 @@ The leader approved the exact Closure Review DOCX and PDF identified by the SHA-
 
 ## Submission candidate (4 December 2026)
 
-The approved Closure Review source was used without altering methods, results, member roles, source disclosures or tables. Only the cover status and Appendix B approval-status sentence changed. Six pages; all eight table XML bodies equal; pages 2–5 visually identical. The actual DOCX and PDF were generated and hashed; exact candidate approval is pending. See [candidate receipt](../review/submission_report_candidate_2026-12-04.json). The existing RC3 manifest and its hashes remain unchanged pending final package verification.
+The approved Closure Review source was used without altering methods, results, member roles, source disclosures or tables. Only the cover status and Appendix B approval-status sentence changed. Six pages; all eight table XML bodies equal; pages 2–5 visually identical. The actual DOCX and PDF were generated and hashed; exact candidate approval was granted on 4 December. See [candidate receipt](../review/submission_report_candidate_2026-12-04.json). The existing RC3 manifest and its hashes remain unchanged pending final package verification. The candidate approval record separately captures permission to merge after final checks and instruct the Hub owner after the merge; this is not submission.
