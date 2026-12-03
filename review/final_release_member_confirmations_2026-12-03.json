@@ -95,7 +95,7 @@
   "licence": {
     "adapter": "CC BY-NC 4.0 (existing team decision)",
     "base": "Apache 2.0",
-    "code": "Four members approved scoped MIT; separate PR #21 records initial seven exact source versions; consult the merged scope notice for effective grant. No repository-wide licence.",
+    "code": "Scoped MIT effective on main after PR #21 merge 5add48d367835a2d39da1f2fdf51dc150d82d398; seven exact source versions only, team-held original rights. External terms unresolved.",
     "upstream_rights": "unresolved",
     "member_consents": {
       "yasser": "explicit code-only MIT consent relayed by leader",
@@ -111,5 +111,13 @@
   "recording": {
     "meeting": "in-person group recording; date/time not set",
     "final_video_pending": true
+  },
+  "leader": {
+    "contributions_documented": true,
+    "evidence_record": "review/leader_contributions_2026-12-03.json",
+    "personal_review_of_synthesis_pending": true,
+    "prior_attestations_and_decisions_preserved": true,
+    "initial_set_b_ratings": 90,
+    "v3_r2_rechecks": 86
   }
 }

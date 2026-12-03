@@ -8,7 +8,7 @@ Applied to a separate documentation-review copy of the exact editable RC3 source
 
 **Yasser —** Golden t026–t050 and peer confirmation t001–t025; 116 initial Set B ratings and 112 V3-R2 rechecks; saved-prediction scoring, V3-R2 linkage and tests, overlap audit, error analysis, course audit, Hub adapter/card publication and Problem Statement script (member-confirmed in task file, checked against RC3 records). He reports using Claude (Anthropic) for checking course requirements and numerical consistency, drafting documentation/model card, inspecting Hub metadata and access, and drafting narration and task templates; he reviewed the outputs. External access and new card publication remain pending.
 
-**Leader —** retain existing documented contribution description; personal confirmation pending. Preserve the original disclosures of ChatGPT/Codex, other AI assistance and outside software/code. Add the above Claude disclosure rather than replacing earlier disclosures. The final report must name all members and accurately state who did what and what AI tools and outside code were used for.
+**Leader —** project lead and repository maintainer; benchmark freezes, reviews and release governance; Golden t001–t025 and peer t026–t050; Set B (90 initial ratings, 86 rechecks); authorized calibration, adjudication and results; directed AI-assisted replay, QA and scoped licensing. See [evidence record](LEADER_CONTRIBUTIONS.md). Personal review of the synthesis remains pending; prior explicit attestations and decisions are preserved. Preserve AI and outside-code disclosures.
 
 ## Section 7 and 8 wording to synchronize
 
@@ -20,3 +20,9 @@ The historical 12-case safety run took place on 25 November UTC with the V3-R1 l
 - `Travel_V3-R2_Report_Documentation_Review.docx`: `4c602e80a280b1895b9b2b8a9292145a925b8a645769bd30682c61853529eeea`.
 - Corresponding PDF: `4fdce2fbe7a97eafd4812f18b5c8584b4c59ee0c08e922dcb6a75f5dcbc8683d`.
 - Six pages; all eight tables preserved; leader approval, access and licence closure pending. RC3 manifest retains the original report digest until final approval.
+
+## Leader review copy — supersedes the earlier review-copy receipt above
+
+- DOCX SHA-256 `3122d4d94654a4c7117be1111c7fe3afa8d70bdb0dfd03bc9fbfd32771e2d2f4`.
+- PDF SHA-256 `4ab50289337dd65b87d02c4e2114f40f892f8f8999d7fabdb7ca9dcd5f34448c`.
+- Six pages, eight unchanged tables. Four paragraphs revised: cover status, leader role, tools disclosure, appendix evidence/licence status. Original RC3 and prior review copy retained. PR #21 merged; only seven exact source versions are covered. Final review and submission pending.
