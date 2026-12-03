@@ -105,6 +105,8 @@ The benchmark of record is frozen V3-R2, and results are reported on it: [accept
 
 **Licence.** By the team's decision of 29 November 2026, the adapter and the team's own data (golden test, safety inputs, synthetic templates) are under CC BY-NC 4.0. The training corpus keeps its own terms; its two licence statements and the attribution are in the [dataset card](docs/DATASET_CARD.md).
 
+**Code licence (limited scope).** On 3 December 2026 all four members consented to MIT for team-owned original implementation only. The initial grant covers the seven exact source versions identified in [code licence scope](docs/CODE_LICENSE_SCOPE.md), under the [standard MIT terms](LICENSES/MIT.txt). See [scope notice](LICENSE). This does not relicense the repository as a whole; unlisted code, model/data, examples, evaluation and private evidence are not covered. External rights and notices remain in force.
+
 ## Team roles and contributions
 
 Taken from the commit history, the golden-test review tables, the rating sheets and the run records. Each member confirms their own line before submission; items marked "to confirm" have no record in the repository.

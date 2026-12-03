@@ -1,0 +1,97 @@
+{
+  "date": "2026-12-03",
+  "decision": "All four team members consent to MIT solely for original code rights held by the team. Leader authorizes scoped implementation in the current conversation.",
+  "basis": "Member statements relayed in the conversation, not electronic signatures or legal title certificates. Git history and project records support limited project-code provenance, not absolute legal ownership.",
+  "consents": {
+    "yasser": {
+      "confirmed": true,
+      "scope": "Code only"
+    },
+    "musaad": {
+      "confirmed": true,
+      "scope": "Team-owned code after third-party checks, preserve notices, exclude weights, data, evaluation and private evidence"
+    },
+    "mohammed": {
+      "confirmed": true,
+      "scope": "Team-owned code only, existing model, data, evaluation and evidence terms unchanged"
+    },
+    "leader": {
+      "confirmed": true,
+      "scope": "Implement MIT for code for which team rights are supported"
+    }
+  },
+  "base_commit": "6eaed5e88441ef22c9a37ddaf5faffae7c09defb",
+  "scope": [
+    {
+      "path": "scripts/benchmark_local.py",
+      "git_blob": "257b18daa91e681765a97046c722597bf29ac4ec",
+      "source_commit": "7ce3672e821d",
+      "evidence": "Mohammed member confirmation; PR18 integrated exact historical file; archive-content receipt in RC3",
+      "grant": "Original copyrightable implementation only to extent rights held by consenting team; no grant of embedded datasets, examples, third-party material or dependencies"
+    },
+    {
+      "path": "scripts/check_final_score_aggregate.py",
+      "git_blob": "ac3f1f3de7407c943383dd6fc4ca85af9765ef13",
+      "source_commit": "d7619d2bd549",
+      "evidence": "Project-specific score-consistency implementation; leader-directed QA development",
+      "grant": "Original copyrightable implementation only to extent rights held by consenting team; no grant of embedded datasets, examples, third-party material or dependencies"
+    },
+    {
+      "path": "scripts/check_training_overlap.py",
+      "git_blob": "3a3219de6181928af4f9e032bbfa603c6fba09ff",
+      "source_commit": "f95ee49546c5",
+      "evidence": "Yasser member confirmation and README attribution; overlap recheck record",
+      "grant": "Original copyrightable implementation only to extent rights held by consenting team; no grant of embedded datasets, examples, third-party material or dependencies"
+    },
+    {
+      "path": "scripts/demo_preflight.py",
+      "git_blob": "1f157ce314df576e1554822a8130bc11c5c23325",
+      "source_commit": "7a35c4970462",
+      "evidence": "Leader-directed RC3 local launcher verification; PR19",
+      "grant": "Original copyrightable implementation only to extent rights held by consenting team; no grant of embedded datasets, examples, third-party material or dependencies"
+    },
+    {
+      "path": "scripts/local_latency_audit.py",
+      "git_blob": "3a6338fa7e921869bda9bc67cf0d82479e58d73b",
+      "source_commit": "58ac8fe662f4",
+      "evidence": "Leader-directed historical latency verifier; PR16",
+      "grant": "Original copyrightable implementation only to extent rights held by consenting team; no grant of embedded datasets, examples, third-party material or dependencies"
+    },
+    {
+      "path": "scripts/relink_v3_r2.py",
+      "git_blob": "de09eb758279fee2229eafe5b41f9c768625ff60",
+      "source_commit": "f95ee49546c5",
+      "evidence": "Yasser member confirmation and README attribution; linkage and replay records",
+      "grant": "Original copyrightable implementation only to extent rights held by consenting team; no grant of embedded datasets, examples, third-party material or dependencies"
+    },
+    {
+      "path": "scripts/start_demo.sh",
+      "git_blob": "986e1844589b925b9f7528562da5f038abcf6976",
+      "source_commit": "7a35c4970462",
+      "evidence": "Leader-directed RC3 launch configuration; PR18/19",
+      "grant": "Original copyrightable implementation only to extent rights held by consenting team; no grant of embedded datasets, examples, third-party material or dependencies"
+    }
+  ],
+  "review": {
+    "source_text_retrieved": true,
+    "provenance_history_reviewed": true,
+    "indicators_checked": [
+      "copyright and license notices",
+      "external source references",
+      "imports",
+      "embedded examples",
+      "project-specific functions"
+    ],
+    "limitations": [
+      "No external plagiarism or exhaustive copyright clearance",
+      "AI-assisted authorship is disclosed; no assertion that every line is copyrightable",
+      "Commit account is not proof of individual authorship",
+      "No relicensing of third-party material"
+    ],
+    "remaining_code_excluded_pending_file_level_provenance": true
+  },
+  "external_corpus_terms": "CC BY 4.0 versus CC BY-NC conflict and upstream generation API terms unresolved; not part of this grant",
+  "licence_text": "LICENSES/MIT.txt",
+  "scope_notice": "LICENSE",
+  "private_evidence_published": false
+}
