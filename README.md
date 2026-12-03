@@ -37,7 +37,7 @@ cd saudi-dialect-to-msa
 python -m venv .venv
 source .venv/bin/activate                                  # Windows: .venv\Scripts\activate
 pip install -r requirements.txt                            # pinned: streamlit 1.67.0, requests 2.34.2, pytest 9.2.0
-python -m pytest -q                                        # 297 passed, 1 skipped at the audited revision (private result files required)
+python -m pytest -q                                        # 301 passed, 1 skipped after PR #16 (private result files required)
 python -m src.validate_golden data/golden_v3_r2.jsonl      # 100 rows, 0 errors
 python scripts/relink_v3_r2.py                             # V3-R2 against the pre-training freeze: only label wording differs
 D2M_APP_ENGINE=mock streamlit run app/streamlit_app.py     # the app without a model
@@ -136,3 +136,7 @@ See [closure checklist](docs/V3_R2_CLOSURE_STATUS.md) and [2 December progress r
 
 
 **Local performance update (3 December):** historical CSV/JSON aggregates verified; a new offline verification and separate follow-up measurement tool is available. The original historical measurement script is still required for exact procedure provenance; no new real-model timing or completed team-voice recording is asserted. See [local performance and demo readiness](docs/LOCAL_PERFORMANCE_AND_DEMO.md).
+
+## Active release candidate RC1 — 3 December 2026
+
+[Release status and owners](docs/FINAL_RELEASE_RC1.md) | [active submission manifest](SUBMISSION_MANIFEST_V3_R2.json). The team package consolidates the RC1 report, unchanged Rev4 slides, recording guide, reproduced scores and checked latency evidence. PR #16 merged; post-merge CI run 47139219112 passed 301 tests (1 private-evidence skip). The actual historical CSV/JSON passed the new read-only verification tool. No fresh measurement or inference is asserted. The historical timing script, final team-voice video, individual confirmations, Hub/marker access and upstream licence scope remain outstanding. This is not a Blackboard submission.
