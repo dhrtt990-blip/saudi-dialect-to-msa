@@ -22,3 +22,7 @@ The six-page editorial review copy keeps member responsibilities and external so
 ## Access closure (4 December 2026)
 
 On 4 December 2026, the leader accepted the external-account access test after reviewing two member-supplied screenshots: access was granted on a distinct account, and PowerShell SHA-256 of a local 69,782,384-byte adapter matched the frozen V3-R1 digest. The member reports automatic approval, download from `travel-v3-r1/adapter_model.safetensors`, an account outside the team and anonymous HTTP 401. The screenshots do not independently establish the full download transaction, account independence or anonymous HTTP response. No new inference is claimed. Automatic gated access remains; final card approval, owner publication and post-publication readback are pending.
+
+## Leader approvals (4 December 2026)
+
+The project leader explicitly approved the contribution synthesis, the exact model-card content and the hash-verified Closure Review report. See [approval record](../review/leader_release_approvals_2026-12-04.json). These approvals supersede the earlier pending-approval statements above. The approved artifacts are pinned to their reviewed versions; neither PR #20 merge nor Hub publication nor Blackboard submission is authorized by these approvals. Group recording, marker-specific access arrangements, post-publication readback, final package and manifest checks remain open.
