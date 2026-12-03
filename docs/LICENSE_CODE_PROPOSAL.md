@@ -1,4 +1,6 @@
-# Proposed code licence — NOT ACTIVE
+# Historical code licence proposal — superseded by scoped decision
+
+This is the historical proposal, retained for traceability, not the current licensing instrument. All four members subsequently approved team-owned original code only. The operative scope and standard MIT text are in PR #21: https://github.com/dhrtt990-blip/saudi-dialect-to-msa/pull/21. The proposal itself grants no rights.
 
 The proposed MIT licence is for original code only where all relevant copyright holders agree. No permission is granted by this draft. On 3 December 2026 Yasser expressly agreed to MIT for team-owned code only; Mohammed, Musaad and the leader have not yet supplied explicit consent in the current record. This is not evidence that all rights holders have approved. Do not rename this file to LICENSE or mark the repository MIT until contributor consent and third-party rights checks are recorded.
 

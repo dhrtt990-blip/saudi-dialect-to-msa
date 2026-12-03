@@ -95,14 +95,16 @@
   "licence": {
     "adapter": "CC BY-NC 4.0 (existing team decision)",
     "base": "Apache 2.0",
-    "code": "MIT proposed only; no grant",
+    "code": "Four members approved scoped MIT; separate PR #21 records initial seven exact source versions; consult the merged scope notice for effective grant. No repository-wide licence.",
     "upstream_rights": "unresolved",
     "member_consents": {
       "yasser": "explicit code-only MIT consent relayed by leader",
-      "mohammed": "pending",
-      "musaad": "pending",
-      "leader": "pending"
-    }
+      "mohammed": "explicit team-owned-code-only consent; model, data, evaluation and private evidence excluded",
+      "musaad": "explicit team-owned-code-only consent; verify external rights and retain notices; model, data, evaluation and private evidence excluded",
+      "leader": "explicit authorization to implement MIT for code with supported team rights"
+    },
+    "code_licence_pr": 21,
+    "full_repository_licence": false
   },
   "leader_confirmation_pending": true,
   "final_release_submitted": false,
