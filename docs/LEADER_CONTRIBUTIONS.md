@@ -16,3 +16,7 @@ Abdulrahman Mastour Alharthi. This evidence-based synthesis is prepared at the l
 The leader's contribution is governance, review, explicit decisions and recorded ratings, not a claim of sole manual implementation. Detailed development provenance is retained in [the separate source record](DEVELOPMENT_PROVENANCE.md). Member-specific training, local runs and safety review remain credited to the respective members. The instructor's reported earlier approval is not direct evidence of approval of a specific final artifact.
 
 See [machine-readable record](../review/leader_contributions_2026-12-03.json). External-account access evidence was accepted by the leader on 4 December ([record](../review/hub_external_access_acceptance_2026-12-04.json)). Marker-specific access arrangements, final model-card approval/publication/readback, group recording, personal review of this synthesis and submission remain open.
+
+## Personal approval (4 December 2026)
+
+The leader explicitly approved the contribution synthesis as reviewed at commit `d5a26b60d8d5ca0509cf60255d3bba72d7170fde`. This supersedes the pending personal review above without extending the scope of the recorded contributions or changing prior attestations. See [approval record](../review/leader_release_approvals_2026-12-04.json).
