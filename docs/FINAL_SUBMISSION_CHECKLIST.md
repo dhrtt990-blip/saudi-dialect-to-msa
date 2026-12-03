@@ -48,3 +48,6 @@ Both sets 198/198, zero open disputes. Final judgments and settlement records ch
 ## Final QA gate — 3 December
 
 See [final quality assurance](FINAL_QUALITY_ASSURANCE.md) and [active submission manifest](../SUBMISSION_MANIFEST_V3_R2.json). Report and slides are aligned with the reproduced aggregate. The earlier video is 403.36 seconds but has synthetic narration; the team-voice recording is not complete. The repository model card is aligned; direct Hub read was unavailable and marker access remains unverified. Do not describe the package as submitted.
+
+
+**Local performance update (3 December):** historical CSV/JSON aggregates verified; a new offline verification and separate follow-up measurement tool is available. The original historical measurement script is still required for exact procedure provenance; no new real-model timing or completed team-voice recording is asserted. See [local performance and demo readiness](LOCAL_PERFORMANCE_AND_DEMO.md).

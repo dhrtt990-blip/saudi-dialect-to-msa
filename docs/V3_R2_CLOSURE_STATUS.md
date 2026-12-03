@@ -38,3 +38,6 @@ Raw CSV and JSON: 12 requests, mean 1.458397 s, median 0.940860 s, min 0.000160 
 ## Final quality assurance
 
 Report Rev4 and the two-slide deck match the accepted, byte-identically reproduced aggregate. See [QA checklist](FINAL_QUALITY_ASSURANCE.md). The original submission manifest is historical; use the active [V3-R2 manifest](../SUBMISSION_MANIFEST_V3_R2.json). Remaining: team-voice video, benchmark-script evidence, individual contribution/safety confirmations, Hub readback and access, licensing scope and Blackboard submission.
+
+
+**Local performance update (3 December):** historical CSV/JSON aggregates verified; a new offline verification and separate follow-up measurement tool is available. The original historical measurement script is still required for exact procedure provenance; no new real-model timing or completed team-voice recording is asserted. See [local performance and demo readiness](LOCAL_PERFORMANCE_AND_DEMO.md).

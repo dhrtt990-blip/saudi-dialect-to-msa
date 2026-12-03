@@ -133,3 +133,6 @@ The historical V2.2 evaluation has recorded automatic pass counts (71 baseline, 
 ## Closure status and latest progress
 
 See [closure checklist](docs/V3_R2_CLOSURE_STATUS.md) and [2 December progress record](review/v3_r2_group_b_approval_2026-12-02.json). Use the frozen dataset commit `31b8de5d38e5c44bc7eb7fcc92ea0b59d06cae71`, activation commit `bb4b3e358969bceae47fc6369d8a46c31115abaa` and cleanup commit `07340b20f29f58470b6da49357c35317906b0e9a` for exact version references.
+
+
+**Local performance update (3 December):** historical CSV/JSON aggregates verified; a new offline verification and separate follow-up measurement tool is available. The original historical measurement script is still required for exact procedure provenance; no new real-model timing or completed team-voice recording is asserted. See [local performance and demo readiness](docs/LOCAL_PERFORMANCE_AND_DEMO.md).

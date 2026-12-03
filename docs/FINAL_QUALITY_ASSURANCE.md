@@ -26,3 +26,6 @@ T1/T2 not met; T3/T4 met. Exact paired p = 0.07075554598122835. All three compar
 The mark allocations are not awarded grades. Target video duration 5–8 minutes satisfies the detailed guideline; local demo must include two normal requests and one actual failure. No private rating sheet, individual predictions or corpus rows are published. Upstream licence scope and marker evidence access remain open. Submit once via Blackboard by team leader before 14 December 2026 11:59 PM. No submission or final video was performed in QA.
 
 The Rev4 package is retained separately by the team; see [active manifest](../SUBMISSION_MANIFEST_V3_R2.json) for exact file digests. The original `SUBMISSION_MANIFEST.json` is a historical V2.2 snapshot.
+
+
+**Local performance update (3 December):** historical CSV/JSON aggregates verified; a new offline verification and separate follow-up measurement tool is available. The original historical measurement script is still required for exact procedure provenance; no new real-model timing or completed team-voice recording is asserted. See [local performance and demo readiness](LOCAL_PERFORMANCE_AND_DEMO.md).
