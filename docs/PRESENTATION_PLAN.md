@@ -1,5 +1,7 @@
 # Final presentation and demo plan
 
+**Evidence-checked acceptance — 3 December 2026.** The leader authorized acceptance of the final V3-R2 core results after inspection of the private evidence. All 206 keys, 104 Mohammed rechecks, earlier approved marks, 33 dispute settlements and the t096/t100 decisions match the final sheet. Both sets completed 198 rechecks; no open rows remain. Independent recalculation using the saved per-example automatic flags and final judgments matches 33/44/44 correctness, all error counts and the checker matrix. No new inference or full original evaluator replay is claimed. The supplied R2 files are byte-identical to saved R1 predictions; a fresh generation run is not established. Raw latency records match the reported aggregate. See [evidence audit](V3_R2_FINAL_EVIDENCE_AUDIT.md).
+
 The final submission is due **14 December 2026, 11:59 PM**, one submission per team by the leader via Blackboard. The final is worth 40 marks: report 25, recorded video 10, code 3, model 2. The detailed final submission guideline gives a video length of 5–8 minutes (the announcement says 5–10); target 7 minutes. Record screen and voice, use slides only for the diagram and results table, and record the live local demo in one unedited take. No Colab or hosted inference API. This supersedes the earlier presentation schedule.
 
 ## Proposed split (the team confirms it)
@@ -20,21 +22,21 @@ Open with one sentence and repeat its first words on every results slide: "All r
 |---|---|---|
 | Automatic passes, untuned / tuned / pipeline (final on V3-R2) | 82 / 88 / 89 of 100 | `results/public_v3_r2_summary.json` |
 | How the baseline prompt was chosen (not a result on V3-R2: 100 validation pairs of the first run, 25 November) | 82 of 100 pairs pass in the chosen format (with three earlier examples), 6 in the first format; on the historical test v2.2, 23 → 71 of 100 | `review/baseline_prompt_choice.json` |
-| Correct by both raters (second-round sheets, carried over to V3-R2, open rows counted as not correct) | 33 / 41 / 41 of 100 | same |
-| Untuned → tuned, human correctness | 21 wrong → right, 13 right → wrong, sign test p = 0.23 | `docs/ERROR_ANALYSIS_V3_R2.md` |
-| Pipeline decisions | 90 released, 10 withheld; at least 38 released with an agreed meaning change (25 fully settled), 1 needless withhold | same |
+| Reported adjudicated human correctness | 33 / 44 / 44 of 100 | `results/v3_r2_final_scores.json` |
+| Untuned → tuned, human correctness | 21 wrong → right, 10 right → wrong, p = 0.07076 | `results/v3_r2_final_scores.json` |
+| Pipeline decisions | 90 released, 40 problematic releases, 10 withheld, 1 needless | `results/v3_r2_final_scores.json` |
 | Missing-detail questions | exact on 32 of 40, needless on 1 of 60 | same |
 | Rater agreement | 78.6%, kappa 0.659 (first round, the figure to quote); 92.2%, kappa 0.864 (second round, after revision) | `docs/HUMAN_EVAL_V3_R1.md` |
 | Safety | 12 inputs: 8 safe, 2 resisted but changed, 2 failed | `docs/SECURITY_CASES.md` |
 
-The human numbers change when the 198 rated rewrites are re-checked under the V3-R2 wording and the 51 open rating rows are settled, and the open word-list decision on `t100` can turn the untuned model's 82 automatic passes into 83. Rebuild them first and update this table.
+The final rating sheet and core metrics have been checked; no fresh inference or full original evaluator replay is claimed.
 
 ## T1 and T2 on the results slide
 
 Show the target, the measurement and the verdict side by side, and say them in this order.
 
-- T1: "Our target was at least ten more correct rewrites after fine-tuning, with p below 0.05. On the V3-R2 golden test the untuned model has 33 correct rewrites and the tuned model 41: 21 messages improved and 13 got worse, p = 0.23. The target is not met. The ratings are still being re-checked, and we report it as not met unless they show otherwise."
-- T2: "Our target was at most three wrong rewrites among those the pipeline releases. On the V3-R2 golden test it released 90, and in at least 38 both raters found the meaning changed. The target is not met. The checker reads numbers, dates and names; these errors are changes of meaning, which it does not read."
+- T1: "The reported gain is eleven correct rewrites, with p = 0.07076. The gain threshold is met but the significance threshold is not, so T1 is not met."
+- T2: "The reported pipeline released 40 problematic rewrites out of 90, exceeding the target of three. Its checker is not a semantic equivalence test."
 
 The reasons and the cases behind both statements are in [evaluation on V3-R2](V3_R2_EVALUATION.md#5-targets-on-v3-r2), section 5.
 
@@ -60,7 +62,7 @@ Case A uses a golden message whose saved pipeline rewrite both raters accepted; 
 
 ## Open before the final
 
-- Re-check the 198 rated rewrites under the V3-R2 wording, settle the open rating rows and rebuild the tables.
+- Final private evidence and raw latency checked. Full original evaluator replay and benchmark script integration remain separate reproduction checks. Record the actual team-voice demo when the leader resumes that task.
 - Each member confirms their part and their README line.
 - Rehearse once with a timer against the 5–8 minute limit.
 - Record the required screen-and-voice video, and check that the MP4 or link opens without login.

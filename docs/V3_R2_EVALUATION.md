@@ -1,9 +1,28 @@
 # Evaluation on the V3-R2 golden test
 
-**Calibration checkpoint — 2 December 2026.** The team leader approved nine technical fact-mark revisions (Abdulrahman 4/86, Musaad 5/94) after reviewing the method against Yasser's 112 earlier judgments. This is a leader-authorized calibration of existing ratings, not a new independent blind rating or a new personal review by Musaad. The original apply tool accepted all 180 targeted re-check cells; exactly nine marks across seven outputs changed, and all 112 Yasser marks, verdicts, sources and actual outputs were preserved. Set A 94/198, set B 198/198; Mohammed's 104 re-checks remain. Current disagreements: 16 verdicts, 21 fact marks, zero overlap (37 distinct outputs), plus t100 and exact-output confirmation t096. These are post-calibration counts, not independent inter-rater agreement or final system scores. See [calibration approval record](../review/v3_r2_calibration_approval_2026-12-02.json).
+**Evidence-checked acceptance — 3 December 2026.** The leader authorized acceptance of the final V3-R2 core results after inspection of the private evidence. All 206 keys, 104 Mohammed rechecks, earlier approved marks, 33 dispute settlements and the t096/t100 decisions match the final sheet. Both sets completed 198 rechecks; no open rows remain. Independent recalculation using the saved per-example automatic flags and final judgments matches 33/44/44 correctness, all error counts and the checker matrix. No new inference or full original evaluator replay is claimed. The supplied R2 files are byte-identical to saved R1 predictions; a fresh generation run is not established. Raw latency records match the reported aggregate. See [evidence audit](V3_R2_FINAL_EVIDENCE_AUDIT.md).
+
+**Historical calibration checkpoint — 2 December 2026.** The team leader approved nine technical fact-mark revisions (Abdulrahman 4/86, Musaad 5/94) after reviewing the method against Yasser's 112 earlier judgments. This is a leader-authorized calibration of existing ratings, not a new independent blind rating or a new personal review by Musaad. The original apply tool accepted all 180 targeted re-check cells; exactly nine marks across seven outputs changed, and all 112 Yasser marks, verdicts, sources and actual outputs were preserved. Set A 94/198, set B 198/198; At that historical checkpoint Mohammed's 104 re-checks remained. Disagreements then: 16 verdicts, 21 fact marks, zero overlap (37 distinct outputs), plus t100 and exact-output confirmation t096. These are post-calibration counts, not independent inter-rater agreement or final system scores. See [calibration approval record](../review/v3_r2_calibration_approval_2026-12-02.json).
 
 
-Status on 28 November 2026. V3-R2 is the benchmark of record: every result of this project is reported on it. This page says what V3-R2 is, why the saved predictions hold for it, which numbers are final and which still wait for the raters.
+The numbered sections below are a historical snapshot dated 28 November 2026; their provisional counts and open items are not the 3 December aggregate. V3-R2 is the benchmark of record: every result of this project is reported on it. This page says what V3-R2 is, why the saved predictions hold for it, which numbers are final and which still wait for the raters.
+
+## Current published aggregate (PR #11)
+
+| System | Released / 100 | Automatic passes / 100 | Adjudicated correct / 100 |
+|---|---:|---:|---:|
+| Untuned + full prompt | 100 | 82 | 33 |
+| LoRA alone | 100 | 88 | 44 |
+| Full pipeline | 90 | 89 | 44 |
+
+| Target | Verified core outcome |
+|---|---|
+| T1 | Not met: +11 correct, 21 improved and 10 regressed, exact two-sided p = 0.07075554598122835 (threshold < 0.05) |
+| T2 | Not met: 40 problematic releases of 90 (limit 3) |
+| T3 | Met: 10 withheld, 1 needless (limits 15 and 5) |
+| T4 | Met: 32/40 exact missing-detail requests, 1/60 needless |
+
+The public score file is preserved byte-for-byte. The earlier sections below remain a historical record of the methodology and pre-adjudication state. The final private sheet and scoring log were received and checked; core scores and settlement counts match.
 
 ## 1. The benchmark
 
@@ -49,7 +68,7 @@ The three systems rewrote the 100 messages once, on 26 November 2026 (run record
 
 These are the digests the run recorded in `results/public_v3_r1_summary.json`. The files hold for V3-R2 because a model is given only `source`, and the pipeline only `source` and `must_keep`, and both are identical in the two files. The run record of the files is left as it is: it still names V3-R1. The link to V3-R2 is recorded separately in [`review/v3_r2_linkage.json`](../review/v3_r2_linkage.json).
 
-The team's private folder holds three files named `R2_predictions_*.jsonl`. They are byte-identical to the files above (same three digests). The comparison record next to them reports, for each system, 100 of 100 identical outputs, release decisions and statuses, and 206 rating keys of which 8 are unchanged. The scripts here reproduce those counts. The member who made them states (29 November 2026) that they come from a fresh local run of the three systems on the frozen V3-R2 file, which he then compared with the V3-R1 files byte for byte. The byte identity is confirmed here by digest. A stdout log of that evaluation, added to the team folder on 29 November (`R2_evaluation_stdout.log`, 477 bytes, SHA-256 `6b272512e9b920eb479a0c5b7b5654545495115ddea25ccb3efc38467af010ab`), shows the evaluator's closing summary with no ratings applied and the automatic counts given below: 82, 88 and 89 passes, 10, 11 and 0 released rewrites with a fact difference, questions on 33 of 40 incomplete messages and 1 needless question in 60. The fresh run itself remains his statement: it was not repeated for this page, the evaluator prints the same closing summary after a fresh run and after scoring saved predictions, the log has no timestamps, and the provenance file next to the files names code commit `16763e6` (the V3-R1 run used `229141e`).
+The private evidence received on 3 December holds three files named `R2_predictions_*.jsonl`. Each is byte-identical to the original saved R1 prediction file (100/100 records per system), with matching recorded digests. The earlier 29 November fresh-run statement is superseded by Mohammed's 3 December clarification: no independent evidence establishes a new generation run. Final scoring reused saved predictions; a new run is unnecessary solely for revised fact labels.
 
 Repeating that run needs the demo machine: the code the member's record names (`16763e6`; the V3-R1 run used `229141e`), the Ollama models `travel-v3-r1-base` and `travel-v3-r1-lora`, and `data/golden_v3_r2.jsonl` as the golden file. Its prediction files are then compared with the saved ones message by message:
 

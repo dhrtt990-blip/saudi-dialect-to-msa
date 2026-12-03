@@ -1,6 +1,8 @@
-# Final submission checklist — 2 December 2026
+# Final submission checklist — 3 December 2026
 
-**Calibration checkpoint — 2 December 2026.** The team leader approved nine technical fact-mark revisions (Abdulrahman 4/86, Musaad 5/94) after reviewing the method against Yasser's 112 earlier judgments. This is a leader-authorized calibration of existing ratings, not a new independent blind rating or a new personal review by Musaad. The original apply tool accepted all 180 targeted re-check cells; exactly nine marks across seven outputs changed, and all 112 Yasser marks, verdicts, sources and actual outputs were preserved. Set A 94/198, set B 198/198; Mohammed's 104 re-checks remain. Current disagreements: 16 verdicts, 21 fact marks, zero overlap (37 distinct outputs), plus t100 and exact-output confirmation t096. These are post-calibration counts, not independent inter-rater agreement or final system scores. See [calibration approval record](../review/v3_r2_calibration_approval_2026-12-02.json).
+**Evidence-checked acceptance — 3 December 2026.** The leader authorized acceptance of the final V3-R2 core results after inspection of the private evidence. All 206 keys, 104 Mohammed rechecks, earlier approved marks, 33 dispute settlements and the t096/t100 decisions match the final sheet. Both sets completed 198 rechecks; no open rows remain. Independent recalculation using the saved per-example automatic flags and final judgments matches 33/44/44 correctness, all error counts and the checker matrix. No new inference or full original evaluator replay is claimed. The supplied R2 files are byte-identical to saved R1 predictions; a fresh generation run is not established. Raw latency records match the reported aggregate. See [evidence audit](V3_R2_FINAL_EVIDENCE_AUDIT.md).
+
+**Historical calibration checkpoint — 2 December 2026.** The team leader approved nine technical fact-mark revisions (Abdulrahman 4/86, Musaad 5/94) after reviewing the method against Yasser's 112 earlier judgments. This is a leader-authorized calibration of existing ratings, not a new independent blind rating or a new personal review by Musaad. The original apply tool accepted all 180 targeted re-check cells; exactly nine marks across seven outputs changed, and all 112 Yasser marks, verdicts, sources and actual outputs were preserved. Set A 94/198, set B 198/198; At that historical checkpoint Mohammed's 104 re-checks remained. Disagreements then: 16 verdicts, 21 fact marks, zero overlap (37 distinct outputs), plus t100 and exact-output confirmation t096. These are post-calibration counts, not independent inter-rater agreement or final system scores. See [calibration approval record](../review/v3_r2_calibration_approval_2026-12-02.json).
 
 Source: NLP Course Project: Final Submission Guidelines, two pages, and the instructor's Blackboard announcement supplied by the team leader. The official deadline is 14 December 2026 at 11:59 PM; one submission per team through Blackboard by the group leader. The detailed video table specifies 5–8 minutes, which satisfies the announcement's 5–10 minute window.
 
@@ -28,9 +30,9 @@ Source: NLP Course Project: Final Submission Guidelines, two pages, and the inst
 
 | Date (December 2026) | Owner | Evidence |
 |---|---|---|
-| 2–4 | Mohammed | 104 remaining set A key-fact re-checks; confirm prior zero marks and exact t096 output |
-| 4–5 | All raters | Regenerate adjudication after all re-checks; resolve open rows and t100 |
-| 5–6 | Yasser | Apply final decisions and rebuild metrics with relink; retain original targets, confirm aggregate matches |
+| 3 Dec | Mohammed and leader | Completed: 18 evidence files received; 104 approved answers, final sheet and log checked |
+| 3 Dec | Leader | Completed: 33 settlements and t096/t100 matched; technical explanations recorded separately; no verdict changes |
+| 5–6 | Team | Reproduce original evaluator from final sheet on clean environment; core counts already independently checked |
 | 3–5 | Mohammed | Measure local per-request latency, record hardware, model and method; check two normal requests and one failure |
 | 3–9 | All, coordinated by leader | PDF with ten sections, actual examples, diagram, provenance, correct numbers |
 | 8–10 | All | Record required video; check duration and playback |
@@ -39,4 +41,4 @@ Source: NLP Course Project: Final Submission Guidelines, two pages, and the inst
 
 ## Current evidence boundary
 
-Set B 198/198; set A 94/198 according to the recorded approval and successful apply run. No final human scores claimed. Keep detailed outputs and workbooks private, with a suitable course-approved access arrangement for the marker. The team's chosen licence does not settle upstream permissions. Preserve frozen V3-R2 and the three prediction files. No retraining or score changes are required solely to meet the submission format.
+Both sets 198/198, zero open disputes. Final judgments and settlement records checked; core results accepted. Raw timing records verified. Final recording and benchmark script integration deferred. Keep detailed outputs and workbooks private, with a suitable course-approved access arrangement for the marker. The team's chosen licence does not settle upstream permissions. Preserve frozen V3-R2 and the three prediction files. No retraining or score changes are required solely to meet the submission format.

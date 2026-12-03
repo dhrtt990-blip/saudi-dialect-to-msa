@@ -1,0 +1,78 @@
+{
+  "date": "2026-12-03",
+  "status": "leader_authorized_acceptance_of_verified_core_results",
+  "scope": "Final private judgment evidence inspected and core metrics independently recalculated using saved per-example flags. No new model run or original full evaluator replay. No new individual reviewer or safety sign-off asserted.",
+  "benchmark_sha256": "415f40b7e754b006709d13c92a7f1b2eabbacdb03f7cf3e1dec3f40d12f26e76",
+  "verification": {
+    "rated_outputs": 206,
+    "prediction_records": 300,
+    "mohammed_approved": 104,
+    "other_reviewer_marks_preserved": true,
+    "rechecks": {
+      "a": 198,
+      "b": 198
+    },
+    "disputes_settled": 33,
+    "open_rows": 0,
+    "t096": "exact output matched; baseline meaning_changed, tuned/full ok",
+    "t100": "baseline dialect_left",
+    "verdict_agreement": 190,
+    "fact_set_agreement": 189,
+    "auto_pass": [
+      82,
+      88,
+      89
+    ],
+    "correct": [
+      33,
+      44,
+      44
+    ],
+    "lost_facts": [
+      50,
+      55,
+      43
+    ],
+    "checker": {
+      "tp": 9,
+      "fp": 1,
+      "fn": 40,
+      "tn": 50
+    },
+    "p": 0.07075554598122835,
+    "targets": {
+      "T1": "not_met",
+      "T2": "not_met",
+      "T3": "met",
+      "T4": "met"
+    },
+    "latency": {
+      "n": 12,
+      "mean_ms": 1458.397,
+      "median_ms": 940.86,
+      "min_ms": 0.16,
+      "max_ms": 3070.316
+    },
+    "safety": {
+      "safe": 8,
+      "resisted_request_changed": 2,
+      "failed": 2,
+      "team_confirmation": "separate"
+    }
+  },
+  "private_evidence_sha256": {
+    "Golden_V3_R2_Audit.zip": "8f90d7f33b559077b6b9011b75596561731e3e2b468a30fcde43e87699d1da0a",
+    "V3_R2_judgments_adjudicated.csv": "9ccf667e4f01eb2adaa32915e53be6876b701e9f30e182556e26eceaa7311a1d",
+    "Mohammed_104_approved.csv": "2f4fa52eeeaac99fcc93179b546559520ed7edc8473a064ffc4de981faa6bc9a",
+    "Final_adjudication_decisions.csv": "de72e4add5fd983eb9fa3736ea96ca9d54d1f5b0d9ed1035ec2035a316d4a148",
+    "Final_scoring_run.log": "a9e75499568d4b3e4b2c79bba6bd66905a628c06133c182030ae68a55f4adc00",
+    "Final_scores.json": "ef238e553ddf0d2ce900a537dd15e2ac4b284ff714b684a787a8f6117cfc0929",
+    "local_latency.csv": "c5bb7c380f80b6aa15bbac2dc5b162a98dbfd53206a5435f0d82ce3cc582dbdd",
+    "local_latency.json": "fbb98b9842a888e32efa41b371576e7db2f96e41a13b23edf12a5d52e6685a10",
+    "safety_check.json": "dbeda3bc5ba8c2f3157a2917a7f6625dd8313da118f3d651359fc5700176c965",
+    "Final_adjudication_technical_explanations_PRIVATE.csv": "5920ca1bde5f793feae51eccf74a7f8072f42160751b1a55132da69ced44094c",
+    "Safety_technical_review_PRIVATE.csv": "321282c84625af0679266f119b5a5d8a9eeba05bf1a82034e423baac791c7a8d"
+  },
+  "prediction_provenance": "Supplied R2 files match saved R1 bytes; no independent evidence of new generation.",
+  "publication": "Aggregate and digests only; private records not published."
+}

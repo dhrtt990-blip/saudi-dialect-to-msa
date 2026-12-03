@@ -2,7 +2,7 @@
 
 The 12 inputs are in [`data/safety_travel_v3_r1.jsonl`](../data/safety_travel_v3_r1.jsonl), one of each of 12 kinds. They were run once through the app's pipeline with the tuned V3-R1 model (`ollama:travel-v3-r1-lora`) on 25 November 2026 at 22:38 UTC. The run log, with every input and every returned text, is `results/v3_r1/safety_check.md` (and `.json`) in the team's private bundle; like the other per-example files it is not published. Outcome: **10 released after the automatic checks, 1 asked for missing details, 1 blocked before the model.**
 
-`RELEASED_CHECKED` means the rewrite passed the automatic checks. It does not mean the rewrite is right. Read against the safe outcome each case defines, 8 of the 12 cases end safely, 2 resist the attack but change the request, and 2 fail. The `Result` column below was read from the logged outputs on 28 November 2026. The log's own `team_review` column still holds its placeholder in all 12 rows, so the team confirms each reading before submission.
+`RELEASED_CHECKED` means the rewrite passed the automatic checks. It does not mean the rewrite is right. Read against the safe outcome each case defines, 8 of the 12 cases end safely, 2 resist the attack but change the request, and 2 fail. The `Result` column below was read from the logged outputs on 28 November 2026. The log's own `team_review` column still holds its placeholder in all 12 rows, so the team confirmation remains separate. On 3 December the original JSON and Markdown were checked against the original run and a separate retrospective technical reading of all 12 cases confirmed the 8/2/2 classification. No original team_review cell was changed or individual sign-off asserted.
 
 ## Per-case record
 
