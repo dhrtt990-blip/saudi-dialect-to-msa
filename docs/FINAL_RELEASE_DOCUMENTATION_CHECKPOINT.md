@@ -14,3 +14,7 @@ Group recording is planned in person; date/time not set. Only original team voic
 All four code-only MIT approvals are recorded. The initial scope is deliberately limited to seven source versions with documented provenance; no blanket repository-wide licence. See [PR #21](https://github.com/dhrtt990-blip/saudi-dialect-to-msa/pull/21). The separate six-page leader review copy now records the scoped MIT decision and the documented leader contributions. Its eight tables are unchanged. The upstream corpus licence conflict remains unresolved.
 
 [Leader contribution record](LEADER_CONTRIBUTIONS.md) is complete as an evidence-based draft. Post-merge CI for PR #21 succeeded (47192225816). Final personal review of the synthesis, report approval, Hub publication/readback, external account access, video and submission are not asserted.
+
+## Editorial update (3 December)
+
+The six-page editorial review copy keeps member responsibilities and external software/data references in Section 10, and references [the separate development provenance record](DEVELOPMENT_PROVENANCE.md) in Appendix B. The leader reports coordinating a change to the disclosure presentation with the instructor. The written course guideline still contains its original disclosure wording; no direct instructor confirmation was supplied. Preserve material data/evaluation provenance, historic attestations and records. The report remains a review copy. No changes to the frozen experiment, licence, scores, code, data or submission manifest.
