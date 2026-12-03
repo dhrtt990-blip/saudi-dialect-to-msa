@@ -50,3 +50,7 @@ Section 10 is limited to documented member roles and technical sources/software.
 - `Travel_V3-R2_Report_Closure_Review.docx`: SHA-256 `518088c226bc713e4c49afa420187da4dc1bea2e5ca848caa3c1b6fc97960974`.
 - `Travel_V3-R2_Report_Closure_Review.pdf`: SHA-256 `b2ba466e1e51df486edbac0beb8ce0fb20fbac7058f4d49e729589a0f72dbf2a`.
 - External-account access evidence accepted on 4 December; marker-specific arrangements, card publication/readback, final leader review, recording and submission remain pending. The separate provenance record, methods and original RC3 files remain intact. Review files are held separately; the submission manifest remains unchanged.
+
+## Leader approval (4 December 2026)
+
+The leader approved the exact Closure Review DOCX and PDF identified by the SHA-256 digests above, rechecked against the actual files. See [approval record](../review/leader_release_approvals_2026-12-04.json). This supersedes the pending approval status of the review copy; no report bytes were changed. Packaging, final manifest verification and submission remain separate steps. No merge or publication authorized.
