@@ -91,5 +91,12 @@
     "tables_preserved": 8,
     "source_review_docx_sha256": "4c602e80a280b1895b9b2b8a9292145a925b8a645769bd30682c61853529eeea"
   },
-  "final_submission": false
+  "final_submission": false,
+  "superseding_leader_approval": {
+    "date": "2026-12-04",
+    "record": "leader_release_approvals_2026-12-04.json",
+    "personal_review_of_synthesis_pending": false,
+    "approved": true,
+    "historical_fields_preserved": true
+  }
 }
