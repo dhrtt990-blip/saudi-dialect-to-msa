@@ -1,4 +1,6 @@
-# Section 10 — proposed update for the existing RC3 report
+# Section 10 — report revision and approval history
+
+Current status (4 December): Closure Review report approved by the leader. A status-only submission candidate is verified but awaits approval of its exact new file digests ([candidate receipt](../review/submission_report_candidate_2026-12-04.json)). The following dated review receipts are retained for traceability.
 
 Applied to a separate documentation-review copy of the exact editable RC3 source after checking its SHA-256, existing wording and preserving all eight tables. See the report receipt below. Do not replace the report with this excerpt. This is a draft, not an adopted submission report.
 
@@ -44,7 +46,7 @@ On 4 December 2026, the leader accepted the external-account access test after r
 
 Section 10 is limited to documented member roles and technical sources/software. The original written guideline and the separate development provenance record remain intact. Methodological disclosures, prior attestations, original results and historical review copies are retained. The leader contribution synthesis, final card and report still require approval. This is a review draft, not a final submission.
 
-## Closure review copy — 4 December 2026 (not approved)
+## Closure review copy — 4 December 2026 (historical pre-approval receipt)
 
 - Source: `Travel_V3-R2_Report_Section10_Review.docx` (SHA-256 `3015448858d49c3e4d5d4479d4b61caa86271856122f24b56e01e48af21e5c15`). The closure copy updates the cover/footer dates and Appendix B access status only; all eight table XML bodies are unchanged. Six pages; pages 2–5 differ visually only in the footer date.
 - `Travel_V3-R2_Report_Closure_Review.docx`: SHA-256 `518088c226bc713e4c49afa420187da4dc1bea2e5ca848caa3c1b6fc97960974`.
@@ -54,3 +56,7 @@ Section 10 is limited to documented member roles and technical sources/software.
 ## Leader approval (4 December 2026)
 
 The leader approved the exact Closure Review DOCX and PDF identified by the SHA-256 digests above, rechecked against the actual files. See [approval record](../review/leader_release_approvals_2026-12-04.json). This supersedes the pending approval status of the review copy; no report bytes were changed. Packaging, final manifest verification and submission remain separate steps. No merge or publication authorized.
+
+## Submission candidate (4 December 2026)
+
+The approved Closure Review source was used without altering methods, results, member roles, source disclosures or tables. Only the cover status and Appendix B approval-status sentence changed. Six pages; all eight table XML bodies equal; pages 2–5 visually identical. The actual DOCX and PDF were generated and hashed; exact candidate approval is pending. See [candidate receipt](../review/submission_report_candidate_2026-12-04.json). The existing RC3 manifest and its hashes remain unchanged pending final package verification.
