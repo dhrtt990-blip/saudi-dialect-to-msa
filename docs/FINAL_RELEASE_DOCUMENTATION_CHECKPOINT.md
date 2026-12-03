@@ -4,8 +4,8 @@
 
 - All member technical work and contribution statements are accepted; external-account access evidence accepted on 4 December.
 - Leader contribution synthesis, exact model-card content and Closure Review report approved ([approval record](../review/leader_release_approvals_2026-12-04.json)).
-- Submission report candidate prepared from the approved source with status-only edits and verified new digests; exact-file approval pending ([candidate receipt](../review/submission_report_candidate_2026-12-04.json)).
-- Remaining: explicit merge and publication authorizations, Hub owner publication/readback, marker-specific access, recording and video approval, final package/manifest verification and Blackboard submission. RC3 remains frozen. The current manifest is a retained RC3 record until the final package is actually verified.
+- Submission report candidate prepared from the approved source with status-only edits and verified new digests; exact-file approval granted on 4 December ([candidate receipt](../review/submission_report_candidate_2026-12-04.json)).
+- Remaining: execute the authorized merge after final checks, then Hub owner publication/readback, marker-specific access, recording and video approval, final package/manifest verification and Blackboard submission. RC3 remains frozen. The current manifest is a retained RC3 record until the final package is actually verified.
 
 ## Historical checkpoint (3–4 December, before leader approvals)
 
@@ -32,6 +32,10 @@ The six-page editorial review copy keeps member responsibilities and external so
 
 On 4 December 2026, the leader accepted the external-account access test after reviewing two member-supplied screenshots: access was granted on a distinct account, and PowerShell SHA-256 of a local 69,782,384-byte adapter matched the frozen V3-R1 digest. The member reports automatic approval, download from `travel-v3-r1/adapter_model.safetensors`, an account outside the team and anonymous HTTP 401. The screenshots do not independently establish the full download transaction, account independence or anonymous HTTP response. No new inference is claimed. Automatic gated access remains; final card approval, owner publication and post-publication readback are pending.
 
-## Leader approvals (4 December 2026 — current decision)
+## Leader approvals (4 December 2026 — earlier decision)
 
 The project leader explicitly approved the contribution synthesis, the exact model-card content and the hash-verified Closure Review report. See [approval record](../review/leader_release_approvals_2026-12-04.json). These approvals supersede the earlier pending-approval statements above. The approved artifacts are pinned to their reviewed versions; neither PR #20 merge nor Hub publication nor Blackboard submission is authorized by these approvals. Group recording, marker-specific access arrangements, post-publication readback, final package and manifest checks remain open.
+
+## Submission candidate and release authorization (4 December 2026)
+
+The leader approved the exact submission candidate DOCX and PDF digests and authorized PR #20 merge after final checks, and instructions to Yasser to publish the already approved card only after successful merge. See [candidate approval](../review/submission_report_candidate_2026-12-04.json). This supersedes earlier authorization limits for these actions only. Publication/readback, marker-specific access, recording, final package and submission remain to be verified. No Blackboard submission authorized.
