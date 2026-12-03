@@ -34,3 +34,7 @@ Do not copy suggested judgments into final human columns or claim independent ag
 ## Local measurement
 
 Raw CSV and JSON: 12 requests, mean 1.458397 s, median 0.940860 s, min 0.000160 s, max 3.070316 s. All statuses match expectations. The 2 December measurement includes pipeline and repair but excludes browser rendering; not repeated in this audit. Integration of the benchmark script and the team-voice video is deferred by the leader. Marker access, upstream licence scope and Blackboard submission remain open.
+
+## Final quality assurance
+
+Report Rev4 and the two-slide deck match the accepted, byte-identically reproduced aggregate. See [QA checklist](FINAL_QUALITY_ASSURANCE.md). The original submission manifest is historical; use the active [V3-R2 manifest](../SUBMISSION_MANIFEST_V3_R2.json). Remaining: team-voice video, benchmark-script evidence, individual contribution/safety confirmations, Hub readback and access, licensing scope and Blackboard submission.

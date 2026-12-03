@@ -36,7 +36,7 @@ Source: NLP Course Project: Final Submission Guidelines, two pages, and the inst
 | 3 Dec | Leader | Completed: 33 settlements and t096/t100 matched; technical explanations recorded separately; no verdict changes |
 | 3 Dec | Leader | Completed: clean checkout, 297 tests passed (1 private-evidence skip), original scoring replay byte-identical to accepted aggregate |
 | 3–5 | Mohammed | Local latency evidence checked; integrate benchmark script and confirm local demo when resumed |
-| 3–9 | All, coordinated by leader | PDF with ten sections, actual examples, diagram, provenance, correct numbers |
+| 3 Dec | Leader | Rev4 report and two-slide deck quality-checked; confirm individual contributions, benchmark-script evidence and access before release |
 | 8–10 | All | Record required video; check duration and playback |
 | 10–12 | Leader and team | Confirm marker access to evidence and Hub, licence scope, member contributions and consistency; clean checkout already verified |
 | 13 | Leader | Submit the four items to Blackboard; retain receipt |
@@ -44,3 +44,7 @@ Source: NLP Course Project: Final Submission Guidelines, two pages, and the inst
 ## Current evidence boundary
 
 Both sets 198/198, zero open disputes. Final judgments and settlement records checked; core results accepted. Raw timing records verified. Final recording and benchmark script integration deferred. Keep detailed outputs and workbooks private, with a suitable course-approved access arrangement for the marker. The team's chosen licence does not settle upstream permissions. Preserve frozen V3-R2 and the three prediction files. No retraining or score changes are required solely to meet the submission format.
+
+## Final QA gate — 3 December
+
+See [final quality assurance](FINAL_QUALITY_ASSURANCE.md) and [active submission manifest](../SUBMISSION_MANIFEST_V3_R2.json). Report and slides are aligned with the reproduced aggregate. The earlier video is 403.36 seconds but has synthetic narration; the team-voice recording is not complete. The repository model card is aligned; direct Hub read was unavailable and marker access remains unverified. Do not describe the package as submitted.
