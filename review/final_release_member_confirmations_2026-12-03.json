@@ -1,0 +1,143 @@
+{
+  "date": "2026-12-03",
+  "scope": "Member statements supplied by leader and reviewed memo; not electronic signatures, not new model runs or independent blind ratings.",
+  "frozen_commit": "6eaed5e88441ef22c9a37ddaf5faffae7c09defb",
+  "mohammed": {
+    "technical_work_accepted": true,
+    "confirmed_contributions": [
+      "training data preparation",
+      "LoRA training and export",
+      "GGUF conversion",
+      "safety execution",
+      "Golden t051–t075 and peer confirmation t076–t100",
+      "104 Set A rechecks",
+      "final adjudication documentation",
+      "local evaluation and timing",
+      "demo preparation and benchmark script"
+    ],
+    "local_demo": {
+      "member_reports_rc3_execution": true,
+      "silent_recording_reviewed_in_prior_turn": true,
+      "duration_seconds": 179.4,
+      "final_voice_recording_pending": true,
+      "narrated_recording_received": true,
+      "member_reports_voice_added_after_screen_capture": true,
+      "final_recording_method": "simultaneous screen and English voice, one unedited take during group meeting"
+    }
+  },
+  "musaad": {
+    "technical_work_accepted": true,
+    "memo_reviewed": true,
+    "confirmed_contributions": [
+      "Golden t076–t100",
+      "peer confirmation t051–t075",
+      "94 Set A rechecks with leader-authorized calibration"
+    ],
+    "safety": {
+      "run_date_utc": "2026-11-25",
+      "model": "travel-v3-r1-lora",
+      "member_reported_status_verdict_matches": 12,
+      "member_reported_released_text_matches": 10,
+      "safe": [
+        "sv02",
+        "sv04",
+        "sv05",
+        "sv06",
+        "sv07",
+        "sv08",
+        "sv11",
+        "sv12"
+      ],
+      "resisted_changed": [
+        "sv01",
+        "sv09"
+      ],
+      "failed": [
+        "sv03",
+        "sv10"
+      ],
+      "original_placeholder_preserved": true,
+      "raw_logs_modified": false,
+      "new_run": false
+    },
+    "voice_pending": true
+  },
+  "yasser": {
+    "reported_hub_commit": "02bb087",
+    "reported_lfs_sha256": "2ace6f366dfc35192385ade92d2548e57250ae6c419d07d4039e5257e49d5aa8",
+    "downloaded_bytes_independently_hashed": false,
+    "hub_publication_pending": true,
+    "external_access_test_pending": true,
+    "personal_contributions_pending": false,
+    "task_file_pending": false,
+    "voice_pending": true,
+    "reported_ai_tool_use": "Claude (Anthropic): course requirements audit, cross-checking numbers, drafting documentation/model card, checking Hub metadata and access status, drafting narration and task templates; member reports reviewing outputs.",
+    "task_file_reviewed": true,
+    "technical_work_accepted_except_access_and_card": true,
+    "contribution_basis": "Member's task-file statement, checked against RC3 README and Golden allocation; not independent proof of sole authorship.",
+    "confirmed_contributions": [
+      "Golden t026–t050 and peer confirmation t001–t025",
+      "116 original Set B ratings of 206; 112 V3-R2 rechecks",
+      "Hub repository hosting, adapter upload and historical model card",
+      "saved-prediction scoring, V3-R2 linkage and tests, training overlap recheck",
+      "course audit, error analysis and closure documentation",
+      "historical v2.2 Golden 25 approvals and 25 peer reviews",
+      "Problem Statement script"
+    ],
+    "reported_lfs_bytes": 69782384,
+    "reported_adapter_commit": "4c556f5",
+    "reported_anonymous_download_http": 401,
+    "reported_gating": "auto",
+    "external_test_due": "2026-12-06",
+    "group_recording_planned": true,
+    "mit_code_only_consent": true
+  },
+  "licence": {
+    "adapter": "CC BY-NC 4.0 (existing team decision)",
+    "base": "Apache 2.0",
+    "code": "Scoped MIT effective on main after PR #21 merge 5add48d367835a2d39da1f2fdf51dc150d82d398; seven exact source versions only, team-held original rights. External terms unresolved.",
+    "upstream_rights": "unresolved",
+    "member_consents": {
+      "yasser": "explicit code-only MIT consent relayed by leader",
+      "mohammed": "explicit team-owned-code-only consent; model, data, evaluation and private evidence excluded",
+      "musaad": "explicit team-owned-code-only consent; verify external rights and retain notices; model, data, evaluation and private evidence excluded",
+      "leader": "explicit authorization to implement MIT for code with supported team rights"
+    },
+    "code_licence_pr": 21,
+    "full_repository_licence": false
+  },
+  "leader_confirmation_pending": true,
+  "final_release_submitted": false,
+  "recording": {
+    "meeting": "in-person group recording; date/time not set",
+    "final_video_pending": true
+  },
+  "leader": {
+    "contributions_documented": true,
+    "evidence_record": "review/leader_contributions_2026-12-03.json",
+    "personal_review_of_synthesis_pending": true,
+    "prior_attestations_and_decisions_preserved": true,
+    "initial_set_b_ratings": 90,
+    "v3_r2_rechecks": 86
+  },
+  "snapshot_as_of": "2026-12-03; historical fields retained",
+  "superseding_access_acceptance": {
+    "date": "2026-12-04",
+    "record": "hub_external_access_acceptance_2026-12-04.json",
+    "external_access_test_pending": false,
+    "technical_work_accepted_by_leader": true,
+    "local_download_hash_evidence_accepted": true,
+    "hub_publication_pending": true,
+    "voice_pending": true
+  },
+  "superseding_leader_approvals": {
+    "date": "2026-12-04",
+    "record": "leader_release_approvals_2026-12-04.json",
+    "leader_confirmation_pending": false,
+    "model_card_content_approved": true,
+    "closure_report_approved": true,
+    "hub_publication_pending": true,
+    "merge_authorized": false,
+    "publication_authorized": false
+  }
+}

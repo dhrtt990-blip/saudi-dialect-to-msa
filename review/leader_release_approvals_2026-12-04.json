@@ -1,0 +1,49 @@
+{
+  "date": "2026-12-04",
+  "authority": "Project leader",
+  "basis": "Explicit approval in project conversation; not a digital signature or instructor approval.",
+  "reviewed_commit": "d5a26b60d8d5ca0509cf60255d3bba72d7170fde",
+  "frozen_experiment_commit": "6eaed5e88441ef22c9a37ddaf5faffae7c09defb",
+  "approvals": {
+    "leader_contributions": {
+      "approved": true,
+      "path": "docs/LEADER_CONTRIBUTIONS.md",
+      "git_blob": "5bff40f2244f3c4645fd4ce5f2432c5039619a04"
+    },
+    "model_card_content": {
+      "approved": true,
+      "path": "docs/HF_MODEL_CARD_DRAFT.md",
+      "git_blob": "7cd9521dccfec757415defa6ec3dd74dfc2ad4b2",
+      "publication_authorized": false
+    },
+    "closure_report": {
+      "approved": true,
+      "docx": {
+        "name": "Travel_V3-R2_Report_Closure_Review.docx",
+        "sha256": "518088c226bc713e4c49afa420187da4dc1bea2e5ca848caa3c1b6fc97960974"
+      },
+      "pdf": {
+        "name": "Travel_V3-R2_Report_Closure_Review.pdf",
+        "sha256": "b2ba466e1e51df486edbac0beb8ce0fb20fbac7058f4d49e729589a0f72dbf2a"
+      },
+      "both_file_hashes_rechecked": true
+    }
+  },
+  "authorization": {
+    "documentation_only": true,
+    "pr20_merge_authorized": false,
+    "hub_publication_authorized": false,
+    "submission_authorized": false
+  },
+  "remaining": [
+    "explicit merge authorization",
+    "explicit Hub publication authorization",
+    "post-publication readback",
+    "marker-specific access arrangements",
+    "group recording and video approval",
+    "final package and manifest verification",
+    "Blackboard submission"
+  ],
+  "historical_records_preserved": true,
+  "final_submission": false
+}

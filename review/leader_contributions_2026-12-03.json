@@ -1,0 +1,102 @@
+{
+  "date": "2026-12-03",
+  "leader": "Abdulrahman Mastour Alharthi",
+  "basis": "Project records and leader instructions; current request authorizes preparing documentation, not a new signed or blanket personal attestation. Prior explicit decisions remain recorded; leader review of this synthesis pending.",
+  "frozen_experiment_commit": "6eaed5e88441ef22c9a37ddaf5faffae7c09defb",
+  "licence_merge": "5add48d367835a2d39da1f2fdf51dc150d82d398",
+  "contributions": [
+    {
+      "area": "Repository and project coordination",
+      "claim": "Repository maintainer, project setup, code upload, version control and coordination of approvals",
+      "basis": [
+        "README.md"
+      ],
+      "type": "documented role"
+    },
+    {
+      "area": "Golden test governance",
+      "claim": "V2.2 and V3 approvals, each 25 own plus 25 reciprocal; V3 t001–t025 and peer t026–t050; leader-attested supervision and benchmark freezes",
+      "basis": [
+        "review/approval_attestation.json",
+        "review/v3_approval_attestation.json",
+        "docs/GOLDEN_V3_TEAM_APPROVAL.md"
+      ],
+      "type": "recorded leader attestation; not digital signatures"
+    },
+    {
+      "area": "Set B evaluation",
+      "initial_ratings": 90,
+      "v3_r2_rechecks": 86,
+      "claim": "Reviewed suggestion-assisted ratings; authorized calibration including four of 86 own fact-mark revisions and five of 94 Musaad marks",
+      "basis": [
+        "README.md",
+        "review/v3_r2_group_b_approval_2026-12-02.json",
+        "review/v3_r2_calibration_approval_2026-12-02.json"
+      ],
+      "type": "documented participant approval; not independent blind rating"
+    },
+    {
+      "area": "Evidence-based adjudication and acceptance",
+      "claim": "Authorized acceptance after verification of final judgments and settled disputes; retained T1/T2 failures and T3/T4 successes",
+      "basis": [
+        "review/v3_r2_final_evidence_acceptance_2026-12-03.json",
+        "results/v3_r2_final_scores.json"
+      ],
+      "type": "leader decision; technical verification performed with AI assistance"
+    },
+    {
+      "area": "Reproducibility and release QA",
+      "claim": "Directed and reviewed AI-assisted evidence audit, original saved-prediction replay, release QA, RC1–RC3 and documentation closure",
+      "basis": [
+        "review/v3_r2_reproducibility_audit_2026-12-03.json",
+        "docs/FINAL_QUALITY_ASSURANCE.md",
+        "docs/FINAL_RELEASE_RC3.md",
+        "https://github.com/dhrtt990-blip/saudi-dialect-to-msa/pull/20"
+      ],
+      "type": "delegated technical workflow; no claim of sole manual implementation or new inference"
+    },
+    {
+      "area": "Licensing",
+      "claim": "Collected four members' consents and explicitly authorized scoped MIT for seven exact original-code versions only",
+      "basis": [
+        "review/code_mit_approval_2026-12-03.json",
+        "docs/CODE_LICENSE_SCOPE.md",
+        "https://github.com/dhrtt990-blip/saudi-dialect-to-msa/pull/21"
+      ],
+      "type": "explicit approval"
+    },
+    {
+      "area": "Presentation and final submission",
+      "claim": "Coordinates group recording; assigned System Design and Lessons Learnt; scripts prepared with AI assistance",
+      "basis": [
+        "docs/FINAL_GROUP_RECORDING_GUIDE.md",
+        "docs/PRESENTATION_PLAN.md"
+      ],
+      "type": "preparation; recording and submission pending"
+    }
+  ],
+  "not_claimed": [
+    "sole authorship of code",
+    "personal execution of training, GGUF conversion or safety runs assigned to Mohammed",
+    "new independent blind ratings",
+    "new full benchmark inference",
+    "completed final video or Blackboard submission",
+    "direct instructor approval of exact model/data version"
+  ],
+  "tools": "ChatGPT/Codex for drafting, suggestions, calibration, code, audit, QA and documentation; team decisions and reported approvals remain separately attributed",
+  "report_review": {
+    "docx_sha256": "3122d4d94654a4c7117be1111c7fe3afa8d70bdb0dfd03bc9fbfd32771e2d2f4",
+    "pdf_sha256": "4ab50289337dd65b87d02c4e2114f40f892f8f8999d7fabdb7ca9dcd5f34448c",
+    "pages": 6,
+    "tables_preserved": 8,
+    "source_review_docx_sha256": "4c602e80a280b1895b9b2b8a9292145a925b8a645769bd30682c61853529eeea"
+  },
+  "final_submission": false,
+  "superseding_leader_approval": {
+    "date": "2026-12-04",
+    "record": "leader_release_approvals_2026-12-04.json",
+    "personal_review_of_synthesis_pending": false,
+    "approved": true,
+    "historical_fields_preserved": true
+  }
+}

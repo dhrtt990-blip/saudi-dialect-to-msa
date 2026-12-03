@@ -1,0 +1,64 @@
+{
+  "date": "2026-12-04",
+  "status": "exact_candidate_approved_by_leader",
+  "source_approval": "review/leader_release_approvals_2026-12-04.json",
+  "source_docx_sha256": "518088c226bc713e4c49afa420187da4dc1bea2e5ca848caa3c1b6fc97960974",
+  "source_pdf_sha256": "b2ba466e1e51df486edbac0beb8ce0fb20fbac7058f4d49e729589a0f72dbf2a",
+  "candidate": {
+    "docx": {
+      "name": "Travel_V3-R2_Report_Submission_Candidate.docx",
+      "sha256": "99d21f6483429ff818d10fb4d0cd8d982b0d7db34a9974d101f74a8b6f54ffaf"
+    },
+    "pdf": {
+      "name": "Travel_V3-R2_Report_Submission_Candidate.pdf",
+      "sha256": "29332a8460a66ea11b1ed04bad4b3d00e47bc19c2fd0b5c4aa216c7960c3e425"
+    }
+  },
+  "changes": [
+    {
+      "location": "Page 1 cover status",
+      "before": "closure review",
+      "after": "submission candidate",
+      "reason": "Distinguish prepared submission candidate from the already approved review copy."
+    },
+    {
+      "location": "Page 6 Appendix B evidence boundary",
+      "before": "External rights, marker access arrangements, card publication, final review and submission remain open.",
+      "after": "External rights, marker access arrangements, card publication and submission remain open. Leader approved the preceding report content on 4 December.",
+      "reason": "Reflect explicit approval without claiming approval of new file digests."
+    }
+  ],
+  "verification": {
+    "pages": 6,
+    "unchanged_tables": 8,
+    "table_xml_equal": true,
+    "changed_body_paragraphs": 2,
+    "unchanged_visual_pages": [
+      2,
+      3,
+      4,
+      5
+    ],
+    "changed_visual_pages": [
+      1,
+      6
+    ],
+    "no_method_or_results_change": true
+  },
+  "manifest_updated": false,
+  "merge_authorized": true,
+  "hub_publication_authorized": true,
+  "submitted": false,
+  "approval": {
+    "date": "2026-12-04",
+    "authority": "Project leader",
+    "basis": "Explicit approval in project conversation, not a digital signature or instructor approval.",
+    "reviewed_commit": "3d9890bf63a6d9e62ba8355b9e47c5bd4bd78790",
+    "actual_docx_and_pdf_sha256_rechecked": true,
+    "exact_file_approval": true,
+    "merge_authorized_subject_to_final_checks": true,
+    "hub_owner_publication_instruction_authorized_after_merge": true,
+    "submission_authorized": false
+  },
+  "hub_publication_scope": "Yasser may publish the already approved model card after successful merge; no adapter, licence or gating changes. Publication and readback not yet verified."
+}
