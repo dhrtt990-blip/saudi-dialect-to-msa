@@ -15,4 +15,4 @@ Abdulrahman Mastour Alharthi. This evidence-based synthesis is prepared at the l
 
 The leader's contribution is governance, review, explicit decisions and recorded ratings, not a claim of sole manual implementation. Detailed development provenance is retained in [the separate source record](DEVELOPMENT_PROVENANCE.md). Member-specific training, local runs and safety review remain credited to the respective members. The instructor's reported earlier approval is not direct evidence of approval of a specific final artifact.
 
-See [machine-readable record](../review/leader_contributions_2026-12-03.json). Final access, group recording, personal review of this synthesis and submission remain open.
+See [machine-readable record](../review/leader_contributions_2026-12-03.json). External-account access evidence was accepted by the leader on 4 December ([record](../review/hub_external_access_acceptance_2026-12-04.json)). Marker-specific access arrangements, final model-card approval/publication/readback, group recording, personal review of this synthesis and submission remain open.
