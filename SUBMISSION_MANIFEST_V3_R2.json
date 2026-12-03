@@ -1,7 +1,7 @@
 {
   "project": "Saudi Dialect to Modern Standard Arabic Rewriter with Fact-Preservation Check",
   "prepared_date": "2026-12-03",
-  "status": "release_candidate_rc2_not_submitted",
+  "status": "release_candidate_rc3_not_submitted",
   "historical_manifest": "SUBMISSION_MANIFEST.json (V2.2; preserved)",
   "repository": "https://github.com/dhrtt990-blip/saudi-dialect-to-msa",
   "qa_base_commit": "3bc2151b4e58dcad145140f2baa00595272daea1",
@@ -38,11 +38,11 @@
     "open_disputes": 0
   },
   "report": {
-    "name": "Travel_V3-R2_Report_RC2.pdf",
-    "sha256": "e7ab8e9f13fb2649345c14519d2cf358b9c3cbae6ffe8fe8e48b80f4545b9504",
+    "name": "Travel_V3-R2_Report_RC3.pdf",
+    "sha256": "acce96b0e312e092c11146f7d5b1a2c0585b9d8e1a044e78cf600a7c2ffcc834",
     "pages": 6,
     "required_sections": 10,
-    "editable_source_sha256": "063332213708f27c8c17c76a8580de4590108f1a8eba9e52ed3d07ebfbf144d0",
+    "editable_source_sha256": "1b4305af7b5e9bdc20b96c9f4e7b90c5029eabe925ae0fd2ae3cb17ab6b4fd32",
     "member_confirmation_pending": true
   },
   "slides": {
@@ -64,17 +64,16 @@
   },
   "private_evidence_published": false,
   "remaining": [
-    "Obtain independent archive provenance for received benchmark_local.py or explicitly document archive unavailability",
     "Record final team-voice video and uninterrupted local demo",
     "Member contribution and safety interpretation confirmations",
     "Hub owner readback and marker access to model and private evidence",
     "Clarify upstream licence scope and keep private evidence non-public",
     "Approve final package, upload four required items once to Blackboard",
-    "Confirm full Section 10 wording with Mohammed; he confirms 104 rechecks, adjudication and local timing evidence."
+    "Mohammed: run revised launcher on actual demo Mac, record unedited local video, confirm remaining individual attribution or retain team-level wording."
   ],
   "deadline": "2026-12-14T23:59:00+03:00",
   "blackboard_submission_confirmed": false,
-  "release_candidate": "RC2",
+  "release_candidate": "RC3",
   "consolidation_base_commit": "31df1f11ded7ef1a605a7490ceca35440adb9320",
   "pr16_post_merge_ci": {
     "run_id": 47139219112,
@@ -84,9 +83,9 @@
     "failed": 0
   },
   "team_bundle": {
-    "name": "Travel_V3-R2_Final_Release_RC2.zip",
-    "sha256": "ba430eb9508a8bb2f2a8d20f903f70fee07a588bc11238c33dd33d46627fc5f7",
-    "files": 21,
+    "name": "Travel_V3-R2_Final_Release_RC3.zip",
+    "sha256": "fde7289242a17a2e9ef18a9c9ca368eb3470401f69dea1ec672c2245303e8b70",
+    "files": 22,
     "stored_separately_by_team": true
   },
   "latency": {
@@ -95,13 +94,30 @@
     "verification_record": "review/v3_r2_latency_verification_2026-12-03.json",
     "original_log_verification": "passed",
     "new_live_measurement": false,
-    "original_historical_script_obtained": "member reports recovery; independent archive identity unverified",
+    "original_historical_script_obtained": "supplied archive source matches exact integrated bytes",
     "member_supplied_benchmark_source_received": true,
     "source_sha256": "9e5ac7cea1e7cc6a797b5d474551ce8b763a40b74af297b65f2dce3f89e82fc8",
-    "independent_archive_provenance_verified": false,
+    "independent_archive_provenance_verified": "supplied contents verified; no contemporaneous digest",
     "suite_order_matches": 12,
     "offline_mock_smoke_passed": true,
-    "mac_launch_verified": false
+    "mac_launch_verified": "member AppTest/HTTP health log reviewed; revised launcher not run on Mac",
+    "archive_evidence": "review/v3_r2_rc3_archive_and_demo_evidence.json"
   },
-  "rc1_frozen_commit": "32b8a437f9c14b79c7bcf891612ce497ede89431"
+  "rc1_frozen_commit": "32b8a437f9c14b79c7bcf891612ce497ede89431",
+  "rc2_frozen_commit": "419a79648b5fafb38b94d13c1b7d2b33f0c2f4ad",
+  "pr18_post_merge_ci": {
+    "run_id": 47152470771,
+    "conclusion": "success",
+    "passed": 305,
+    "skipped": 1,
+    "failed": 0
+  },
+  "local_demo": {
+    "member_log_reviewed": true,
+    "three_cases": 3,
+    "port_reported": 11439,
+    "port_recorded_in_log": false,
+    "full_benchmark_rerun": false,
+    "video_pending": true
+  }
 }

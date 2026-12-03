@@ -34,3 +34,6 @@ On 3 December the `verify` command was executed on the original private CSV and 
 
 
 **RC2 local evidence receipt (3 December):** The member-supplied benchmark source and invocation have been received and the 12-case order, digests and ask configuration checked. Independent archive provenance is pending. A mock smoke test passed; no real model rerun or Mac launch/video is asserted. Earlier missing-source statements are historical. See [RC2 local evidence](RC2_LOCAL_EVIDENCE.md).
+
+
+**RC3 update (3 December):** supplied archive contents verified against prior digests; no contemporaneous script digest. The member's separate three-case AppTest log was reviewed; port 11439 was reported by the member, not recorded in the log. New configurable local launcher aligns preflight and application endpoint and model. No fresh full-benchmark inference or new timing, no completed video. Individual contributions are limited to confirmed roles; training and safety execution remain team-level pending clarification. See [current RC3 status](FINAL_RELEASE_RC3.md).
