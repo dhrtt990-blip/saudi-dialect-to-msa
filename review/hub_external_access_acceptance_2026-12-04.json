@@ -1,0 +1,35 @@
+{
+  "date": "2026-12-04",
+  "scope": "Aggregate member-reported external account access test; leader acceptance after review of two supplied screenshots. Supersedes the pending external-access status in the 3 December member-confirmation record. Private screenshots and account identifier are not published.",
+  "frozen_commit": "6eaed5e88441ef22c9a37ddaf5faffae7c09defb",
+  "member": "Yasser",
+  "technical_work_accepted_by_leader": true,
+  "external_access_test_accepted": true,
+  "external_account_reported_outside_team": true,
+  "observed": {
+    "gated_model": true,
+    "access_granted_message": true,
+    "account_distinct_from_repository_owner": true,
+    "local_file_name": "adapter_model.safetensors",
+    "local_size_bytes": 69782384,
+    "local_sha256": "2ace6f366dfc35192385ade92d2548e57250ae6c419d07d4039e5257e49d5aa8",
+    "hash_method": "PowerShell Get-FileHash -Algorithm SHA256",
+    "matches_rc3_reference": true
+  },
+  "member_reported": {
+    "automatic_access_approval": true,
+    "download_path": "travel-v3-r1/adapter_model.safetensors",
+    "anonymous_download_http": 401,
+    "account_outside_team": true
+  },
+  "evidence_boundary": "Screenshots show granted access on a different account and a locally hashed file matching the frozen adapter; they do not independently establish account independence, the complete download transaction or anonymous HTTP response. No new inference or evaluator run. Raw screenshots retained privately.",
+  "hub_policy": "Keep automatic gated access; marker-specific access and private evidence arrangements remain to be checked as needed.",
+  "remaining": [
+    "leader approval of final model card",
+    "owner publication after approval",
+    "post-publication readback and link checks",
+    "group recording"
+  ],
+  "hub_publication_complete": false,
+  "final_submission": false
+}
