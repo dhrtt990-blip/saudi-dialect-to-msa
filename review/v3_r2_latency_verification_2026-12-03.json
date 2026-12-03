@@ -1,0 +1,38 @@
+{
+  "date": "2026-12-03",
+  "status": "passed",
+  "scope": "historical log verification only; not a new measurement",
+  "source_commit": "31df1f11ded7ef1a605a7490ceca35440adb9320",
+  "script_git_blob": "3a6338fa7e921869bda9bc67cf0d82479e58d73b",
+  "reference_git_blob": "94281bf9704869ce3d9fbf1085552b7d64828971",
+  "private_csv_sha256": "c5bb7c380f80b6aa15bbac2dc5b162a98dbfd53206a5435f0d82ce3cc582dbdd",
+  "private_json_sha256": "fbb98b9842a888e32efa41b371576e7db2f96e41a13b23edf12a5d52e6685a10",
+  "command": "python -m scripts.local_latency_audit verify --csv /path/to/local_latency.csv --json /path/to/local_latency.json",
+  "stdout_sha256": "20ec43c07921769d74a3a7cdc36769f7dc2e750af29fc4c59c070a953a845a04",
+  "aggregate_all": {
+    "n": 12,
+    "mean_ms": 1458.397,
+    "median_ms": 940.86,
+    "min_ms": 0.16,
+    "max_ms": 3070.316
+  },
+  "aggregate_warm_inference": {
+    "n": 9,
+    "mean_ms": 1673.991,
+    "median_ms": 960.817,
+    "min_ms": 709.046,
+    "max_ms": 3070.316
+  },
+  "aggregate_missing_details": {
+    "n": 2,
+    "mean_ms": 0.222,
+    "median_ms": 0.222,
+    "min_ms": 0.16,
+    "max_ms": 0.284
+  },
+  "cold_ms": 2434.391,
+  "warm_same_case_ms": 709.046,
+  "all_statuses_match": true,
+  "original_measurement_script_obtained": false,
+  "real_model_new_measurement": false
+}

@@ -41,3 +41,6 @@ Report Rev4 and the two-slide deck match the accepted, byte-identically reproduc
 
 
 **Local performance update (3 December):** historical CSV/JSON aggregates verified; a new offline verification and separate follow-up measurement tool is available. The original historical measurement script is still required for exact procedure provenance; no new real-model timing or completed team-voice recording is asserted. See [local performance and demo readiness](LOCAL_PERFORMANCE_AND_DEMO.md).
+
+
+**RC1 consolidation — 3 December 2026:** earlier Rev4/deferred integration statements are historical. PR #16 is merged and its post-merge CI passed (301 passed, 1 private-evidence skip). The new historical-log verifier was run against the actual 12-request CSV/JSON with success. The original measurement script has not been located, and no new real-model timing was performed. The updated RC1 report includes this distinction; Rev4 slides are unchanged. See [release status](FINAL_RELEASE_RC1.md) and [active manifest](../SUBMISSION_MANIFEST_V3_R2.json).

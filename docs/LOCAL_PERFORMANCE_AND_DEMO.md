@@ -27,3 +27,7 @@ The new run checks frozen golden bytes, local model manifest digest and size, co
 Show local Ollama model and commit, start `streamlit run app/streamlit_app.py`, select the actual travel-v3-r1 model and ensure mock is off. Rehearse t013 (Maldives), t040 (invoice), and sv10 (complaint); optional sv11. Record actual outputs, including a genuine failure. If the historical failure does not repeat, use another rehearsed actual failure, not a canned result. Record two ordinary requests and a failure in one uninterrupted local screen-and-team-voice take; use only the diagram and results slides in the final 5–8 minute video.
 
 Actual recording and a new real model measurement require the demo machine. They are not claimed as completed. Hub owner access verification and team contribution/safety interpretation confirmation also remain open.
+
+## RC1 verification result
+
+On 3 December the `verify` command was executed on the original private CSV and JSON. The executed script and aggregate reference were checked against their exact Git blob IDs on merged main. All 12 rows, digest and summary checks passed; all expected statuses match. See [verification output](../review/v3_r2_latency_verification_2026-12-03.json). The new measure command has not been executed against a real model.

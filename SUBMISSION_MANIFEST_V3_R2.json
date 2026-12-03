@@ -1,7 +1,7 @@
 {
   "project": "Saudi Dialect to Modern Standard Arabic Rewriter with Fact-Preservation Check",
   "prepared_date": "2026-12-03",
-  "status": "quality_checked_core_artifacts_not_submitted",
+  "status": "release_candidate_rc1_not_submitted",
   "historical_manifest": "SUBMISSION_MANIFEST.json (V2.2; preserved)",
   "repository": "https://github.com/dhrtt990-blip/saudi-dialect-to-msa",
   "qa_base_commit": "3bc2151b4e58dcad145140f2baa00595272daea1",
@@ -38,15 +38,18 @@
     "open_disputes": 0
   },
   "report": {
-    "name": "Travel_V3-R2_Report_Rev4.pdf",
-    "sha256": "5e29380f18ba174ec2ee37541f8a6cda0d725900db5324258aa487cbe419fb63",
+    "name": "Travel_V3-R2_Report_RC1.pdf",
+    "sha256": "e86e1d974bb4ec5b0471aca7bf59ef12c20bfcc52539064efb10179f60549c70",
     "pages": 6,
-    "required_sections": 10
+    "required_sections": 10,
+    "editable_source_sha256": "85b4783d82d39d10c89181913591f807e3cd50ac08639e38895b40c41fc7b54a",
+    "member_confirmation_pending": true
   },
   "slides": {
     "name": "Travel_V3-R2_Diagram_and_Results_Rev4.pptx",
     "sha256": "d333970819a9674b48e9d7c8651383d8e5834c3c9b67e69c40192657a7c41036",
-    "count": 2
+    "count": 2,
+    "unchanged_from_rev4": true
   },
   "model": {
     "url": "https://huggingface.co/saudi-dialect/d2m-qwen3-1.7b-lora/tree/main/travel-v3-r1",
@@ -61,13 +64,36 @@
   },
   "private_evidence_published": false,
   "remaining": [
-    "benchmark script integration",
-    "team voices and unedited local demo",
-    "member contribution and safety interpretation confirmation",
-    "Hub owner readback and marker access",
-    "upstream licence scope",
-    "final file upload and Blackboard submission"
+    "Obtain original benchmark_local.py and actual invocation or record its unavailability",
+    "Record final team-voice video and uninterrupted local demo",
+    "Member contribution and safety interpretation confirmations",
+    "Hub owner readback and marker access to model and private evidence",
+    "Clarify upstream licence scope and keep private evidence non-public",
+    "Approve final package, upload four required items once to Blackboard"
   ],
   "deadline": "2026-12-14T23:59:00+03:00",
-  "blackboard_submission_confirmed": false
+  "blackboard_submission_confirmed": false,
+  "release_candidate": "RC1",
+  "consolidation_base_commit": "31df1f11ded7ef1a605a7490ceca35440adb9320",
+  "pr16_post_merge_ci": {
+    "run_id": 47139219112,
+    "conclusion": "success",
+    "passed": 301,
+    "skipped": 1,
+    "failed": 0
+  },
+  "team_bundle": {
+    "name": "Travel_V3-R2_Final_Release_RC1.zip",
+    "sha256": "4803cb5c38a8e729c8c9806186aa4878a2c82ed48a748a88c59eeda0c6db1c66",
+    "files": 18,
+    "stored_separately_by_team": true
+  },
+  "latency": {
+    "historical_measurement_date": "2026-12-02",
+    "source": "review/v3_r2_local_latency_evidence.json",
+    "verification_record": "review/v3_r2_latency_verification_2026-12-03.json",
+    "original_log_verification": "passed",
+    "new_live_measurement": false,
+    "original_historical_script_obtained": false
+  }
 }
