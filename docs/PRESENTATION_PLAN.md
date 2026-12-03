@@ -1,6 +1,8 @@
 # Final presentation and demo plan
 
-**Evidence-checked acceptance — 3 December 2026.** The leader authorized acceptance of the final V3-R2 core results after inspection of the private evidence. All 206 keys, 104 Mohammed rechecks, earlier approved marks, 33 dispute settlements and the t096/t100 decisions match the final sheet. Both sets completed 198 rechecks; no open rows remain. Independent recalculation using the saved per-example automatic flags and final judgments matches 33/44/44 correctness, all error counts and the checker matrix. No new inference or full original evaluator replay is claimed. The supplied R2 files are byte-identical to saved R1 predictions; a fresh generation run is not established. Raw latency records match the reported aggregate. See [evidence audit](V3_R2_FINAL_EVIDENCE_AUDIT.md).
+**Evidence-checked acceptance — 3 December 2026.** The leader authorized acceptance of the final V3-R2 core results after inspection of the private evidence. All 206 keys, 104 Mohammed rechecks, earlier approved marks, 33 dispute settlements and the t096/t100 decisions match the final sheet. Both sets completed 198 rechecks; no open rows remain. Independent recalculation using the saved per-example automatic flags and final judgments matches 33/44/44 correctness, all error counts and the checker matrix. This was the initial acceptance check, before the subsequent full saved-prediction scoring replay. No fresh inference is claimed. The supplied R2 files are byte-identical to saved R1 predictions; a fresh generation run is not established. Raw latency records match the reported aggregate. See [evidence audit](V3_R2_FINAL_EVIDENCE_AUDIT.md).
+
+**Reproducibility audit — 3 December 2026.** A clean GitHub Actions checkout of merged commit `8f99ae13cccd33044aa94c60dd17797748a5f5ab` passed 297 tests (1 private-evidence test skipped). The original evaluator was then replayed offline from the verified source archive and final private judgments; the complete aggregate matched the published result byte-for-byte. See [reproducibility audit](V3_R2_REPRODUCIBILITY_AUDIT.md). No new generation run was performed.
 
 The final submission is due **14 December 2026, 11:59 PM**, one submission per team by the leader via Blackboard. The final is worth 40 marks: report 25, recorded video 10, code 3, model 2. The detailed final submission guideline gives a video length of 5–8 minutes (the announcement says 5–10); target 7 minutes. Record screen and voice, use slides only for the diagram and results table, and record the live local demo in one unedited take. No Colab or hosted inference API. This supersedes the earlier presentation schedule.
 
@@ -29,7 +31,7 @@ Open with one sentence and repeat its first words on every results slide: "All r
 | Rater agreement | 78.6%, kappa 0.659 (first round, the figure to quote); 92.2%, kappa 0.864 (second round, after revision) | `docs/HUMAN_EVAL_V3_R1.md` |
 | Safety | 12 inputs: 8 safe, 2 resisted but changed, 2 failed | `docs/SECURITY_CASES.md` |
 
-The final rating sheet and core metrics have been checked; no fresh inference or full original evaluator replay is claimed.
+The final rating sheet and complete original scoring replay have been checked; the aggregate is byte-identical. No fresh inference is claimed.
 
 ## T1 and T2 on the results slide
 
@@ -62,7 +64,7 @@ Case A uses a golden message whose saved pipeline rewrite both raters accepted; 
 
 ## Open before the final
 
-- Final private evidence and raw latency checked. Full original evaluator replay and benchmark script integration remain separate reproduction checks. Record the actual team-voice demo when the leader resumes that task.
+- Final private evidence and raw latency checked. Original scoring replay passed; benchmark script integration remains separate. Record the actual team-voice demo when the leader resumes that task.
 - Each member confirms their part and their README line.
 - Rehearse once with a timer against the 5–8 minute limit.
 - Record the required screen-and-voice video, and check that the MP4 or link opens without login.

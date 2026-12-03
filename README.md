@@ -1,6 +1,8 @@
 # Saudi Dialect to Modern Standard Arabic (MSA) Rewriter
 
-**Evidence-checked acceptance — 3 December 2026.** The leader authorized acceptance of the final V3-R2 core results after inspection of the private evidence. All 206 keys, 104 Mohammed rechecks, earlier approved marks, 33 dispute settlements and the t096/t100 decisions match the final sheet. Both sets completed 198 rechecks; no open rows remain. Independent recalculation using the saved per-example automatic flags and final judgments matches 33/44/44 correctness, all error counts and the checker matrix. No new inference or full original evaluator replay is claimed. The supplied R2 files are byte-identical to saved R1 predictions; a fresh generation run is not established. Raw latency records match the reported aggregate. See [evidence audit](docs/V3_R2_FINAL_EVIDENCE_AUDIT.md).
+**Evidence-checked acceptance — 3 December 2026.** The leader authorized acceptance of the final V3-R2 core results after inspection of the private evidence. All 206 keys, 104 Mohammed rechecks, earlier approved marks, 33 dispute settlements and the t096/t100 decisions match the final sheet. Both sets completed 198 rechecks; no open rows remain. Independent recalculation using the saved per-example automatic flags and final judgments matches 33/44/44 correctness, all error counts and the checker matrix. This was the initial acceptance check, before the subsequent full saved-prediction scoring replay. No fresh inference is claimed. The supplied R2 files are byte-identical to saved R1 predictions; a fresh generation run is not established. Raw latency records match the reported aggregate. See [evidence audit](docs/V3_R2_FINAL_EVIDENCE_AUDIT.md).
+
+**Reproducibility audit — 3 December 2026.** A clean GitHub Actions checkout of merged commit `8f99ae13cccd33044aa94c60dd17797748a5f5ab` passed 297 tests (1 private-evidence test skipped). The original evaluator was then replayed offline from the verified source archive and final private judgments; the complete aggregate matched the published result byte-for-byte. See [reproducibility audit](docs/V3_R2_REPRODUCIBILITY_AUDIT.md). No new generation run was performed.
 
 **3 December 2026 — accepted adjudicated scores.** Core metrics and final judgment evidence checked; historical calibration notes below are not the current status.
 
@@ -35,7 +37,7 @@ cd saudi-dialect-to-msa
 python -m venv .venv
 source .venv/bin/activate                                  # Windows: .venv\Scripts\activate
 pip install -r requirements.txt                            # pinned: streamlit 1.67.0, requests 2.34.2, pytest 9.2.0
-python -m pytest -q                                        # 294 passed, 1 skipped (it needs the private result files)
+python -m pytest -q                                        # 297 passed, 1 skipped at the audited revision (private result files required)
 python -m src.validate_golden data/golden_v3_r2.jsonl      # 100 rows, 0 errors
 python scripts/relink_v3_r2.py                             # V3-R2 against the pre-training freeze: only label wording differs
 D2M_APP_ENGINE=mock streamlit run app/streamlit_app.py     # the app without a model
