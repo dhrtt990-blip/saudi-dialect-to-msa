@@ -1,6 +1,6 @@
 # Project leader — contribution and decision record (3 December 2026)
 
-Abdulrahman Mastour Alharthi. This evidence-based synthesis is prepared at the leader's request. Existing recorded approvals are not replaced by a new signature; final personal review of the synthesis remains open.
+Abdulrahman Mastour Alharthi. This evidence-based synthesis is prepared at the leader's request. Existing recorded approvals are not replaced by a new signature; the synthesis was personally approved on 4 December (see approval below).
 
 | Work area | Documented contribution | Evidence / boundary |
 |---|---|---|
@@ -15,7 +15,7 @@ Abdulrahman Mastour Alharthi. This evidence-based synthesis is prepared at the l
 
 The leader's contribution is governance, review, explicit decisions and recorded ratings, not a claim of sole manual implementation. Detailed development provenance is retained in [the separate source record](DEVELOPMENT_PROVENANCE.md). Member-specific training, local runs and safety review remain credited to the respective members. The instructor's reported earlier approval is not direct evidence of approval of a specific final artifact.
 
-See [machine-readable record](../review/leader_contributions_2026-12-03.json). External-account access evidence was accepted by the leader on 4 December ([record](../review/hub_external_access_acceptance_2026-12-04.json)). Marker-specific access arrangements, final model-card approval/publication/readback, group recording, personal review of this synthesis and submission remain open.
+See [machine-readable record](../review/leader_contributions_2026-12-03.json). External-account access evidence was accepted by the leader on 4 December ([record](../review/hub_external_access_acceptance_2026-12-04.json)). Marker-specific access arrangements, owner publication/readback of the approved model card, group recording and submission remain open.
 
 ## Personal approval (4 December 2026)
 
