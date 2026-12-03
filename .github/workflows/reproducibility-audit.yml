@@ -1,0 +1,43 @@
+name: Frozen source reproduction audit
+on:
+  pull_request:
+    branches: [main]
+permissions:
+  contents: read
+jobs:
+  clean-source:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: 8f99ae13cccd33044aa94c60dd17797748a5f5ab
+          fetch-depth: 0
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.13'
+      - name: Verify exact checked-out revision
+        run: |
+          test "$(git rev-parse HEAD)" = "8f99ae13cccd33044aa94c60dd17797748a5f5ab"
+          test -z "$(git status --porcelain)"
+          python --version
+          git rev-parse HEAD
+      - name: Install runtime requirements
+        run: python -m pip install -r requirements.txt
+      - name: Full tests and public metrics
+        run: |
+          python -m pytest -q -rs
+          python -m src.validate_golden data/golden_v3_r2.jsonl
+          python scripts/check_final_score_aggregate.py
+      - name: Export only tracked source and frozen historical benchmark
+        run: |
+          mkdir -p "$RUNNER_TEMP/repro-source"
+          git archive --format=zip --output="$RUNNER_TEMP/repro-source/main.zip" HEAD
+          git show bb4b3e358969bceae47fc6369d8a46c31115abaa:data/golden_v3_r1_candidate.jsonl > "$RUNNER_TEMP/repro-source/golden_v3_r1_candidate.jsonl"
+          sha256sum "$RUNNER_TEMP/repro-source/"*
+      - uses: actions/upload-artifact@v4
+        with:
+          name: v3-r2-frozen-public-source
+          path: ${{ runner.temp }}/repro-source/
+          retention-days: 3
+          if-no-files-found: error
