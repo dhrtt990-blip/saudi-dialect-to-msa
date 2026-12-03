@@ -31,3 +31,6 @@ Actual recording and a new real model measurement require the demo machine. They
 ## RC1 verification result
 
 On 3 December the `verify` command was executed on the original private CSV and JSON. The executed script and aggregate reference were checked against their exact Git blob IDs on merged main. All 12 rows, digest and summary checks passed; all expected statuses match. See [verification output](../review/v3_r2_latency_verification_2026-12-03.json). The new measure command has not been executed against a real model.
+
+
+**RC2 local evidence receipt (3 December):** The member-supplied benchmark source and invocation have been received and the 12-case order, digests and ask configuration checked. Independent archive provenance is pending. A mock smoke test passed; no real model rerun or Mac launch/video is asserted. Earlier missing-source statements are historical. See [RC2 local evidence](RC2_LOCAL_EVIDENCE.md).

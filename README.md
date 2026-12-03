@@ -140,3 +140,6 @@ See [closure checklist](docs/V3_R2_CLOSURE_STATUS.md) and [2 December progress r
 ## Active release candidate RC1 — 3 December 2026
 
 [Release status and owners](docs/FINAL_RELEASE_RC1.md) | [active submission manifest](SUBMISSION_MANIFEST_V3_R2.json). The team package consolidates the RC1 report, unchanged Rev4 slides, recording guide, reproduced scores and checked latency evidence. PR #16 merged; post-merge CI run 47139219112 passed 301 tests (1 private-evidence skip). The actual historical CSV/JSON passed the new read-only verification tool. No fresh measurement or inference is asserted. The historical timing script, final team-voice video, individual confirmations, Hub/marker access and upstream licence scope remain outstanding. This is not a Blackboard submission.
+
+
+**RC2 local evidence receipt (3 December):** The member-supplied benchmark source and invocation have been received and the 12-case order, digests and ask configuration checked. Independent archive provenance is pending. A mock smoke test passed; no real model rerun or Mac launch/video is asserted. Earlier missing-source statements are historical. See [RC2 local evidence](docs/RC2_LOCAL_EVIDENCE.md).

@@ -55,3 +55,6 @@ See [final quality assurance](FINAL_QUALITY_ASSURANCE.md) and [active submission
 ## Current release gate
 
 Use [RC1 release status and owner list](FINAL_RELEASE_RC1.md) as the authoritative current checklist and [active manifest](../SUBMISSION_MANIFEST_V3_R2.json) for the candidate file digests. Earlier Rev4 references are historical. No final submission has been made.
+
+
+**RC2 local evidence receipt (3 December):** The member-supplied benchmark source and invocation have been received and the 12-case order, digests and ask configuration checked. Independent archive provenance is pending. A mock smoke test passed; no real model rerun or Mac launch/video is asserted. Earlier missing-source statements are historical. See [RC2 local evidence](RC2_LOCAL_EVIDENCE.md).
