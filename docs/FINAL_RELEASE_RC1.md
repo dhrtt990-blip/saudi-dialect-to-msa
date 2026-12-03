@@ -29,3 +29,9 @@ Dates are proposed internal milestones, not instructor deadlines.
 Official deadline 14 December 2026 at 11:59 PM. Report 25, video 10, code 3, model 2 marks allocated, not grades awarded. Only four deliverables required. Earlier rehearsal used synthetic narration and is not the final video. Model card inside GitHub matches scores; live Hub readback and marker access remain unverified. Do not merge old PR #1 or PR #5 wholesale: they contain earlier project states, already integrated evidence is identified in the current history. Preserve their provenance; no new training or score changes required.
 
 No public individual judgments or predictions are included. This release candidate does not authorize broader publication or imply a completed submission.
+
+
+**RC2 local evidence receipt (3 December):** The member-supplied benchmark source and invocation have been received and the 12-case order, digests and ask configuration checked. Independent archive provenance is pending. A mock smoke test passed; no real model rerun or Mac launch/video is asserted. Earlier missing-source statements are historical. See [RC2 local evidence](RC2_LOCAL_EVIDENCE.md).
+
+
+**Current candidate: [RC2](FINAL_RELEASE_RC2.md).** The active manifest records the updated report and team bundle; the RC1 snapshot is preserved. Remaining member tasks and release gates are unchanged except the timing-source receipt described above.

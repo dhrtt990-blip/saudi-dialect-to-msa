@@ -78,3 +78,6 @@ The two-slide Rev4 deck matches the final aggregate. The existing narrated rehea
 
 
 **RC1 consolidation — 3 December 2026:** earlier Rev4/deferred integration statements are historical. PR #16 is merged and its post-merge CI passed (301 passed, 1 private-evidence skip). The new historical-log verifier was run against the actual 12-request CSV/JSON with success. The original measurement script has not been located, and no new real-model timing was performed. The updated RC1 report includes this distinction; Rev4 slides are unchanged. See [release status](FINAL_RELEASE_RC1.md) and [active manifest](../SUBMISSION_MANIFEST_V3_R2.json).
+
+
+**RC2 local evidence receipt (3 December):** The member-supplied benchmark source and invocation have been received and the 12-case order, digests and ask configuration checked. Independent archive provenance is pending. A mock smoke test passed; no real model rerun or Mac launch/video is asserted. Earlier missing-source statements are historical. See [RC2 local evidence](RC2_LOCAL_EVIDENCE.md).
