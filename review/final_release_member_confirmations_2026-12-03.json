@@ -119,5 +119,15 @@
     "prior_attestations_and_decisions_preserved": true,
     "initial_set_b_ratings": 90,
     "v3_r2_rechecks": 86
+  },
+  "snapshot_as_of": "2026-12-03; historical fields retained",
+  "superseding_access_acceptance": {
+    "date": "2026-12-04",
+    "record": "hub_external_access_acceptance_2026-12-04.json",
+    "external_access_test_pending": false,
+    "technical_work_accepted_by_leader": true,
+    "local_download_hash_evidence_accepted": true,
+    "hub_publication_pending": true,
+    "voice_pending": true
   }
 }
