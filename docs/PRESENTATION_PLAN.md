@@ -72,3 +72,6 @@ Case A uses a golden message whose saved pipeline rewrite both raters accepted; 
 ## QA checkpoint — 3 December
 
 The two-slide Rev4 deck matches the final aggregate. The existing narrated rehearsal is 403.36 seconds (within the specified duration), but it uses synthetic narration and is not the required team-voice recording. Keep the live demonstration in one unedited take with actual observed outputs. See [final QA](FINAL_QUALITY_ASSURANCE.md).
+
+
+**Local performance update (3 December):** historical CSV/JSON aggregates verified; a new offline verification and separate follow-up measurement tool is available. The original historical measurement script is still required for exact procedure provenance; no new real-model timing or completed team-voice recording is asserted. See [local performance and demo readiness](LOCAL_PERFORMANCE_AND_DEMO.md).

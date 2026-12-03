@@ -1,0 +1,32 @@
+{
+  "recorded_utc": "2026-12-02T19:47:42.205396+00:00",
+  "historical_code_commit": "39a088f9556319849529f5417401e0a8d5a75880",
+  "csv_sha256": "c5bb7c380f80b6aa15bbac2dc5b162a98dbfd53206a5435f0d82ce3cc582dbdd",
+  "json_sha256": "fbb98b9842a888e32efa41b371576e7db2f96e41a13b23edf12a5d52e6685a10",
+  "aggregates": {
+    "aggregate_all": {
+      "n": 12,
+      "mean_ms": 1458.397,
+      "median_ms": 940.86,
+      "min_ms": 0.16,
+      "max_ms": 3070.316
+    },
+    "aggregate_warm_inference": {
+      "n": 9,
+      "mean_ms": 1673.991,
+      "median_ms": 960.817,
+      "min_ms": 709.046,
+      "max_ms": 3070.316
+    },
+    "aggregate_missing_details": {
+      "n": 2,
+      "mean_ms": 0.222,
+      "median_ms": 0.222,
+      "min_ms": 0.16,
+      "max_ms": 0.284
+    }
+  },
+  "cold_ms": 2434.391,
+  "warm_same_case_ms": 709.046,
+  "scope": "Original CSV and JSON verified row for row and summary independently recalculated. Original measurement script not obtained. New follow-up implementation is not that script and has not been run against the real model."
+}
