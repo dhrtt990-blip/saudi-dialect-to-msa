@@ -19,7 +19,10 @@
       "member_reports_rc3_execution": true,
       "silent_recording_reviewed_in_prior_turn": true,
       "duration_seconds": 179.4,
-      "final_voice_recording_pending": true
+      "final_voice_recording_pending": true,
+      "narrated_recording_received": true,
+      "member_reports_voice_added_after_screen_capture": true,
+      "final_recording_method": "simultaneous screen and English voice, one unedited take during group meeting"
     }
   },
   "musaad": {
@@ -65,17 +68,46 @@
     "downloaded_bytes_independently_hashed": false,
     "hub_publication_pending": true,
     "external_access_test_pending": true,
-    "personal_contributions_pending": true,
-    "task_file_pending": true,
+    "personal_contributions_pending": false,
+    "task_file_pending": false,
     "voice_pending": true,
-    "reported_ai_tool_use": "Claude (Anthropic): course requirements audit, cross-checking numbers, drafting documentation/model card, checking Hub metadata and access status, drafting narration and task templates; member reports reviewing outputs."
+    "reported_ai_tool_use": "Claude (Anthropic): course requirements audit, cross-checking numbers, drafting documentation/model card, checking Hub metadata and access status, drafting narration and task templates; member reports reviewing outputs.",
+    "task_file_reviewed": true,
+    "technical_work_accepted_except_access_and_card": true,
+    "contribution_basis": "Member's task-file statement, checked against RC3 README and Golden allocation; not independent proof of sole authorship.",
+    "confirmed_contributions": [
+      "Golden t026–t050 and peer confirmation t001–t025",
+      "116 original Set B ratings of 206; 112 V3-R2 rechecks",
+      "Hub repository hosting, adapter upload and historical model card",
+      "saved-prediction scoring, V3-R2 linkage and tests, training overlap recheck",
+      "course audit, error analysis and closure documentation",
+      "historical v2.2 Golden 25 approvals and 25 peer reviews",
+      "Problem Statement script"
+    ],
+    "reported_lfs_bytes": 69782384,
+    "reported_adapter_commit": "4c556f5",
+    "reported_anonymous_download_http": 401,
+    "reported_gating": "auto",
+    "external_test_due": "2026-12-06",
+    "group_recording_planned": true,
+    "mit_code_only_consent": true
   },
   "licence": {
     "adapter": "CC BY-NC 4.0 (existing team decision)",
     "base": "Apache 2.0",
     "code": "MIT proposed only; no grant",
-    "upstream_rights": "unresolved"
+    "upstream_rights": "unresolved",
+    "member_consents": {
+      "yasser": "explicit code-only MIT consent relayed by leader",
+      "mohammed": "pending",
+      "musaad": "pending",
+      "leader": "pending"
+    }
   },
   "leader_confirmation_pending": true,
-  "final_release_submitted": false
+  "final_release_submitted": false,
+  "recording": {
+    "meeting": "in-person group recording; date/time not set",
+    "final_video_pending": true
+  }
 }
