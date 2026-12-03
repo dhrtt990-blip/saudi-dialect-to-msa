@@ -2,13 +2,15 @@
 
 Applied to a separate documentation-review copy of the exact editable RC3 source after checking its SHA-256, existing wording and preserving all eight tables. See the report receipt below. Do not replace the report with this excerpt. This is a draft, not an adopted submission report.
 
-**Mohammed —** Golden t051–t075 and peer confirmation t076–t100; 104 Set A rechecks, final adjudication documentation, local evaluation and timings, demo preparation and benchmark script; training-data preparation, LoRA training and export, GGUF conversion and safety execution (member-confirmed). His confirmation does not assert sole responsibility.
+**Abdulrahman —** project lead and repository maintainer; benchmark freezes, reviews and release governance. Golden t001–t025; peer t026–t050; Set B (90 initial ratings, 86 rechecks). Authorized calibration, adjudication and results; directed reproducibility review, QA and scoped licensing.
 
-**Musaad —** Golden t076–t100 and peer confirmation t051–t075; 94 Set A rechecks with subsequent leader-authorized calibration (five technical changes, 89 retained); retrospective review of all 12 saved safety cases and results narration preparation (member-confirmed). No independent blind re-rating or new safety run is claimed.
+**Yasser —** Golden t026–t050 and peer confirmation t001–t025; Set B (116 initial ratings, 112 rechecks); saved-output scoring, V3-R2 linkage and tests, overlap audit, error analysis, course audit, Hub adapter upload and historical card; Problem Statement script. External access accepted on 4 December.
 
-**Yasser —** Golden t026–t050 and peer confirmation t001–t025; 116 initial Set B ratings and 112 V3-R2 rechecks; saved-prediction scoring, V3-R2 linkage and tests, overlap audit, error analysis, course audit, Hub adapter/card publication and Problem Statement script (member-confirmed in task file, checked against RC3 records). External-account access evidence was accepted by the leader on 4 December; final model-card approval, publication and readback remain pending.
+**Mohammed —** Golden t051–t075 and peer confirmation t076–t100; 104 Set A rechecks, adjudication documentation, local evaluation, timings, demo preparation and benchmark script; training-data preparation, LoRA training/export, GGUF conversion and safety execution. Member-confirmed.
 
-**Leader —** project lead and repository maintainer; benchmark freezes, reviews and release governance; Golden t001–t025 and peer t026–t050; Set B (90 initial ratings, 86 rechecks); authorized calibration, adjudication and results; directed reproducibility review, QA and scoped licensing. See [evidence record](LEADER_CONTRIBUTIONS.md). Personal review of the synthesis remains pending; prior explicit attestations and decisions are preserved. External software and corpus attribution remain in Section 10. Development provenance is consolidated in the separate source record referenced in Appendix B.
+**Musaad —** Golden t076–t100 and peer confirmation t051–t075; 94 Set A rechecks with leader-authorized calibration (5 changes, 89 retained); retrospective review of all 12 safety cases and results narration preparation. Member-confirmed.
+
+**External sources and software:** Qwen3, Transformers, PEFT/LoRA, Ollama, Streamlit, llama.cpp and Almeman corpus. Member roles follow the project records.
 
 ## Section 7 and 8 wording to synchronize
 
@@ -37,3 +39,7 @@ The historical 12-case safety run took place on 25 November UTC with the V3-R1 l
 ## 4 December access update (proposed report synchronization)
 
 On 4 December 2026, the leader accepted the external-account access test after reviewing two member-supplied screenshots: access was granted on a distinct account, and PowerShell SHA-256 of a local 69,782,384-byte adapter matched the frozen V3-R1 digest. The member reports automatic approval, download from `travel-v3-r1/adapter_model.safetensors`, an account outside the team and anonymous HTTP 401. The screenshots do not independently establish the full download transaction, account independence or anonymous HTTP response. No new inference is claimed. Automatic gated access remains; final card approval, owner publication and post-publication readback are pending. See [acceptance record](../review/hub_external_access_acceptance_2026-12-04.json). The earlier review-copy receipts above describe historical files; no report binary or manifest digest is changed by this entry. Final report approval and regeneration/verification are still pending.
+
+## Section 10 editorial scope (4 December 2026)
+
+The leader reports coordinating omission of development-assistance tool names from the report section with the instructor. Section 10 is limited to documented member roles and technical sources/software. The original written guideline and the separate development provenance record remain intact; direct instructor confirmation of the revised requirement has not been supplied. Methodological disclosures, prior attestations, original results and historical review copies are retained. The leader contribution synthesis, final card and report still require approval. This is a review draft, not a final submission.
