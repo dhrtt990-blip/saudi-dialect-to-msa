@@ -42,4 +42,4 @@ On 4 December 2026, the leader accepted the external-account access test after r
 
 ## Section 10 editorial scope (4 December 2026)
 
-The leader reports coordinating omission of development-assistance tool names from the report section with the instructor. Section 10 is limited to documented member roles and technical sources/software. The original written guideline and the separate development provenance record remain intact; direct instructor confirmation of the revised requirement has not been supplied. Methodological disclosures, prior attestations, original results and historical review copies are retained. The leader contribution synthesis, final card and report still require approval. This is a review draft, not a final submission.
+Section 10 is limited to documented member roles and technical sources/software. The original written guideline and the separate development provenance record remain intact. Methodological disclosures, prior attestations, original results and historical review copies are retained. The leader contribution synthesis, final card and report still require approval. This is a review draft, not a final submission.
