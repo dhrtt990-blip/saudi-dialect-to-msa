@@ -1,6 +1,6 @@
 # Error analysis — V3-R2 golden test
 
-**Evidence status — 3 December 2026.** PR #11 reports completed re-checks (198/198 per set) and zero open disputes. Its published aggregate is internally consistent, but the final private rating sheet, Mohammed's 104-row workbook, adjudication decisions, and the scoring log have not yet been received for independent reproduction. Treat the scores as team-reported adjudicated results pending this evidence check; do not present them as independently verified. See [evidence audit](V3_R2_FINAL_EVIDENCE_AUDIT.md) and [published scores](../results/v3_r2_final_scores.json).
+**Evidence-checked acceptance — 3 December 2026.** The leader authorized acceptance of the final V3-R2 core results after inspection of the private evidence. All 206 keys, 104 Mohammed rechecks, earlier approved marks, 33 dispute settlements and the t096/t100 decisions match the final sheet. Both sets completed 198 rechecks; no open rows remain. Independent recalculation using the saved per-example automatic flags and final judgments matches 33/44/44 correctness, all error counts and the checker matrix. No new inference or full original evaluator replay is claimed. The supplied R2 files are byte-identical to saved R1 predictions; a fresh generation run is not established. Raw latency records match the reported aggregate. See [evidence audit](V3_R2_FINAL_EVIDENCE_AUDIT.md).
 
 Every number on this page is measured on the **V3-R2 golden test** (100 messages, 335 labelled key facts, 40 messages that lack a needed detail; SHA-256 `415f40b7e754b006709d13c92a7f1b2eabbacdb03f7cf3e1dec3f40d12f26e76`). Its messages, references and protected facts are those of V3-R1, which was frozen in commit `51127bd` before the training run; V3-R2 rewords 274 of the 335 key-fact labels, and that was done after the outputs existed. [Evaluation on V3-R2](V3_R2_EVALUATION.md) gives the proof and the limits of this link.
 
@@ -11,14 +11,14 @@ The three systems were run once, on 26 November 2026, and their prediction files
 
 The per-example report with the actual texts, three examples per error type taken in golden-test order and not picked by hand, is `results/v3_r2/report.md`. It is kept in the team's private bundle with the other per-example files.
 
-## Reported adjudicated checker counts (3 December)
+## Evidence-checked adjudicated checker counts (3 December)
 
 | Decision | No substantive problem | Substantive problem |
 |---|---:|---:|
 | Released | 50 (TN) | 40 (FN) |
 | Withheld | 1 (FP) | 9 (TP) |
 
-Withhold is the positive call. Precision is 9/10 = 90%; recall is 9/49 = 18.37%. A released rewrite with only residual dialect may fail overall correctness without being a substantive checker problem. These counts are derived from the PR #11 aggregate, not a new human review. The error examples, repair details and provisional breakdowns below describe the earlier 28 November checkpoint; do not mix its counts with this table. The row-level final analysis still needs the private final sheet.
+Withhold is the positive call. Precision is 9/10 = 90%; recall is 9/49 = 18.37%. A released rewrite with only residual dialect may fail overall correctness without being a substantive checker problem. These counts were recalculated from the private final judgments and saved per-example checks, not a new human review. The error examples, repair details and provisional breakdowns below describe the earlier 28 November checkpoint; do not mix its counts with this table. The final sheet has been inspected; the current checker counts were independently recalculated. Later sections are retained as historical analysis.
 
 ## 1. Automatic pass against human correctness — historical checkpoint
 
@@ -30,7 +30,7 @@ Withhold is the positive call. Precision is 9/10 = 90%; recall is 9/49 = 18.37%.
 
 Passing the automatic checks overstates quality: 37, 36 and 37 of the rewrites that passed them (untuned, tuned, pipeline) carry a problem both raters agree on. The automatic count is a ceiling, not a score.
 
-## 2. Error types and counts
+## 2. Error types and counts — historical checkpoint
 
 The output is a rewrite, not a yes-or-no decision, so the team defined its own error types. Counts are messages out of 100; one message can have several types.
 
@@ -52,7 +52,7 @@ Fine-tuning removed most dialect leftovers (13 → 3) and all unchanged copies (
 
 Labelled key facts lost in released rewrites, as marked by both raters: 23 of 335 (untuned), 27 of 335 (tuned), 22 of 300 (pipeline). Of the pipeline's 22, only 3 are of a kind the checker reads under the V3-R2 labels; the other 19 are words such as a ticket count written as a dual, a place description or a condition. This split depends on the label wording. Lost facts of a kind the checker reads, under the V3-R2 labels: 7 of 23 (untuned), 4 of 27 (tuned), 3 of 22 (pipeline); under the V3-R1 labels they were 5, 3 and 2.
 
-## 3. The fact checker as a yes-or-no decision: false negatives and false positives
+## 3. The fact checker as a yes-or-no decision — historical checkpoint
 
 The pipeline makes one binary decision per message: release the rewrite or withhold it. Taking "withhold" as the positive call and the raters' reading of the same text as the truth:
 
@@ -98,7 +98,7 @@ With about 100 examples a small gain can be chance, so the changes are counted b
 
 With the missing-information check running first: 32 messages were asked for exactly the missing details, 1 was asked inexactly, 1 needlessly, 7 incomplete messages were not asked, 25 were rewritten correctly, 30 were rewritten and are not correct, and 4 were withheld. Handled as intended: 57 of 100.
 
-## 7. Targets
+## 7. Targets — historical checkpoint
 
 The targets are those of [`review/v3_r1_targets.json`](../review/v3_r1_targets.json). That record carries the time 25 November 22:55 (UTC+3), three minutes before the training run started. Its first commit, `c2cd9fc` on the execution branch, is from 23:03, when training was already running and two and a half hours before the three systems were evaluated. It states that the targets were recovered unchanged from the team's earlier plan and that T4, which uses no model, had already been scored, so it is not a new preregistration.
 

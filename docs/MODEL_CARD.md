@@ -15,13 +15,13 @@ tags:
 
 # Model card — Travel desk V3-R1 Qwen3-1.7B LoRA
 
-**Evidence status — 3 December 2026.** PR #11 reports completed re-checks (198/198 per set) and zero open disputes. Its published aggregate is internally consistent, but the final private rating sheet, Mohammed's 104-row workbook, adjudication decisions, and the scoring log have not yet been received for independent reproduction. Treat the scores as team-reported adjudicated results pending this evidence check; do not present them as independently verified. See [evidence audit](V3_R2_FINAL_EVIDENCE_AUDIT.md) and [published scores](../results/v3_r2_final_scores.json).
+**Evidence-checked acceptance — 3 December 2026.** The leader authorized acceptance of the final V3-R2 core results after inspection of the private evidence. All 206 keys, 104 Mohammed rechecks, earlier approved marks, 33 dispute settlements and the t096/t100 decisions match the final sheet. Both sets completed 198 rechecks; no open rows remain. Independent recalculation using the saved per-example automatic flags and final judgments matches 33/44/44 correctness, all error counts and the checker matrix. No new inference or full original evaluator replay is claimed. The supplied R2 files are byte-identical to saved R1 predictions; a fresh generation run is not established. Raw latency records match the reported aggregate. See [evidence audit](V3_R2_FINAL_EVIDENCE_AUDIT.md).
 
-**Historical calibration checkpoint — 2 December 2026.** The team leader approved nine technical fact-mark revisions (Abdulrahman 4/86, Musaad 5/94) after reviewing the method against Yasser's 112 earlier judgments. This is a leader-authorized calibration of existing ratings, not a new independent blind rating or a new personal review by Musaad. The original apply tool accepted all 180 targeted re-check cells; exactly nine marks across seven outputs changed, and all 112 Yasser marks, verdicts, sources and actual outputs were preserved. Set A 94/198, set B 198/198; Mohammed's 104 re-checks remain. Current disagreements: 16 verdicts, 21 fact marks, zero overlap (37 distinct outputs), plus t100 and exact-output confirmation t096. These are post-calibration counts, not independent inter-rater agreement or final system scores. See [calibration approval record](../review/v3_r2_calibration_approval_2026-12-02.json).
+**Historical calibration checkpoint — 2 December 2026.** The team leader approved nine technical fact-mark revisions (Abdulrahman 4/86, Musaad 5/94) after reviewing the method against Yasser's 112 earlier judgments. This is a leader-authorized calibration of existing ratings, not a new independent blind rating or a new personal review by Musaad. The original apply tool accepted all 180 targeted re-check cells; exactly nine marks across seven outputs changed, and all 112 Yasser marks, verdicts, sources and actual outputs were preserved. Set A 94/198, set B 198/198; At that historical checkpoint Mohammed's 104 re-checks remained. Disagreements then: 16 verdicts, 21 fact marks, zero overlap (37 distinct outputs), plus t100 and exact-output confirmation t096. These are post-calibration counts, not independent inter-rater agreement or final system scores. See [calibration approval record](../review/v3_r2_calibration_approval_2026-12-02.json).
 
 **Which test set:** every evaluation result of this adapter is reported on the **V3-R2 golden test** (`data/golden_v3_r2.jsonl`, 100 messages, 335 labelled key facts, SHA-256 `415f40b7e754b006709d13c92a7f1b2eabbacdb03f7cf3e1dec3f40d12f26e76`). Its messages, references and protected facts are those of V3-R1 (SHA-256 `e1dbff1b7a8045dc061a622b1233d2ccee8ef4b5901202a2f6391e9c906ef8e6`), which was frozen in commit `51127bd` 23 minutes before this adapter's training run started. V3-R2 rewords 274 of the key-fact labels the raters use and was committed on 27 November 2026, after the outputs existed. The systems read only the message and the protected facts, so the prediction files of the run are unchanged; [evaluation on V3-R2](V3_R2_EVALUATION.md) has the proof.
 
-**Which measurement:** PR #11 publishes adjudicated counts on the saved predictions. The public aggregate is internally consistent; the private final sheet has not yet been inspected in this audit. Earlier checkpoints are historical.
+**Which measurement:** the final adjudicated sheet and saved prediction evidence were inspected on 3 December. Core scores were independently recalculated from the saved checks and final judgments; no new generation run or full evaluator replay is claimed. Earlier checkpoints are historical.
 
 Project repository: https://github.com/dhrtt990-blip/saudi-dialect-to-msa. The files named on this card are in that repository.
 
@@ -69,20 +69,20 @@ The public aggregate record is [review/v3_r1_training_summary.json](../review/v3
 
 The recorded evaluation used the matched Q8_0 GGUF models locally via Ollama, not an independent PEFT evaluation. The missing-detail check was evaluated separately.
 
-| System | Released / 100 | Automatic passes / 100 | Reported human-correct / 100 |
+| System | Released / 100 | Automatic passes / 100 | Adjudicated correct / 100 |
 |---|---:|---:|---:|
 | Untuned + full prompt | 100 | 82 | 33 |
 | LoRA alone | 100 | 88 | 44 |
 | Full pipeline | 90 | 89 | 44 |
 
-| Target | Outcome reported in PR #11 |
+| Target | Verified core outcome |
 |---|---|
 | T1 | Not met: +11 correct, 21 improved and 10 regressed, exact two-sided p = 0.07075554598122835 (threshold < 0.05) |
 | T2 | Not met: 40 problematic releases of 90 (limit 3) |
 | T3 | Met: 10 withheld, 1 needless (limits 15 and 5) |
 | T4 | Met: 32/40 exact missing-detail requests, 1/60 needless |
 
-The original first-round verdict agreement was 78.6% (kappa 0.659). Set B began from suggested labels and was reviewed; subsequent calibration and adjudication are not independent blind judgments. See [historical human evaluation](HUMAN_EVAL_V3_R1.md), [published scores](../results/v3_r2_final_scores.json) and [evidence audit](V3_R2_FINAL_EVIDENCE_AUDIT.md). The actual Hub card must be synchronized by its owner after verification.
+The original first-round verdict agreement was 78.6% (kappa 0.659). Set B began from suggested labels and was reviewed; subsequent calibration and adjudication are not independent blind judgments. See [historical human evaluation](HUMAN_EVAL_V3_R1.md), [published scores](../results/v3_r2_final_scores.json) and [evidence audit](V3_R2_FINAL_EVIDENCE_AUDIT.md). The team reports the Hub card was updated in commit 02bb087; marker access and exact Hub contents still need owner confirmation.
 
 ## Matched deployment artifacts
 

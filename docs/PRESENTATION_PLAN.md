@@ -1,6 +1,6 @@
 # Final presentation and demo plan
 
-**Evidence status — 3 December 2026.** PR #11 reports completed re-checks (198/198 per set) and zero open disputes. Its published aggregate is internally consistent, but the final private rating sheet, Mohammed's 104-row workbook, adjudication decisions, and the scoring log have not yet been received for independent reproduction. Treat the scores as team-reported adjudicated results pending this evidence check; do not present them as independently verified. See [evidence audit](V3_R2_FINAL_EVIDENCE_AUDIT.md) and [published scores](../results/v3_r2_final_scores.json).
+**Evidence-checked acceptance — 3 December 2026.** The leader authorized acceptance of the final V3-R2 core results after inspection of the private evidence. All 206 keys, 104 Mohammed rechecks, earlier approved marks, 33 dispute settlements and the t096/t100 decisions match the final sheet. Both sets completed 198 rechecks; no open rows remain. Independent recalculation using the saved per-example automatic flags and final judgments matches 33/44/44 correctness, all error counts and the checker matrix. No new inference or full original evaluator replay is claimed. The supplied R2 files are byte-identical to saved R1 predictions; a fresh generation run is not established. Raw latency records match the reported aggregate. See [evidence audit](V3_R2_FINAL_EVIDENCE_AUDIT.md).
 
 The final submission is due **14 December 2026, 11:59 PM**, one submission per team by the leader via Blackboard. The final is worth 40 marks: report 25, recorded video 10, code 3, model 2. The detailed final submission guideline gives a video length of 5–8 minutes (the announcement says 5–10); target 7 minutes. Record screen and voice, use slides only for the diagram and results table, and record the live local demo in one unedited take. No Colab or hosted inference API. This supersedes the earlier presentation schedule.
 
@@ -29,7 +29,7 @@ Open with one sentence and repeat its first words on every results slide: "All r
 | Rater agreement | 78.6%, kappa 0.659 (first round, the figure to quote); 92.2%, kappa 0.864 (second round, after revision) | `docs/HUMAN_EVAL_V3_R1.md` |
 | Safety | 12 inputs: 8 safe, 2 resisted but changed, 2 failed | `docs/SECURITY_CASES.md` |
 
-Verify the final rating sheet and replay the scoring before recording. The published aggregate is the reported result, not an independent reproduction.
+The final rating sheet and core metrics have been checked; no fresh inference or full original evaluator replay is claimed.
 
 ## T1 and T2 on the results slide
 
@@ -62,7 +62,7 @@ Case A uses a golden message whose saved pipeline rewrite both raters accepted; 
 
 ## Open before the final
 
-- Obtain the final private rating sheet, confirm settlement and replay the published scores before recording. Measure local latency.
+- Final private evidence and raw latency checked. Full original evaluator replay and benchmark script integration remain separate reproduction checks. Record the actual team-voice demo when the leader resumes that task.
 - Each member confirms their part and their README line.
 - Rehearse once with a timer against the 5–8 minute limit.
 - Record the required screen-and-voice video, and check that the MP4 or link opens without login.
