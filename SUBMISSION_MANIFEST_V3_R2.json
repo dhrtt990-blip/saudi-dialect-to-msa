@@ -1,0 +1,73 @@
+{
+  "project": "Saudi Dialect to Modern Standard Arabic Rewriter with Fact-Preservation Check",
+  "prepared_date": "2026-12-03",
+  "status": "quality_checked_core_artifacts_not_submitted",
+  "historical_manifest": "SUBMISSION_MANIFEST.json (V2.2; preserved)",
+  "repository": "https://github.com/dhrtt990-blip/saudi-dialect-to-msa",
+  "qa_base_commit": "3bc2151b4e58dcad145140f2baa00595272daea1",
+  "pr14_post_merge_ci": {
+    "run_id": 47135429051,
+    "conclusion": "success"
+  },
+  "benchmark": {
+    "release": "V3-R2",
+    "records": 100,
+    "labels": 335,
+    "missing_details": 40,
+    "sha256": "415f40b7e754b006709d13c92a7f1b2eabbacdb03f7cf3e1dec3f40d12f26e76"
+  },
+  "evaluation": {
+    "file": "results/v3_r2_final_scores.json",
+    "sha256": "ef238e553ddf0d2ce900a537dd15e2ac4b284ff714b684a787a8f6117cfc0929",
+    "correct": [
+      33,
+      44,
+      44
+    ],
+    "automatic": [
+      82,
+      88,
+      89
+    ],
+    "released": [
+      100,
+      100,
+      90
+    ],
+    "full_saved_prediction_replay": "byte_identical",
+    "open_disputes": 0
+  },
+  "report": {
+    "name": "Travel_V3-R2_Report_Rev4.pdf",
+    "sha256": "5e29380f18ba174ec2ee37541f8a6cda0d725900db5324258aa487cbe419fb63",
+    "pages": 6,
+    "required_sections": 10
+  },
+  "slides": {
+    "name": "Travel_V3-R2_Diagram_and_Results_Rev4.pptx",
+    "sha256": "d333970819a9674b48e9d7c8651383d8e5834c3c9b67e69c40192657a7c41036",
+    "count": 2
+  },
+  "model": {
+    "url": "https://huggingface.co/saudi-dialect/d2m-qwen3-1.7b-lora/tree/main/travel-v3-r1",
+    "adapter_sha256": "2ace6f366dfc35192385ade92d2548e57250ae6c419d07d4039e5257e49d5aa8",
+    "repository_card_verified": true,
+    "live_hub_readback": false,
+    "marker_access_verified": false
+  },
+  "video": {
+    "old_rehearsal_seconds": 403.360677,
+    "final_team_voice_recording_complete": false
+  },
+  "private_evidence_published": false,
+  "remaining": [
+    "benchmark script integration",
+    "team voices and unedited local demo",
+    "member contribution and safety interpretation confirmation",
+    "Hub owner readback and marker access",
+    "upstream licence scope",
+    "final file upload and Blackboard submission"
+  ],
+  "deadline": "2026-12-14T23:59:00+03:00",
+  "blackboard_submission_confirmed": false
+}

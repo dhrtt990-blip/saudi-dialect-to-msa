@@ -68,3 +68,7 @@ Case A uses a golden message whose saved pipeline rewrite both raters accepted; 
 - Each member confirms their part and their README line.
 - Rehearse once with a timer against the 5–8 minute limit.
 - Record the required screen-and-voice video, and check that the MP4 or link opens without login.
+
+## QA checkpoint — 3 December
+
+The two-slide Rev4 deck matches the final aggregate. The existing narrated rehearsal is 403.36 seconds (within the specified duration), but it uses synthetic narration and is not the required team-voice recording. Keep the live demonstration in one unedited take with actual observed outputs. See [final QA](FINAL_QUALITY_ASSURANCE.md).

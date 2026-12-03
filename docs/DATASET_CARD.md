@@ -9,7 +9,7 @@ The project rewrites short Saudi-dialect messages into Modern Standard Arabic wh
 | Data | Scope | Use | Status |
 |---|---|---|---|
 | Khalid Almeman, multidialectal parallel Arabic corpus, [Zenodo 17776617](https://doi.org/10.5281/zenodo.17776617) | 50,010 short travel-related rows; use Saudi Dialect + Modern Standard Arabic columns | Supervised training/validation | Used in the V3-R1 run: 8,000 pairs selected, 7,876 kept after filtering (recorded split below) |
-| `src/data_prep.py` synthetic templates | 31 templates filled with invented names, amounts, dates, times, numbers, identifiers | Training/validation | Used in the V3-R1 run: 2,000 pairs generated, 1,694 kept (recorded split below) |
+| `src/data_prep.py` synthetic templates | Historical training configuration: 31 templates filled with invented names, amounts, dates, times, numbers, identifiers | Training/validation | Used in the V3-R1 run: 2,000 pairs generated, 1,694 kept (recorded split below) |
 | [Historical V2.2 test](https://github.com/dhrtt990-blip/saudi-dialect-to-msa/blob/bb4b3e358969bceae47fc6369d8a46c31115abaa/data/golden_test.jsonl) | 100 reviewed messages across nine service/administrative topic groups | **Evaluation only** | Team approved per leader attestation; validator passed |
 
 **Corpus licence discrepancy:** The Zenodo licence metadata and corresponding paper report CC BY 4.0, while a README inside the distribution states non-commercial reuse (CC BY-NC) and warns about upstream API terms. The project takes a cautious, non-commercial course-use approach and does not redistribute the raw corpus or the processed derived lines. The adapter was kept local as well until 28 November 2026, when it was uploaded to the Hub; see "Publication status" below. The upstream source is acknowledged; this dataset card does not claim legal clearance to distribute derived weights.
@@ -46,7 +46,7 @@ The previous evaluation-only release is [V3-R1 historical snapshot](https://gith
 
 ## V3-R2 active evaluation benchmark — 27 November 2026
 
-The active benchmark is `data/golden_v3_r2.jsonl` with SHA-256 `415f40b7e754b006709d13c92a7f1b2eabbacdb03f7cf3e1dec3f40d12f26e76` and freeze commit `31b8de5d38e5c44bc7eb7fcc92ea0b59d06cae71`. Team-approved contextual labels (335 total, 274 improved) preserve the 100 sources and references. Earlier versions are historical. See [current instructions](START_TRAVEL_V3_R2.md). Actual experiment lineage and human judgments must be verified separately. The lineage was verified on 28 November 2026 and the human judgments are carried over as provisional: [evaluation on V3-R2](V3_R2_EVALUATION.md).
+The active benchmark is `data/golden_v3_r2.jsonl` with SHA-256 `415f40b7e754b006709d13c92a7f1b2eabbacdb03f7cf3e1dec3f40d12f26e76` and freeze commit `31b8de5d38e5c44bc7eb7fcc92ea0b59d06cae71`. Team-approved contextual labels (335 total, 274 improved) preserve the 100 sources and references. Earlier versions are historical. See [current instructions](START_TRAVEL_V3_R2.md). Actual experiment lineage and human judgments must be verified separately. The lineage was verified on 28 November 2026. At that checkpoint the judgments were provisional; on 3 December the final 396 rechecks and 33 settlements were verified, and original scoring replay reproduced the accepted aggregate: [evaluation on V3-R2](V3_R2_EVALUATION.md).
 
 Historical benchmark files were removed from the current checkout without rewriting history; see [historical archive](HISTORICAL_BENCHMARKS.md).
 
