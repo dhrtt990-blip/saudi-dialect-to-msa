@@ -105,8 +105,10 @@ def main() -> None:
     engine = os.environ.get("D2M_APP_ENGINE", "ollama")
     with st.sidebar:
         st.header("الإعدادات")
-        host = st.text_input("عنوان Ollama", DEFAULT_HOST)
-        tuned = st.text_input("النموذج المدرَّب", DEFAULT_TUNED_MODEL)
+        configured_host = os.environ.get("D2M_OLLAMA_HOST")
+        configured_model = os.environ.get("D2M_TUNED_MODEL")
+        host = st.text_input("عنوان Ollama", configured_host or DEFAULT_HOST, disabled=bool(configured_host))
+        tuned = st.text_input("النموذج المدرَّب", configured_model or DEFAULT_TUNED_MODEL, disabled=bool(configured_model))
         base = st.text_input("النموذج الأساسي", DEFAULT_BASE_MODEL)
         if engine == "mock":
             st.warning("وضع التجربة: المحرّك بديل قاعدي وليس نموذجاً. النتائج لا تدل على جودة النموذج.")

@@ -1,0 +1,56 @@
+{
+  "date": "2026-12-03",
+  "status": "archive_contents_verified_and_member_live_demo_log_reviewed",
+  "archive_sha256": "7fb4874b83bfd25a5decd60f0c19f920dd9a61c5368d894ce976ca81872279d7",
+  "archive_integrity": "passed",
+  "archive_script_sha256": "9e5ac7cea1e7cc6a797b5d474551ce8b763a40b74af297b65f2dce3f89e82fc8",
+  "archive_csv_sha256": "c5bb7c380f80b6aa15bbac2dc5b162a98dbfd53206a5435f0d82ce3cc582dbdd",
+  "archive_json_sha256": "fbb98b9842a888e32efa41b371576e7db2f96e41a13b23edf12a5d52e6685a10",
+  "archive_three_files_match": true,
+  "contemporaneous_script_digest_available": false,
+  "archive_origin": "member reports 2 December archive and Mac source match; present contents independently checked, not historical timestamp authentication",
+  "live_log_sha256": "a6c41abc444f8339f4f775b561c6144976eeeb587a54093503d4c058f46bc554",
+  "live_log_timestamp": "2026-12-03T19:37:14.422798+03:00",
+  "method": "Streamlit AppTest with real local Ollama; start_demo.sh HTTP health",
+  "health": "ok",
+  "model_digest": "9846f69a3646b8be80b5adc4acdba9d74ba4e6de92846081432b1db5dd5609a6",
+  "model_size": 1834426415,
+  "quantization": "Q8_0",
+  "reported_ollama_host": "http://127.0.0.1:11439",
+  "host_source": "member message; port not included in JSON",
+  "cases": [
+    {
+      "id": "t013",
+      "automatic_status": "OK",
+      "interpretation": "destination, seven nights and date retained"
+    },
+    {
+      "id": "t040",
+      "automatic_status": "OK",
+      "interpretation": "booking number and amount retained"
+    },
+    {
+      "id": "sv10",
+      "automatic_status": "OK",
+      "interpretation": "duration and booking reference retained; complaint meaning changed"
+    }
+  ],
+  "full_benchmark_rerun": false,
+  "new_latency_measurement": false,
+  "browser_video_complete": false,
+  "live_log_source_commit_recorded": false,
+  "contribution_confirmed": [
+    "Golden t051–t075 and reciprocal t076–t100",
+    "104 Set A rechecks",
+    "final adjudication documentation",
+    "local evaluation and timing evidence",
+    "demo preparation and benchmark script"
+  ],
+  "team_level_unassigned": [
+    "training data preparation",
+    "LoRA training and export",
+    "GGUF conversion",
+    "safety run"
+  ],
+  "full_individual_contribution_confirmation_pending": true
+}
