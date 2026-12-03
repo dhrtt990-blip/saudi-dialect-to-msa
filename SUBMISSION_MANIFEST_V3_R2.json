@@ -1,7 +1,7 @@
 {
   "project": "Saudi Dialect to Modern Standard Arabic Rewriter with Fact-Preservation Check",
   "prepared_date": "2026-12-03",
-  "status": "release_candidate_rc1_not_submitted",
+  "status": "release_candidate_rc2_not_submitted",
   "historical_manifest": "SUBMISSION_MANIFEST.json (V2.2; preserved)",
   "repository": "https://github.com/dhrtt990-blip/saudi-dialect-to-msa",
   "qa_base_commit": "3bc2151b4e58dcad145140f2baa00595272daea1",
@@ -38,11 +38,11 @@
     "open_disputes": 0
   },
   "report": {
-    "name": "Travel_V3-R2_Report_RC1.pdf",
-    "sha256": "e86e1d974bb4ec5b0471aca7bf59ef12c20bfcc52539064efb10179f60549c70",
+    "name": "Travel_V3-R2_Report_RC2.pdf",
+    "sha256": "e7ab8e9f13fb2649345c14519d2cf358b9c3cbae6ffe8fe8e48b80f4545b9504",
     "pages": 6,
     "required_sections": 10,
-    "editable_source_sha256": "85b4783d82d39d10c89181913591f807e3cd50ac08639e38895b40c41fc7b54a",
+    "editable_source_sha256": "063332213708f27c8c17c76a8580de4590108f1a8eba9e52ed3d07ebfbf144d0",
     "member_confirmation_pending": true
   },
   "slides": {
@@ -64,16 +64,17 @@
   },
   "private_evidence_published": false,
   "remaining": [
-    "Obtain original benchmark_local.py and actual invocation or record its unavailability",
+    "Obtain independent archive provenance for received benchmark_local.py or explicitly document archive unavailability",
     "Record final team-voice video and uninterrupted local demo",
     "Member contribution and safety interpretation confirmations",
     "Hub owner readback and marker access to model and private evidence",
     "Clarify upstream licence scope and keep private evidence non-public",
-    "Approve final package, upload four required items once to Blackboard"
+    "Approve final package, upload four required items once to Blackboard",
+    "Confirm full Section 10 wording with Mohammed; he confirms 104 rechecks, adjudication and local timing evidence."
   ],
   "deadline": "2026-12-14T23:59:00+03:00",
   "blackboard_submission_confirmed": false,
-  "release_candidate": "RC1",
+  "release_candidate": "RC2",
   "consolidation_base_commit": "31df1f11ded7ef1a605a7490ceca35440adb9320",
   "pr16_post_merge_ci": {
     "run_id": 47139219112,
@@ -83,9 +84,9 @@
     "failed": 0
   },
   "team_bundle": {
-    "name": "Travel_V3-R2_Final_Release_RC1.zip",
-    "sha256": "4803cb5c38a8e729c8c9806186aa4878a2c82ed48a748a88c59eeda0c6db1c66",
-    "files": 18,
+    "name": "Travel_V3-R2_Final_Release_RC2.zip",
+    "sha256": "ba430eb9508a8bb2f2a8d20f903f70fee07a588bc11238c33dd33d46627fc5f7",
+    "files": 21,
     "stored_separately_by_team": true
   },
   "latency": {
@@ -94,6 +95,13 @@
     "verification_record": "review/v3_r2_latency_verification_2026-12-03.json",
     "original_log_verification": "passed",
     "new_live_measurement": false,
-    "original_historical_script_obtained": false
-  }
+    "original_historical_script_obtained": "member reports recovery; independent archive identity unverified",
+    "member_supplied_benchmark_source_received": true,
+    "source_sha256": "9e5ac7cea1e7cc6a797b5d474551ce8b763a40b74af297b65f2dce3f89e82fc8",
+    "independent_archive_provenance_verified": false,
+    "suite_order_matches": 12,
+    "offline_mock_smoke_passed": true,
+    "mac_launch_verified": false
+  },
+  "rc1_frozen_commit": "32b8a437f9c14b79c7bcf891612ce497ede89431"
 }

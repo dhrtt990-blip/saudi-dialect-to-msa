@@ -143,3 +143,6 @@ See [closure checklist](docs/V3_R2_CLOSURE_STATUS.md) and [2 December progress r
 
 
 **RC2 local evidence receipt (3 December):** The member-supplied benchmark source and invocation have been received and the 12-case order, digests and ask configuration checked. Independent archive provenance is pending. A mock smoke test passed; no real model rerun or Mac launch/video is asserted. Earlier missing-source statements are historical. See [RC2 local evidence](docs/RC2_LOCAL_EVIDENCE.md).
+
+
+**Current candidate: [RC2](docs/FINAL_RELEASE_RC2.md).** The active manifest records the updated report and team bundle; the RC1 snapshot is preserved. Remaining member tasks and release gates are unchanged except the timing-source receipt described above.

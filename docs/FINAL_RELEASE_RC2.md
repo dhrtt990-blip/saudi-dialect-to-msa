@@ -1,0 +1,5 @@
+# Release candidate RC2 — 3 December 2026
+
+RC1 is frozen at `32b8a437f9c14b79c7bcf891612ce497ede89431`. RC2 integrates the received timing script, adapted launcher, evidence receipt and offline tests (PR #18). The six-page report and team bundle are identified by hashes in [the active submission manifest](../SUBMISSION_MANIFEST_V3_R2.json). The slides and final aggregate are unchanged. The 12 historical timing rows match the supplied source's case order; the independent source archive is not available. No real model rerun, new timing, completed Mac launch or final recording is claimed. See [RC2 evidence](RC2_LOCAL_EVIDENCE.md).
+
+Remaining: Mohammed provides archive provenance or explicit unavailability, verifies Mac/Streamlit connection and records the actual local demo, confirms full contribution wording. Musaad retains safety review and results narration. Yasser confirms Hub card and access. Leader confirms names/contributions, licensing and marker access, combines the original team-voice video, approves and submits once. All official requirements and deadlines remain as in [RC1](FINAL_RELEASE_RC1.md). RC2 is not a submitted release.
