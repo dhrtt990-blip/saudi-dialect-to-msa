@@ -43,3 +43,10 @@ On 4 December 2026, the leader accepted the external-account access test after r
 ## Section 10 editorial scope (4 December 2026)
 
 Section 10 is limited to documented member roles and technical sources/software. The original written guideline and the separate development provenance record remain intact. Methodological disclosures, prior attestations, original results and historical review copies are retained. The leader contribution synthesis, final card and report still require approval. This is a review draft, not a final submission.
+
+## Closure review copy — 4 December 2026 (not approved)
+
+- Source: `Travel_V3-R2_Report_Section10_Review.docx` (SHA-256 `3015448858d49c3e4d5d4479d4b61caa86271856122f24b56e01e48af21e5c15`). The closure copy updates the cover/footer dates and Appendix B access status only; all eight table XML bodies are unchanged. Six pages; pages 2–5 differ visually only in the footer date.
+- `Travel_V3-R2_Report_Closure_Review.docx`: SHA-256 `518088c226bc713e4c49afa420187da4dc1bea2e5ca848caa3c1b6fc97960974`.
+- `Travel_V3-R2_Report_Closure_Review.pdf`: SHA-256 `b2ba466e1e51df486edbac0beb8ce0fb20fbac7058f4d49e729589a0f72dbf2a`.
+- External-account access evidence accepted on 4 December; marker-specific arrangements, card publication/readback, final leader review, recording and submission remain pending. The separate provenance record, methods and original RC3 files remain intact. Review files are held separately; the submission manifest remains unchanged.
