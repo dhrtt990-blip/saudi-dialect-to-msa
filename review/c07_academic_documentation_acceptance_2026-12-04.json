@@ -1,0 +1,58 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-04",
+  "finding": "C07",
+  "status": "leader_approved_exact_disclosure_report_synchronized",
+  "authority": "Project leader explicitly approved C07 and transition to the controlled merge and repository closure stage in project conversation.",
+  "source_verification": {
+    "path": "review/c07_academic_documentation_and_premerge_audit_2026-12-04.json",
+    "commit": "5e4813510749ce26820c6cbbea38820a746ed409",
+    "blob": "d7de39ebd31d8613dd0cb6cfb85496ec1cbbb3cd"
+  },
+  "approved_report": {
+    "docx": {
+      "name": "Travel_V3-R2_Report_C07_Disclosure_Review.docx",
+      "bytes": 299399,
+      "sha256": "7510954e4e4700e2fdf78a70955d3cc444cd5281539e44761b3f71da8b793115",
+      "digest_recomputed": true
+    },
+    "pdf": {
+      "name": "Travel_V3-R2_Report_C07_Disclosure_Review.pdf",
+      "bytes": 291195,
+      "sha256": "bdf2de9a768b65f454415eb120a3ccbc4b14f8c2217ede3542d07f0bcf6df5bf",
+      "digest_recomputed": true
+    }
+  },
+  "delivery": {
+    "folder_name": "00_APPROVED_CURRENT_2026-12-04",
+    "current_pdf_name": "Travel_V3-R2_Report_C07_Approved.pdf",
+    "drive_readback_sha256": "bdf2de9a768b65f454415eb120a3ccbc4b14f8c2217ede3542d07f0bcf6df5bf",
+    "drive_readback_verified": true,
+    "team_only_permissions_verified": true,
+    "prior_c08_c06_candidate_and_rev4_preserved": true,
+    "docx_retained_as_source_not_shared": true,
+    "member_direct_open_confirmation_pending": true,
+    "private_urls_omitted": true
+  },
+  "decision": "C07 approved with direct tool-and-purpose disclosure in Section 10; prior report versions preserved. PR23 and PR24 controlled sequential merges authorized subject to exact head checks, successful CI and preservation of full attribution. No claim of new evaluation, legal clearance, marker access, final video or submission.",
+  "pre_merge_ci": {
+    "reviewed_head": "5e4813510749ce26820c6cbbea38820a746ed409",
+    "run_id": 47341618179,
+    "run_number": 104,
+    "conclusion": "success"
+  },
+  "protected_state": {
+    "code_changed": false,
+    "data_changed": false,
+    "model_changed": false,
+    "results_changed": false,
+    "licence_changed": false,
+    "manifest_changed": false,
+    "submission_completed": false
+  },
+  "remaining": [
+    "Recheck newest PR23 CI after this receipt; merge only exact reviewed head.",
+    "Recheck PR24 against updated main and preserve attribution; verify post-merge main CI and protected blobs.",
+    "Final team recording, member report readback, marker access, final package and submission remain outstanding."
+  ]
+}
