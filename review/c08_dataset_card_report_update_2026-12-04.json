@@ -1,0 +1,87 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-04",
+  "finding": "C08",
+  "status": "dataset_card_updated_report_revision_verified_pending_exact_file_approval",
+  "authority": "Leader requested update to dataset card and report based on supplemental author clarification.",
+  "source": {
+    "type": "leader_supplied_text_in_conversation",
+    "verbatim_ar": "الترخيص CC BY 4.0 (أو NC) كما بالصفحة، وشروط المصادر",
+    "previous_general_reply_record": "review/c08_rightsholder_reply_reported_2026-12-04.json",
+    "original_correspondence_independently_inspected": false,
+    "interpretation": "Reference to CC BY 4.0 (or NC) as on page and source terms; no unambiguous selection of one licence or specific upstream rights. No new clearance inferred."
+  },
+  "dataset_card": {
+    "path": "docs/DATASET_CARD.md",
+    "old_blob": "c8e98b4b1ebd3fe61e92bc99d4a175fdb199d551",
+    "new_blob": "a25e2496a0e508caa70946ce343a2a9f676ee5cf",
+    "commit": "ea62b7099df95a109b914096aee3957fe85f30d6",
+    "change": "One author correspondence paragraph added after the Licences heading; existing licence table, source counts, historical records and limitations retained."
+  },
+  "report": {
+    "source_approved_c06": {
+      "docx_sha256": "426896d28360d2a04203b4577b312f6a9b50cc6f396b00a69f34c8cec1420333",
+      "pdf_sha256": "2499d159c23816ccce8d67be4cd4cff4a2ab66a18d494772e14280e8493bebcf"
+    },
+    "revision": {
+      "docx": {
+        "name": "Travel_V3-R2_Report_C08_Licence_Review.docx",
+        "bytes": 299289,
+        "sha256": "5359444d440a327147d452e1187e1ded4a2f0cb8410e5ab65e0cad07d668e7aa"
+      },
+      "pdf": {
+        "name": "Travel_V3-R2_Report_C08_Licence_Review.pdf",
+        "bytes": 290888,
+        "sha256": "2e0f68de90721ea7dd8ccd70c40f997b9d2848cc04f3cca2d27f8bf7207b3298"
+      }
+    },
+    "changes": [
+      {
+        "location": "Page 2, Section 3 Dataset, final data preparation paragraph",
+        "before": "The team selected CC BY-NC 4.0 for its own material and adapter, without claiming that the choice settles upstream permissions.",
+        "after": "The team retains CC BY-NC 4.0 for its own material and adapter. The author’s reported reply refers to CC BY 4.0 (or NC) as listed and to source terms; their scope remains unresolved."
+      },
+      {
+        "location": "Page 6, Appendix B, evidence boundary",
+        "before": "External rights, marker access (pending instructor coordination), and submission remain open. Leader approved the preceding report content on 4 December.",
+        "after": "The author’s general academic approval and licence reply were reported by the leader; upstream rights remain unresolved. Marker access (pending instructor coordination) and submission remain open. Leader approved the prior C06 report version on 4 December."
+      }
+    ],
+    "verification": {
+      "changed_archive_entries": [
+        "word/document.xml"
+      ],
+      "changed_body_paragraphs": 2,
+      "tables_unchanged": 8,
+      "pages": 6,
+      "identical_text_and_pixels_pages": [
+        1,
+        3,
+        4,
+        5
+      ],
+      "changed_pages": [
+        2,
+        6
+      ],
+      "original_source_digests_recomputed": true,
+      "rendered_pages_inspected": true,
+      "scientific_results_unchanged": true
+    },
+    "exact_revision_approval_pending": true,
+    "shared_current_c06_unchanged": true
+  },
+  "decision": "Preserve current licences, academic noncommercial scope, attribution, restricted raw/processed rows and evidence, and unresolved upstream rights; no licence or gate change. New report version requires explicit approval before synchronization; draft dataset card change awaits separate merge authorization.",
+  "protected_state": {
+    "main": "7cf616cdb7d7d987bf1933369a4c0eb88beda54f",
+    "code_changed": false,
+    "data_changed": false,
+    "model_changed": false,
+    "results_changed": false,
+    "licence_changed": false,
+    "gate_changed": false,
+    "manifest_changed": false,
+    "merge_authorized": false,
+    "submission_completed": false
+  }
+}
