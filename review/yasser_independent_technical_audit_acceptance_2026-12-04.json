@@ -1,0 +1,121 @@
+{
+  "schema_version": 1,
+  "review_id": "Y-2026-12-04",
+  "reviewer": "Yasser",
+  "review_date": "2026-12-04",
+  "status": "technical_review_accepted_by_project_leader",
+  "authority": "Project leader expressly authorized acceptance and recording in PR #23.",
+  "reviewed_reference_commit": "7cf616cdb7d7d987bf1933369a4c0eb88beda54f",
+  "source": "Member review text supplied by project leader; no separate audit attachment or new execution log supplied.",
+  "scope": "Technical and scientific findings and delivery readiness; academic score estimates excluded.",
+  "confirmed_against_existing_records": {
+    "human_correct": [
+      33,
+      44,
+      44
+    ],
+    "automatic_pass": [
+      82,
+      88,
+      89
+    ],
+    "targets": {
+      "T1": "not_met",
+      "T2": "not_met",
+      "T3": "met",
+      "T4": "met"
+    },
+    "T1_p": 0.07075554598122835,
+    "T2_problematic_released": 40,
+    "T2_released": 90,
+    "public_ci": {
+      "run_id": 47235425081,
+      "conclusion": "success",
+      "unit_passed": 316,
+      "unit_skipped": 1,
+      "separate_golden_check_passed": 1
+    },
+    "golden_labels_reworded_after_outputs": 274,
+    "initial_verdict_agreement": {
+      "agree": 162,
+      "total": 206,
+      "rate_percent": 78.6,
+      "kappa": 0.659
+    },
+    "revised_verdict_agreement": {
+      "agree": 190,
+      "total": 206,
+      "rate_percent": 92.2,
+      "independent_blind_evaluation": false
+    },
+    "evaluation_basis": "Saved V3-R1 predictions relinked and rejudged for V3-R2; no fresh inference established."
+  },
+  "findings": [
+    {
+      "id": "Y-01",
+      "status": "confirmed_existing",
+      "description": "Published scores and target outcomes agree with existing evidence. Existing CI success is not a fresh run; verify CI on eventual submission commit."
+    },
+    {
+      "id": "Y-02",
+      "status": "documented_scientific_limitation",
+      "related": [
+        "S-04",
+        "S-05"
+      ],
+      "description": "Post-output label revisions and saved predictions limit independence; retain disclosure."
+    },
+    {
+      "id": "Y-03",
+      "status": "documented_scientific_limitation",
+      "description": "Initial and revised agreement must be distinguished; initial Set B rating suggestions and later calibration must not be represented as independent blind human evaluation. Full method and attribution retained in original provenance and approved report."
+    },
+    {
+      "id": "Y-04",
+      "status": "open_duplicate",
+      "related": [
+        "M-03",
+        "S-02"
+      ],
+      "description": "Rehearsal is not final compliant video; group recording still pending."
+    },
+    {
+      "id": "Y-05",
+      "status": "open_duplicate",
+      "related": [
+        "M-01",
+        "S-06"
+      ],
+      "description": "Reviewer could not inspect exact approved report."
+    },
+    {
+      "id": "Y-06",
+      "status": "open_duplicate",
+      "related": [
+        "M-04",
+        "S-08"
+      ],
+      "description": "Marker-specific Hub access not verified."
+    },
+    {
+      "id": "Y-07",
+      "status": "plan_addresses_requirement_final_video_pending",
+      "related": [
+        "S-03"
+      ],
+      "description": "Seven-minute plan meets both stated video duration ranges."
+    }
+  ],
+  "evidence_boundary": "Member observations accepted; not all operations independently repeated. Separate source attribution and methodological records remain intact. No new defect demonstrated, no new training or inference claimed.",
+  "next": "Complete leader-led independent review and consolidate findings before corrective changes.",
+  "protected_state": {
+    "code_changed": false,
+    "report_changed": false,
+    "model_changed": false,
+    "results_changed": false,
+    "manifest_changed": false,
+    "permissions_changed": false,
+    "merge_authorized": false,
+    "submission_completed": false
+  }
+}
