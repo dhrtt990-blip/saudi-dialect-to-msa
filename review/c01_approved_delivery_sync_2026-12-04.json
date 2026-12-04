@@ -1,0 +1,45 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-04",
+  "finding": "C01",
+  "status": "approved_copies_synchronized_and_digest_verified_reviewer_readback_pending",
+  "authority": "Leader approved consolidated audit and authorized synchronization of approved copies into existing team delivery folder.",
+  "approval_record": "review/consolidated_technical_audit_leader_acceptance_2026-12-04.json",
+  "destination_folder_name": "00_APPROVED_CURRENT_2026-12-04",
+  "destination_scope": "Existing restricted team delivery folder; private identifiers and URLs omitted from public record.",
+  "files": [
+    {
+      "name": "Travel_V3-R2_Report_Submission_Candidate.pdf",
+      "bytes": 290527,
+      "sha256": "29332a8460a66ea11b1ed04bad4b3d00e47bc19c2fd0b5c4aa216c7960c3e425",
+      "local_source_digest_verified": true,
+      "drive_readback_digest_matches": true
+    },
+    {
+      "name": "Travel_V3-R2_Diagram_and_Results_Rev4.pptx",
+      "bytes": 269613,
+      "sha256": "d333970819a9674b48e9d7c8651383d8e5834c3c9b67e69c40192657a7c41036",
+      "local_source_digest_verified": true,
+      "drive_readback_digest_matches": true
+    }
+  ],
+  "verification": {
+    "destination_list_exactly_two_approved_files": true,
+    "team_four_named_members_on_both_files": true,
+    "public_or_domain_permissions_observed": false,
+    "original_seven_items_preserved_in_parent": true,
+    "older_report_and_deck_not_replaced": true,
+    "reviewer_independent_open_confirmation": false
+  },
+  "decision": "C01 copy and integrity checks complete; close full finding after reviewers confirm opening exact copies. Historical ZIP and final manifest remain unchanged; final package pending C05. No new report version or experiment generated.",
+  "protected_state": {
+    "main": "7cf616cdb7d7d987bf1933369a4c0eb88beda54f",
+    "report_bytes_changed": false,
+    "code_changed": false,
+    "results_changed": false,
+    "model_changed": false,
+    "manifest_changed": false,
+    "merge_authorized": false,
+    "submission_completed": false
+  }
+}

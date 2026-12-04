@@ -102,6 +102,8 @@ V3-R2 came after the outputs existed. It rewords 274 `key_facts` labels in 96 ro
 
 ## Licences — corpus statements checked 28 November 2026, team licence chosen 29 November 2026
 
+**Author correspondence — 4 December 2026 (leader-reported).** The project leader reported the corpus author's general approval of the academic matter, followed by a reference to CC BY 4.0 (or NC) as listed on the page and to source terms. This does not unambiguously select one of the conflicting corpus statements or specify the upstream API conditions or derived-weight redistribution rights. The original correspondence has not been independently inspected. Retain the existing non-commercial academic scope, attribution and CC BY-NC 4.0 for team-owned material and the adapter to the extent of team-held rights; Qwen retains Apache 2.0. Raw and processed external rows and private per-example evidence remain restricted. Do not expand external distribution or claim blanket clearance. The historical [licence review](../review/v3_r1_licence_check.json) remains applicable; see the [C08 reply record](../review/c08_rightsholder_reply_reported_2026-12-04.json) and [supplemental clarification](../review/c08_dataset_card_report_update_2026-12-04.json).
+
 | Item | Licence | Source of the statement |
 |---|---|---|
 | Training corpus (Almeman, Zenodo 17776617, version 2 of 1 December 2025) | CC BY 4.0 | The record's rights statement on zenodo.org, read on 28 November 2026 |

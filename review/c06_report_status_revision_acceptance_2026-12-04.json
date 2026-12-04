@@ -1,0 +1,48 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-04",
+  "finding": "C06",
+  "status": "exact_status_revision_approved_and_pdf_synchronized",
+  "authority": "Explicit project leader approval of recommended C06 technical decision in project conversation.",
+  "source_revision_record": "review/c06_report_status_revision_2026-12-04.json",
+  "source_revision_commit": "d3cb856cceba2bb20a2dfc478faa2afc8dbf87e7",
+  "approved_revision": {
+    "docx": {
+      "name": "Travel_V3-R2_Report_C06_Status_Review.docx",
+      "bytes": 299187,
+      "sha256": "426896d28360d2a04203b4577b312f6a9b50cc6f396b00a69f34c8cec1420333",
+      "actual_digest_rechecked": true
+    },
+    "pdf": {
+      "name": "Travel_V3-R2_Report_C06_Status_Review.pdf",
+      "bytes": 290683,
+      "sha256": "2499d159c23816ccce8d67be4cd4cff4a2ab66a18d494772e14280e8493bebcf",
+      "actual_digest_rechecked": true
+    }
+  },
+  "scope": "Status-only Appendix B revision; scientific content, all eight tables and pages 1–5 unchanged as documented in prior verification.",
+  "delivery": {
+    "folder_name": "00_APPROVED_CURRENT_2026-12-04",
+    "current_pdf_name": "Travel_V3-R2_Report_C06_Approved.pdf",
+    "drive_readback_sha256": "2499d159c23816ccce8d67be4cd4cff4a2ab66a18d494772e14280e8493bebcf",
+    "drive_readback_verified": true,
+    "team_only_permissions_verified": true,
+    "previous_approved_pdf_preserved": true,
+    "rev4_deck_preserved": true,
+    "docx_retained_as_source_not_shared": true,
+    "member_direct_open_confirmation_pending": true,
+    "private_urls_omitted": true
+  },
+  "decision": "C06 approved and synchronized; current approved PDF is C06_Approved. Prior PDF retained as historical copy. C01 member confirmation remains pending. C03/C04 marker access deferred pending instructor coordination. Final manifest/package, recording and submission remain open.",
+  "protected_state": {
+    "main": "7cf616cdb7d7d987bf1933369a4c0eb88beda54f",
+    "code_changed": false,
+    "data_changed": false,
+    "model_changed": false,
+    "results_changed": false,
+    "original_report_changed": false,
+    "manifest_changed": false,
+    "merge_authorized": false,
+    "submitted": false
+  }
+}

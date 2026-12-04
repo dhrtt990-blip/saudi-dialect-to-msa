@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-04",
+  "finding": "C08",
+  "status": "leader_accepted_conservative_licence_scope_rightsholder_clarification_pending",
+  "authority": "Explicit project leader acceptance of C08 recommended decision; leader is authorized to handle the clarification request to the corpus rights holder.",
+  "source_verification": {
+    "path": "review/c08_external_dataset_licence_verification_2026-12-04.json",
+    "commit": "ca025596092d98dcbf0efb39aed6ae365cb3a237",
+    "blob": "3b436fe7ffdebaa84b668293cf3a69f42eecb918"
+  },
+  "decision": "Accept technical review, retain existing mixed-licence notices and noncommercial academic scope, keep raw and processed corpus rows and private evidence restricted, and do not expand external distribution or commercial reuse pending clarification.",
+  "clarification": {
+    "owner": "Project leader",
+    "rights_holder": "Khalid Almeman",
+    "dataset_doi": "10.5281/zenodo.17776617",
+    "questions": [
+      "Which licence controls the corpus version used: CC BY 4.0 in the Zenodo record and paper or the historically recorded CC BY-NC statement in the distributed README?",
+      "What upstream API or third-party terms apply to training and redistribution?",
+      "May the team retain and distribute the already trained LoRA adapter and any merged model weights for noncommercial academic assessment, including existing gated Hub publication, and under what conditions?"
+    ],
+    "request_sent": false,
+    "written_reply_received": false,
+    "permission_granted": false
+  },
+  "evidence_boundary": "Leader authority covers project decisions and outreach, not granting third-party rights. Zenodo and indexed paper affirm CC BY 4.0; historical README discrepancy, upstream restrictions and derived-weight redistribution rights remain unresolved. Existing gated publication is not legal clearance; no gate or licence change made.",
+  "protected_state": {
+    "main": "7cf616cdb7d7d987bf1933369a4c0eb88beda54f",
+    "code_changed": false,
+    "data_changed": false,
+    "model_changed": false,
+    "results_changed": false,
+    "report_changed": false,
+    "license_changed": false,
+    "gate_changed": false,
+    "permissions_changed": false,
+    "manifest_changed": false,
+    "merge_authorized": false,
+    "submitted": false
+  }
+}

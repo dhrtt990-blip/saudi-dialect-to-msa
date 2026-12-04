@@ -1,0 +1,71 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-04",
+  "finding": "C06",
+  "status": "status_only_report_revision_verified_pending_exact_file_approval",
+  "authority": "Leader authorized preparation of C06 status-only report review; no approval of revised bytes or merge granted.",
+  "source": {
+    "approval_record": "review/submission_report_candidate_2026-12-04.json",
+    "docx_sha256": "99d21f6483429ff818d10fb4d0cd8d982b0d7db34a9974d101f74a8b6f54ffaf",
+    "pdf_sha256": "29332a8460a66ea11b1ed04bad4b3d00e47bc19c2fd0b5c4aa216c7960c3e425",
+    "source_digests_recomputed": true
+  },
+  "revision": {
+    "docx": {
+      "name": "Travel_V3-R2_Report_C06_Status_Review.docx",
+      "bytes": 299187,
+      "sha256": "426896d28360d2a04203b4577b312f6a9b50cc6f396b00a69f34c8cec1420333"
+    },
+    "pdf": {
+      "name": "Travel_V3-R2_Report_C06_Status_Review.pdf",
+      "bytes": 290683,
+      "sha256": "2499d159c23816ccce8d67be4cd4cff4a2ab66a18d494772e14280e8493bebcf"
+    }
+  },
+  "changes": [
+    {
+      "location": "Page 6, Appendix B, evidence boundary paragraph",
+      "before": "External rights, marker access arrangements, card publication and submission remain open.",
+      "after": "Hub card publication and owner readback accepted; consolidated audit approved and restricted replay evidence checksum-verified on 4 December. External rights, marker access (pending instructor coordination), and submission remain open.",
+      "basis": [
+        "review/hub_publication_acceptance_2026-12-04.json",
+        "review/consolidated_technical_audit_leader_acceptance_2026-12-04.json",
+        "review/c04_reproducibility_evidence_preparation_2026-12-04.json",
+        "Leader stated that marker institutional email and Hub account will be coordinated later with instructor."
+      ]
+    }
+  ],
+  "verification": {
+    "changed_docx_archive_entries": [
+      "word/document.xml"
+    ],
+    "changed_xml_paragraphs": 1,
+    "tables": 8,
+    "tables_xml_identical": true,
+    "pdf_pages": 6,
+    "pages_1_through_5_text_identical": true,
+    "pages_1_through_5_pixel_identical_at_144_dpi": true,
+    "page_6_diff_bbox_points": [
+      56.5,
+      633,
+      536,
+      678.5
+    ],
+    "page_6_change_confined_to_evidence_boundary": true,
+    "render_inspected": true
+  },
+  "evidence_boundary": "Owner-reported Hub publication and readback acceptance, not independent live Hub verification; no claim of marker access, completed recording, licence clearance, new evaluation or final submission. Prior report content approval remains historical; revised file hashes not yet approved. Original approved DOCX/PDF, shared copies and historical manifest retained.",
+  "next": "Leader reviews exact C06 revision; only after explicit approval synchronize approved replacement as new version and record its acceptance. No merge or submission authorized.",
+  "protected_state": {
+    "main": "7cf616cdb7d7d987bf1933369a4c0eb88beda54f",
+    "code_changed": false,
+    "data_changed": false,
+    "model_changed": false,
+    "results_changed": false,
+    "original_report_changed": false,
+    "shared_delivery_changed": false,
+    "manifest_changed": false,
+    "merge_authorized": false,
+    "submitted": false
+  }
+}

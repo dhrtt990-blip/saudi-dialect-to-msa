@@ -1,0 +1,185 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-04",
+  "finding": "C07",
+  "status": "academic_attribution_review_and_separate_premerge_audits_complete_report_decision_pending",
+  "authority": "Leader requested C07 and separate pre-merge audits; not authorization to merge or replace the exact approved report.",
+  "academic_review": {
+    "requirement": "Section 10: Who did what; AI tools and outside code used, and for what; the first page names all members.",
+    "source": "NLP Course Project Final Submission Guidelines.docx, page 2, Section 10",
+    "report": "Travel_V3-R2_Report_C08_Approved.pdf",
+    "report_sha256": "2e0f68de90721ea7dd8ccd70c40f997b9d2848cc04f3cca2d27f8bf7207b3298",
+    "cover_four_full_names_verified": true,
+    "section_10_roles_match_member_and_leader_records": true,
+    "initial_set_b_ratings": {
+      "leader": 90,
+      "yasser": 116,
+      "total": 206
+    },
+    "final_rechecks": {
+      "leader": 86,
+      "yasser": 112,
+      "mohammed": 104,
+      "musaad": 94,
+      "total": 396
+    },
+    "calibration_preserved": {
+      "leader": 4,
+      "musaad": 5,
+      "not_fresh_blind_ratings": true
+    },
+    "external_software_and_corpus_named": true,
+    "report_section_10_named_ai_tools_and_purposes_present": false,
+    "appendix_b_provenance_reference_present": true,
+    "complete_tool_specific_provenance_in_main": true,
+    "previous_leader_reported_instructor_coordination": true,
+    "direct_instructor_exception_available": false,
+    "decision": "Contribution and sources checks pass; direct Section 10 tool-and-purpose disclosure remains a literal written-requirement gap unless instructor accepts the alternative presentation. Preserve the original named attribution and methodology. Provide a separate compliant candidate for leader review; do not silently replace C08."
+  },
+  "candidate": {
+    "docx": {
+      "name": "Travel_V3-R2_Report_C07_Disclosure_Review.docx",
+      "bytes": 299399,
+      "sha256": "7510954e4e4700e2fdf78a70955d3cc444cd5281539e44761b3f71da8b793115"
+    },
+    "pdf": {
+      "name": "Travel_V3-R2_Report_C07_Disclosure_Review.pdf",
+      "bytes": 291195,
+      "sha256": "bdf2de9a768b65f454415eb120a3ccbc4b14f8c2217ede3542d07f0bcf6df5bf"
+    },
+    "source_digests_recomputed": true,
+    "location": "Section 10 page 5, final paragraph",
+    "before": "External sources and software: Qwen3, Transformers, PEFT/LoRA, Ollama, Streamlit, llama.cpp and Almeman corpus. Member roles follow the project records.",
+    "after": "External sources and software: Qwen3, Transformers, PEFT/LoRA, Ollama, Streamlit, llama.cpp and Almeman corpus. AI tools: ChatGPT/Codex assisted drafting, rating suggestions, calibration, code, audits, QA and reporting; Yasser reports Claude (Anthropic) assistance for requirements, cross-checks, documentation, Hub checks and scripts for narration/tasks. Members reviewed outputs; assisted ratings were not independent blind judgments.",
+    "verification": {
+      "changed_archive_entries": [
+        "word/document.xml"
+      ],
+      "changed_paragraphs": 1,
+      "unchanged_tables": 8,
+      "pages": 6,
+      "pixel_and_text_identical_pages": [
+        1,
+        2,
+        3,
+        4,
+        6
+      ],
+      "changed_page": 5,
+      "render_inspected": true,
+      "scientific_content_unchanged": true
+    },
+    "exact_approval_pending": true,
+    "shared_current_c08_unchanged": true
+  },
+  "premerge": {
+    "reviewed_base": "7cf616cdb7d7d987bf1933369a4c0eb88beda54f",
+    "pr23": {
+      "head": "f9bbaf99999eb74e10c5589d79059627d74a18e9",
+      "mergeable_at_review": true,
+      "draft": true,
+      "files_added": 16,
+      "files_modified": [
+        "docs/DATASET_CARD.md"
+      ],
+      "no_executable_changes": true,
+      "ci": {
+        "run_id": 47340513734,
+        "run_number": 103,
+        "conclusion": "success",
+        "passed": 316,
+        "skipped": 1,
+        "golden_test_passed": 1,
+        "golden_validation_errors": 0,
+        "golden_validation_warnings": 2
+      }
+    },
+    "pr24": {
+      "head": "07423172c6a8bf9b49d37b327c187fa4ae83dc88",
+      "mergeable_at_review": true,
+      "draft": true,
+      "files_modified": [
+        "docs/DEVELOPMENT_PROVENANCE.md"
+      ],
+      "original_named_attribution_preserved_by_pinned_link": true,
+      "explicit_ai_assistance_and_uses_retained": true,
+      "does_not_amend_written_course_requirement": true,
+      "ci": {
+        "run_id": 47322443420,
+        "run_number": 88,
+        "conclusion": "success",
+        "passed": 316,
+        "skipped": 1,
+        "golden_test_passed": 1,
+        "golden_validation_errors": 0,
+        "golden_validation_warnings": 2
+      }
+    },
+    "overlapping_changed_paths": [],
+    "protected_blobs_equal_across_base_and_both_reviewed_heads": {
+      "data/golden_v3_r2.jsonl": "356acdbaa274b6d3acb08ebebde2748affd8ae3e",
+      "results/v3_r2_final_scores.json": "98810cc7fce0eb4f2474375b246c7acf30d36fa1",
+      "src/pipeline.py": "97aa03d42df6a398c07199ea0d4c07463796dd11",
+      "src/prompts.py": "3a3e23ea644ca25492c96a3355490e8241abade5",
+      "app/streamlit_app.py": "d9cb656468f72acb0f6171a7523e3521dc2e4ee4",
+      "notebooks/train_qwen3_lora_colab.ipynb": "6056a940ae9cc161cd44f6058451ba8c3eb33762",
+      "SUBMISSION_MANIFEST_V3_R2.json": "5a5837c2e12a29de63b1185060ff663efef487d5"
+    },
+    "current_drive_report_and_deck_digests_verified": true,
+    "assessment": "Reviewed heads pass documentation-only scope and CI. This receipt itself changes PR23 head, so verify exact latest head CI before any merge. After separately authorized PR23 merge, recompare/recheck PR24 against updated main. PR24 editorial summary must not be used to suppress required disclosure."
+  },
+  "remaining": [
+    {
+      "id": "C01",
+      "state": "current C08 and Rev4 synced; member direct-open confirmation pending"
+    },
+    {
+      "id": "C02",
+      "state": "final group video 5–8 minutes with all voices and unedited actual local demo pending"
+    },
+    {
+      "id": "C03/C04",
+      "state": "evidence prepared; marker account and permissions deferred to instructor coordination"
+    },
+    {
+      "id": "C05",
+      "state": "versioned final manifest/package after exact report decision, final video, authorized merge(s) and final CI; preserve RC3"
+    },
+    {
+      "id": "C06",
+      "state": "approved; superseded by C08"
+    },
+    {
+      "id": "C07",
+      "state": "review complete; exact report candidate approval or documented instructor acceptance of alternative disclosure presentation pending"
+    },
+    {
+      "id": "C08",
+      "state": "technical review and revision approved; specific upstream rights unresolved; no distribution expansion"
+    },
+    {
+      "id": "C09",
+      "state": "approved broad scope; strict interpretation unresolved; no rerun"
+    },
+    {
+      "id": "C10",
+      "state": "reviewed PR heads passed CI; final merged main CI and protected blob verification pending"
+    },
+    {
+      "id": "C11",
+      "state": "documented limitations preserved"
+    }
+  ],
+  "protected_state": {
+    "main": "7cf616cdb7d7d987bf1933369a4c0eb88beda54f",
+    "report_current_changed": false,
+    "code_changed": false,
+    "data_changed": false,
+    "model_changed": false,
+    "results_changed": false,
+    "licence_changed": false,
+    "manifest_changed": false,
+    "merge_authorized": false,
+    "submission_completed": false
+  }
+}

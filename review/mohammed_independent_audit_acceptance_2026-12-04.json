@@ -1,0 +1,136 @@
+{
+  "schema_version": 1,
+  "review_id": "M-2026-12-04",
+  "reviewer": "Mohammed",
+  "review_date": "2026-12-04",
+  "reviewed_commit": "7cf616cdb7d7d987bf1933369a4c0eb88beda54f",
+  "status": "accepted_by_project_leader_for_consolidated_audit",
+  "acceptance_scope": "Acceptance of member review and supporting evidence, not closure of findings or independent re-execution of all reported checks.",
+  "authority": "Project leader explicitly approved acceptance in project conversation; not an instructor approval.",
+  "private_evidence": [
+    {
+      "name": "NLP_V3_R2_EXECUTIVE_REVIEW_2026-12-04_AR.pdf",
+      "bytes": 216628,
+      "sha256": "2b24a528cd614abef8b8cf4c00fbbb5cd9c9e76ca3742c473f59b29896d2d3a7",
+      "content_reviewed": true,
+      "pages": 4
+    },
+    {
+      "name": "NLP_V3_R2_LOCAL_TESTS_2026-12-04.txt",
+      "bytes": 1746,
+      "sha256": "084f61f824a0e818421d911d65e4c2d5e56ebdad072e4bee0d5d0ea50fd1f180",
+      "content_reviewed": true
+    }
+  ],
+  "evidence_handling": "Private Drive originals retained; filenames, sizes and provider-reported digests recorded. No private links, files, user identifiers or raw logs published.",
+  "local_tests": {
+    "member_reported": true,
+    "log_reviewed": true,
+    "command": "python -m pytest -q -rs --color=no",
+    "python": "3.14.6",
+    "architecture": "arm64",
+    "run_date": "2026-12-04",
+    "start_local": "13:25:21+03:00",
+    "end_local": "13:25:28+03:00",
+    "clean_checkout": {
+      "passed": 316,
+      "skipped": 1,
+      "failed": 0,
+      "seconds": 3.78
+    },
+    "with_private_evidence": {
+      "passed": 317,
+      "skipped": 0,
+      "failed": 0,
+      "seconds": 3.62
+    },
+    "skipped_test": "tests/test_relink_v3_r2.py:202",
+    "reason": "per-example files absent from public checkout",
+    "tracked_checkout_unchanged_reported": true,
+    "independent_rerun": false
+  },
+  "public_ci": {
+    "run_id": 47235425081,
+    "conclusion": "success",
+    "unit_passed": 316,
+    "unit_skipped": 1,
+    "golden_check_passed": 1,
+    "log_checked": true
+  },
+  "member_reported_checks": [
+    "training/validation digest and overlap checks",
+    "adapter and GGUF digest checks",
+    "saved-prediction replay matching aggregate",
+    "historical timing log verification",
+    "local Ollama preflight and t013",
+    "live Hub card readback and anonymous gated access"
+  ],
+  "evidence_boundary": "Member report and test log read; public CI logs and Drive file metadata independently checked. No new inference, training, private pytest rerun, independent live Hub download or independent verification of every member-reported operation. Member reviewed older four-page PDF, not approved six-page candidate.",
+  "findings": [
+    {
+      "id": "M-01",
+      "priority": "P1",
+      "status": "confirmed_open",
+      "description": "Outdated shared-delivery PDF",
+      "observed_sha256": "2cc40e2216d81a72bb1a112cb87e9565865b9c6a45aa0081921e8b0ea6729140",
+      "approved_sha256": "29332a8460a66ea11b1ed04bad4b3d00e47bc19c2fd0b5c4aa216c7960c3e425",
+      "action": "Synchronize approved exact PDF; preserve old copy; verify digest and let reviewer inspect actual candidate."
+    },
+    {
+      "id": "M-02",
+      "priority": "P1",
+      "status": "confirmed_open",
+      "description": "Shared-delivery deck differs from Rev4",
+      "observed_sha256": "64748a1cc310e7bdc3a4d4b5935e1ad5d0b5d3298cdefc7b4d31673cda745c8c",
+      "approved_sha256": "d333970819a9674b48e9d7c8651383d8e5834c3c9b67e69c40192657a7c41036",
+      "action": "Synchronize exact Rev4; preserve historical deck."
+    },
+    {
+      "id": "M-03",
+      "priority": "P1",
+      "status": "open",
+      "description": "Final team-voice video and uninterrupted local demo pending."
+    },
+    {
+      "id": "M-04",
+      "priority": "P1",
+      "status": "open",
+      "description": "Marker-specific access to gated model and authorized private evidence pending."
+    },
+    {
+      "id": "M-05",
+      "priority": "P2",
+      "status": "open",
+      "description": "Confirm disclosure arrangement against written course requirement and any instructor-approved exception; preserve provenance."
+    },
+    {
+      "id": "M-06",
+      "priority": "P1",
+      "status": "open",
+      "description": "Final package and manifest verification pending final deliverables."
+    },
+    {
+      "id": "M-07",
+      "priority": "P2",
+      "status": "review_required",
+      "description": "Check rubric's 10 adversarial inputs against actual 12 travel probes and distinguish historical 10-case set with different adapter; no invented rerun."
+    },
+    {
+      "id": "M-08",
+      "priority": "P2",
+      "status": "open",
+      "description": "External corpus licence scope unresolved; no redistribution beyond rights."
+    }
+  ],
+  "next": "Consolidate with other member reviews before corrective content changes; no final score assigned.",
+  "protected_state": {
+    "frozen_rc3": "6eaed5e88441ef22c9a37ddaf5faffae7c09defb",
+    "report_changed": false,
+    "model_changed": false,
+    "code_changed": false,
+    "results_changed": false,
+    "manifest_changed": false,
+    "access_changed": false,
+    "submission_completed": false
+  }
+}
