@@ -1,0 +1,60 @@
+{
+  "date": "2026-12-04",
+  "status": "owner_reported_publication_and_readback_accepted_by_leader",
+  "authority": "Project leader",
+  "basis": "Explicit leader acceptance of Yasser's publication report in the project conversation; not an instructor approval or digital signature.",
+  "approved_source": {
+    "commit": "f533e5c01273e0f3d26118cb195c6f656431fcc2",
+    "path": "docs/HF_MODEL_CARD_DRAFT.md",
+    "git_blob": "7cd9521dccfec757415defa6ec3dd74dfc2ad4b2",
+    "bytes": 17397,
+    "sha256": "ff38c9374cb817675b2d07c000186676b00b7bf4de8a4d198246dbba4c5bf83f",
+    "source_bytes_and_sha256_independently_calculated": true
+  },
+  "hub_owner_report": {
+    "member": "Yasser",
+    "repository": "saudi-dialect/d2m-qwen3-1.7b-lora",
+    "url": "https://huggingface.co/saudi-dialect/d2m-qwen3-1.7b-lora",
+    "commit": "043906aa2ca0308d14b2e59ecf1eed1b06a09568",
+    "commit_url": "https://huggingface.co/saudi-dialect/d2m-qwen3-1.7b-lora/commit/043906aa2ca0308d14b2e59ecf1eed1b06a09568",
+    "changed_paths": [
+      "README.md"
+    ],
+    "card_readback_bytes": 17397,
+    "card_readback_sha256": "ff38c9374cb817675b2d07c000186676b00b7bf4de8a4d198246dbba4c5bf83f",
+    "byte_identical_to_approved_source": true,
+    "files_before": 39,
+    "files_after": 39,
+    "adapter_unchanged": true,
+    "model_files_and_results_unchanged": true,
+    "gating": "auto",
+    "card_renders_complete": true,
+    "links_checked": 16,
+    "links_working": 16
+  },
+  "evidence_boundary": "The independently calculated source digest and size match the owner's reported Hub readback. Live Hub bytes, commit diff, file inventory, gating and link functionality were not independently retrieved in this review. Leader accepted the owner's report; no claim of independent live readback.",
+  "github": {
+    "pr20_merged": true,
+    "merge_commit": "f533e5c01273e0f3d26118cb195c6f656431fcc2",
+    "post_merge_workflow_run_id": 47216712915,
+    "post_merge_ci": "success"
+  },
+  "frozen_experiment_commit": "6eaed5e88441ef22c9a37ddaf5faffae7c09defb",
+  "adapter_reference": {
+    "path": "travel-v3-r1/adapter_model.safetensors",
+    "sha256": "2ace6f366dfc35192385ade92d2548e57250ae6c419d07d4039e5257e49d5aa8"
+  },
+  "external_access_receipt": "review/hub_external_access_acceptance_2026-12-04.json",
+  "yasser_publication_tasks_accepted": true,
+  "yasser_remaining": [
+    "group recording"
+  ],
+  "remaining_release_gates": [
+    "marker-specific model and private evidence access",
+    "group recording and video approval",
+    "final package and manifest verification",
+    "Blackboard submission"
+  ],
+  "manifest_updated": false,
+  "final_submission": false
+}
