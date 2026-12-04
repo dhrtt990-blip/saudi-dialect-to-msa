@@ -1,0 +1,60 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-04",
+  "finding": "C08",
+  "status": "updated_dataset_card_and_exact_report_approved_pdf_synchronized",
+  "authority": "Explicit project leader approval in project conversation of updated report and dataset card, and authorization to synchronize the report to the shared delivery folder.",
+  "source_verification": {
+    "path": "review/c08_dataset_card_report_update_2026-12-04.json",
+    "commit": "6cd245e6beb0b60a4dd7c232159f0805ac66c289",
+    "blob": "890bdeaf2aebc47d68ec431d033822c998edd657"
+  },
+  "approved_dataset_card": {
+    "path": "docs/DATASET_CARD.md",
+    "blob": "a25e2496a0e508caa70946ce343a2a9f676ee5cf",
+    "commit": "ea62b7099df95a109b914096aee3957fe85f30d6",
+    "readback_verified": true,
+    "merge_authorized": false
+  },
+  "approved_report": {
+    "docx": {
+      "name": "Travel_V3-R2_Report_C08_Licence_Review.docx",
+      "bytes": 299289,
+      "sha256": "5359444d440a327147d452e1187e1ded4a2f0cb8410e5ab65e0cad07d668e7aa",
+      "actual_digest_rechecked": true
+    },
+    "pdf": {
+      "name": "Travel_V3-R2_Report_C08_Licence_Review.pdf",
+      "bytes": 290888,
+      "sha256": "2e0f68de90721ea7dd8ccd70c40f997b9d2848cc04f3cca2d27f8bf7207b3298",
+      "actual_digest_rechecked": true
+    }
+  },
+  "delivery": {
+    "folder_name": "00_APPROVED_CURRENT_2026-12-04",
+    "current_pdf_name": "Travel_V3-R2_Report_C08_Approved.pdf",
+    "drive_readback_sha256": "2e0f68de90721ea7dd8ccd70c40f997b9d2848cc04f3cca2d27f8bf7207b3298",
+    "drive_readback_verified": true,
+    "team_only_permissions_verified": true,
+    "previous_c06_pdf_preserved": true,
+    "earlier_submission_candidate_preserved": true,
+    "rev4_deck_preserved": true,
+    "docx_retained_as_source_not_shared": true,
+    "member_direct_open_confirmation_pending": true,
+    "private_urls_omitted": true
+  },
+  "decision": "C08 revised dataset card and exact report version approved; C08_Approved is the current report PDF. Prior approvals and files are preserved as historical copies. Technical licence review approved, but controlling corpus licence, upstream API terms and specific derived-weight redistribution rights remain unresolved. Leader-reported author correspondence not independently inspected. No expansion of distribution, licence or gating change authorized. C01 member readback remains pending; C03/C04 marker access deferred; recording, final manifest/package, final CI and submission remain open.",
+  "protected_state": {
+    "main": "7cf616cdb7d7d987bf1933369a4c0eb88beda54f",
+    "code_changed": false,
+    "data_changed": false,
+    "model_changed": false,
+    "results_changed": false,
+    "original_report_changed": false,
+    "licence_changed": false,
+    "gate_changed": false,
+    "manifest_changed": false,
+    "merge_authorized": false,
+    "submission_completed": false
+  }
+}
