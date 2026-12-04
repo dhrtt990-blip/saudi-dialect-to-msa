@@ -1,0 +1,76 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-04",
+  "finding": "C01",
+  "status": "unified_revision_exact_artifacts_leader_approved_synchronized_member_readback_pending",
+  "authority": "Leader explicitly approved the C07-Rev3 and Rev6 versions in the project conversation.",
+  "source_revision": {
+    "commit": "2413046c1d2e767ac19f401061f24bf945c475f5",
+    "path": "review/c01_unified_eight_findings_revision_2026-12-04.json",
+    "blob": "96e454642356fa81bb990da31502564b29d52434"
+  },
+  "approved_artifacts": [
+    {
+      "name": "Travel_V3-R2_Report_C07_Rev3.docx",
+      "bytes": 154979,
+      "sha256": "00132d8d23ed058f6c1219c9f71259ce0b803fadb040f46d222584a7d18b6a57"
+    },
+    {
+      "name": "Travel_V3-R2_Report_C07_Rev3.pdf",
+      "bytes": 279665,
+      "sha256": "fee84683cc350a25b6dc08e3d3fd18e718e109e71874d37e8231155d92494a62"
+    },
+    {
+      "name": "Travel_V3-R2_Diagram_and_Results_Rev6.pptx",
+      "bytes": 125244,
+      "sha256": "42b9851661fd5620af6e8ce4c7146ff922dd84dc20cda7378d8636e83d853b5b"
+    },
+    {
+      "name": "Travel_V3-R2_Diagram_and_Results_Rev6.pdf",
+      "bytes": 232950,
+      "sha256": "e59b29a400a03b07ba5a220b62efe5fb72a6ba8a04a0b47d28adf95cd0795b6f",
+      "purpose": "visual review copy"
+    }
+  ],
+  "delivery": {
+    "folder": "00_APPROVED_CURRENT_2026-12-04",
+    "files": [
+      {
+        "name": "Travel_V3-R2_Report_C07_Rev3_Approved.pdf",
+        "bytes": 279665,
+        "sha256": "fee84683cc350a25b6dc08e3d3fd18e718e109e71874d37e8231155d92494a62"
+      },
+      {
+        "name": "Travel_V3-R2_Diagram_and_Results_Rev6_Approved.pptx",
+        "bytes": 125244,
+        "sha256": "42b9851661fd5620af6e8ce4c7146ff922dd84dc20cda7378d8636e83d853b5b"
+      }
+    ],
+    "local_four_digests_recomputed": true,
+    "drive_readback_sizes_and_digests_verified": true,
+    "team_only_permissions_verified": true,
+    "prior_five_files_preserved": true,
+    "editable_docx_retained_locally": true,
+    "visual_review_pdf_retained_locally": true,
+    "private_urls_omitted": true
+  },
+  "members": {
+    "leader": "approved_exact_new_pair",
+    "yasser": "previous pair reviewed; conditional feedback addressed; new pair readback pending",
+    "musaad": "previous pair reviewed; conditional feedback addressed; new pair readback pending",
+    "mohammed": "readback pending"
+  },
+  "decision": "C07-Rev3 and Rev6 supersede previous approved report and recording deck for delivery preparation. Do not infer member acceptance of new files. Preserve historical evidence and freeze main. No new scientific run. No native player verification. Final video, authorized marker access and final submission remain pending.",
+  "protected_state": {
+    "main": "854a52e8b4f192fa8e40a6a7090e31599cefc054",
+    "code_changed": false,
+    "data_changed": false,
+    "model_changed": false,
+    "results_changed": false,
+    "licence_changed": false,
+    "historical_manifest_changed": false,
+    "private_evidence_published": false,
+    "merge_authorized": false,
+    "submission_completed": false
+  }
+}
