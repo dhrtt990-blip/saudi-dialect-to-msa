@@ -1,0 +1,108 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-04",
+  "finding": "C08",
+  "status": "licence_evidence_reviewed_conservative_scope_recommended_upstream_clearance_unresolved",
+  "authority": "Project leader authorized technical review of external dataset licensing; no licence change, new distribution, gating change or final legal clearance authorized.",
+  "reviewed_main": "7cf616cdb7d7d987bf1933369a4c0eb88beda54f",
+  "corpus": {
+    "author": "Khalid Almeman",
+    "title": "a Multidialectal Parallel Arabic Corpus - LLM",
+    "doi": "10.5281/zenodo.17776617",
+    "version": "v2, 2025-12-01",
+    "filename": "multidialectal_travel_corpus.csv",
+    "record_md5": "67eea3fcb2c7671963afff33787f8dd8",
+    "historical_bytes": 18375663,
+    "historical_sha256": "ceab0017eb85bdf4b7435ed59cdce5f2718a41e59d675f32ca4338e12e6aacc8",
+    "published_record": {
+      "url": "https://zenodo.org/records/17776617",
+      "read_on": "2026-12-04",
+      "license": "CC BY 4.0",
+      "record_version_and_csv_md5_match_project_record": true,
+      "source_cache_date_not_assumed_current": true
+    },
+    "paper": {
+      "url": "https://www.mdpi.com/2306-5729/10/12/208",
+      "doi": "10.3390/data10120208",
+      "licence_reported_in_indexed_text": "CC BY 4.0",
+      "full_page_reopen_succeeded": false
+    },
+    "distribution_readme": {
+      "url": "https://zenodo.org/records/17776617/files/README.md",
+      "record_md5": "64369ed40f78ef1a3a92f1da1cfb7bb6",
+      "historical_license": "CC BY-NC, version unspecified",
+      "historical_sha256": "78b50fbb7d5e3a1428bd79f67b7c2bb1c15efcf63abb15364e54f7d7c067f84e",
+      "source": "review/v3_r1_licence_check.json and docs/DATASET_CARD.md",
+      "fresh_file_read_succeeded": false,
+      "preview_and_download_unavailable": true,
+      "upstream_API_terms_unidentified": true
+    },
+    "preparation": {
+      "source": "review/v3_r1_preparation_summary.json",
+      "corpus_rows": 50010,
+      "selected_corpus_pairs": 8000,
+      "retained_corpus_pairs": 7876,
+      "synthetic_generated": 2000,
+      "synthetic_retained": 1694,
+      "total_train_and_validation": 9570,
+      "train": 8613,
+      "validation": 957,
+      "golden_evaluation_only": true
+    },
+    "rights_boundary": "Both reported licences permit noncommercial reuse with attribution to the extent the licensor holds the necessary rights; no finding that third-party contractual or copyright rights have been cleared. Dataset licence does not automatically determine the legal classification or licensing of trained adapter weights."
+  },
+  "asset_licences": [
+    {
+      "asset": "Qwen/Qwen3-1.7B base model",
+      "licence": "Apache-2.0",
+      "source": "https://huggingface.co/Qwen/Qwen3-1.7B",
+      "model_card_read": true,
+      "retain_applicable_notices": true
+    },
+    {
+      "asset": "Team adapter and team-owned golden/safety/synthetic material",
+      "licence": "CC BY-NC 4.0",
+      "source": "docs/DATASET_CARD.md and docs/HF_MODEL_CARD_DRAFT.md",
+      "scope": "Only rights held by the team; no grant of upstream rights."
+    },
+    {
+      "asset": "Seven exact team original code blobs",
+      "licence": "MIT",
+      "source": "docs/CODE_LICENSE_SCOPE.md and LICENSE",
+      "scope": "Not repository-wide; excludes data, models, other code and evidence."
+    }
+  ],
+  "repository_safeguards": {
+    "gitignore_checked": true,
+    "raw_and_processed_corpus_paths_ignored": true,
+    "per_example_results_paths_ignored": true,
+    "full_git_history_or_all_public_files_inventory_audited": false,
+    "raw_or_processed_rows_not_redistributed_per_project_records": true,
+    "attribution_in_dataset_and_model_cards_verified": true,
+    "public_hub_card_source_declares_unresolved_upstream_rights": true,
+    "hub_live_read_attempt_succeeded": false,
+    "existing_gate_auto_owner_reported": true,
+    "gate_not_equivalent_to_academic_only_access": true,
+    "private_evidence_not_published": true
+  },
+  "official_licence_sources": [
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://creativecommons.org/licenses/by-nc/4.0/",
+    "https://creativecommons.org/licenses/by-nc/4.0/legalcode.en"
+  ],
+  "decision": "Recommend retaining accurate mixed-licence notices and current noncommercial course-use scope, keeping raw/derived corpus rows and individual evidence restricted, no expansion of external distribution or commercial use, and requesting written clarification from corpus author on controlling licence, upstream API restrictions and permission to distribute derived adapters or merged weights for academic assessment. Existing gated publication is not legal clearance. Review whether current access arrangements are sufficient before any further external distribution; do not change gate without separate authority. No legal conclusion or instructor approval asserted.",
+  "remaining": "Written clarification or competent rights review remains outstanding; C08 technical documentation review complete but substantive upstream rights not closed. Leader acceptance pending.",
+  "protected_state": {
+    "code_changed": false,
+    "data_changed": false,
+    "model_changed": false,
+    "results_changed": false,
+    "report_changed": false,
+    "license_changed": false,
+    "gate_changed": false,
+    "permissions_changed": false,
+    "manifest_changed": false,
+    "merge_authorized": false,
+    "submission_completed": false
+  }
+}
