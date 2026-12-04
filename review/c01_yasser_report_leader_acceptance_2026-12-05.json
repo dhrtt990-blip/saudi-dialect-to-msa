@@ -1,0 +1,71 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-05",
+  "status": "leader_approved_member_report_exact_bytes_synchronized",
+  "authority": "Project leader explicitly requested implementation and adoption of Yasser's completed report, after prior comparative review identified the documentation qualifications. This is leader acceptance of the exact attached PDF, not independent proof of every newly asserted detail.",
+  "source_review": {
+    "path": "review/c01_yasser_parallel_rev4_report_review_2026-12-04.json",
+    "commit": "ba5007b835ed57df53abe3ddbfc3718e6a464dc6",
+    "blob": "ee8a563bd02ffe0e355160f47d4dab3fd6678149"
+  },
+  "approved_report": {
+    "filename": "Travel_V3-R2_Report_C07_Rev4_Yasser_Approved.pdf",
+    "original_filename": "Travel_V3-R2_Report_C07_Rev4(1).pdf",
+    "sha256": "4db4c4ab43c2ee399b0d34c6bca4ae23429bb1d718962052214e666e08bc68ec",
+    "bytes": 269856,
+    "pages": 6,
+    "exact_member_pdf": true,
+    "editable_source_not_supplied": true
+  },
+  "approved_deck": {
+    "filename": "Travel_V3-R2_Diagram_and_Results_Rev6_Approved.pptx",
+    "sha256": "42b9851661fd5620af6e8ce4c7146ff922dd84dc20cda7378d8636e83d853b5b",
+    "bytes": 125244,
+    "unchanged": true
+  },
+  "delivery": {
+    "folder": "00_APPROVED_CURRENT_2026-12-04",
+    "local_pdf_sha256_recomputed": true,
+    "drive_copy_sha256_size_verified": true,
+    "team_only_permissions_verified": true,
+    "previous_files_preserved": true,
+    "private_urls_omitted": true
+  },
+  "supersedes": {
+    "path": "review/c01_c07_rev4_final_report_acceptance_2026-12-04.json",
+    "report_sha256": "b1086673b84e4a19bef9177aba77936b94c37038bc4755e8905679502bd84f1c",
+    "historical_record_retained": true
+  },
+  "qualifications": {
+    "core_results_match": true,
+    "target_status_match": true,
+    "safety_classes_match": true,
+    "t013_character_count_verified": 58,
+    "member_acknowledges_slide_linebreak_intentional": true,
+    "retained_synthetic_row": "Member claims regeneration of pair with code 76515905; template exists but actual retained train/validation membership not independently established. Displayed system prompt abbreviated; no exact full JSONL row supplied.",
+    "r1_r2": "33/41/41 are historical provisional carried-over judgments, not a completed independent R1 evaluation. Public R1 summary human scores null. Avoid attributing score change solely to rewording; rechecks and settlements also occurred.",
+    "latency": "Alternative omits explicit absence of contemporaneous measurement script digest. Historical archive agreement does not establish original script at measurement time.",
+    "access": "Alternative recognizes controlled bundle but omits explicit request path through leader subject to instructor coordination. Approved report contains access path and explicit public-checkout boundary. Marker access not verified.",
+    "license": "Alternative keeps unresolved upstream terms in dataset table but summary simplifies team-held adapter rights; preserve approved qualifications."
+  },
+  "member_status": "Yasser supplied his own alternative report and confirmed Rev6 needs no change; leader now approved that exact PDF. No inference of Mohammed or Musaad review of these new bytes. Do not restart scientific review.",
+  "remaining": [
+    "Communicate current artifact identity to team",
+    "Verify local recording playback and actual final video",
+    "Instructor-authorized marker access to C04 and gated adapter",
+    "Finalize four-item submission and receipt"
+  ],
+  "protected_state": {
+    "main": "854a52e8b4f192fa8e40a6a7090e31599cefc054",
+    "code_changed": false,
+    "data_changed": false,
+    "model_changed": false,
+    "results_changed": false,
+    "licence_changed": false,
+    "historical_manifest_changed": false,
+    "private_evidence_published": false,
+    "marker_access_verified": false,
+    "merge_authorized": false,
+    "submission_completed": false
+  }
+}
