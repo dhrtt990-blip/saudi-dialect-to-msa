@@ -5,7 +5,9 @@
 - All member technical work and contribution statements are accepted; external-account access evidence accepted on 4 December.
 - Leader contribution synthesis, exact model-card content and Closure Review report approved ([approval record](../review/leader_release_approvals_2026-12-04.json)).
 - Submission report candidate prepared from the approved source with status-only edits and verified new digests; exact-file approval granted on 4 December ([candidate receipt](../review/submission_report_candidate_2026-12-04.json)).
-- Remaining: execute the authorized merge after final checks, then Hub owner publication/readback, marker-specific access, recording and video approval, final package/manifest verification and Blackboard submission. RC3 remains frozen. The current manifest is a retained RC3 record until the final package is actually verified.
+- PR #20 merged at `f533e5c01273e0f3d26118cb195c6f656431fcc2`; post-merge CI succeeded ([run](https://github.com/dhrtt990-blip/saudi-dialect-to-msa/actions/runs/47216712915)).
+- Leader accepted the Hub owner's publication and readback report on 4 December ([publication receipt](../review/hub_publication_acceptance_2026-12-04.json)). Source digest and byte count independently matched the reported readback; live Hub retrieval was not independently performed. Yasser's remaining task is group recording.
+- Remaining: marker-specific access, recording and video approval, final package/manifest verification and Blackboard submission. RC3 remains frozen. The current manifest is a retained RC3 record until the final package is actually verified.
 
 ## Historical checkpoint (3–4 December, before leader approvals)
 
@@ -39,3 +41,7 @@ The project leader explicitly approved the contribution synthesis, the exact mod
 ## Submission candidate and release authorization (4 December 2026)
 
 The leader approved the exact submission candidate DOCX and PDF digests and authorized PR #20 merge after final checks, and instructions to Yasser to publish the already approved card only after successful merge. See [candidate approval](../review/submission_report_candidate_2026-12-04.json). This supersedes earlier authorization limits for these actions only. Publication/readback, marker-specific access, recording, final package and submission remain to be verified. No Blackboard submission authorized.
+
+## Hub publication acceptance (4 December 2026)
+
+The leader accepted Yasser's publication report for Hub commit `043906aa2ca0308d14b2e59ecf1eed1b06a09568`. The approved source at the PR #20 merge commit was independently hashed: 17,397 bytes, SHA-256 `ff38c9374cb817675b2d07c000186676b00b7bf4de8a4d198246dbba4c5bf83f`, matching the reported readback. The owner reports only README.md changed, 39 files before and after, unchanged adapter and automatic gating, and 16 working links. These Hub-side checks are owner-reported, not independently observed here. See [publication acceptance](../review/hub_publication_acceptance_2026-12-04.json). This supersedes earlier pending merge/publication statements, not the marker-access, video or submission gates. The report, approved model card and manifest bytes are unchanged.

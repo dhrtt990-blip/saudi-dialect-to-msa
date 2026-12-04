@@ -139,5 +139,14 @@
     "hub_publication_pending": true,
     "merge_authorized": false,
     "publication_authorized": false
+  },
+  "superseding_publication_acceptance": {
+    "date": "2026-12-04",
+    "record": "hub_publication_acceptance_2026-12-04.json",
+    "yasser_publication_tasks_accepted": true,
+    "hub_publication_pending": false,
+    "owner_reported_readback_accepted": true,
+    "independent_live_hub_readback": false,
+    "voice_pending": true
   }
 }

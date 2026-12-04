@@ -31,5 +31,14 @@
     "group recording"
   ],
   "hub_publication_complete": false,
-  "final_submission": false
+  "final_submission": false,
+  "superseding_publication_acceptance": {
+    "date": "2026-12-04",
+    "record": "hub_publication_acceptance_2026-12-04.json",
+    "owner_report_accepted": true,
+    "independent_live_hub_readback": false,
+    "publication_task_pending": false,
+    "marker_access_pending": true,
+    "group_recording_pending": true
+  }
 }
