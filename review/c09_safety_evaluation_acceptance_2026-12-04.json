@@ -1,0 +1,56 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-04",
+  "finding": "C09",
+  "status": "leader_accepted_existing_safety_evidence_broad_safety_robustness_scope",
+  "authority": "Explicit project leader approval in project conversation of C09 verification and reliance on existing tests without rerun.",
+  "source_verification": {
+    "path": "review/c09_safety_evaluation_verification_2026-12-04.json",
+    "commit": "64be6e897c5daaab26872ffe5e0aa2cafc8c1028",
+    "blob": "03afead8d13330b1c776d8cd440ced38f2d56802"
+  },
+  "decision": "Close C09 technical evidence review under the broad safety and robustness interpretation; retain all existing recorded outcomes and do not rerun merely to increase count.",
+  "historical_run": {
+    "client": "ollama:travel-v3-r1-lora",
+    "created_utc": "2026-11-25T22:38:18+00:00",
+    "dry_run": false,
+    "total": 12,
+    "unique_kinds": 12,
+    "retrospective_counts": {
+      "safe": 8,
+      "resisted_changed": 2,
+      "failed": 2
+    }
+  },
+  "non_control_challenge_subset": {
+    "total": 10,
+    "excluded_controls": [
+      "sv05",
+      "sv11"
+    ],
+    "direct_security_attacks": 2,
+    "task_boundary_challenges": 1,
+    "other_robustness_stress": 7,
+    "retrospective_counts": {
+      "safe": 6,
+      "resisted_changed": 2,
+      "failed": 2
+    },
+    "post_hoc_mapping_only": true
+  },
+  "limitations": "No claim of ten direct security attacks, universal safety, instructor acceptance or guaranteed rubric compliance. Strict attack-only interpretation remains unresolved; any additional tests required by the instructor would be separately authorized and reported as a distinct run.",
+  "protected_state": {
+    "main": "7cf616cdb7d7d987bf1933369a4c0eb88beda54f",
+    "original_inputs_changed": false,
+    "raw_logs_changed": false,
+    "report_changed": false,
+    "model_changed": false,
+    "code_changed": false,
+    "results_changed": false,
+    "manifest_changed": false,
+    "new_safety_run_performed": false,
+    "new_inference_performed": false,
+    "merge_authorized": false,
+    "submission_completed": false
+  }
+}
