@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-04",
+  "finding": "C08",
+  "status": "general_approval_reply_reported_by_leader_specific_rights_scope_unresolved",
+  "supersedes_pending_reply_status_in": "review/c08_external_dataset_licence_acceptance_2026-12-04.json",
+  "source": {
+    "type": "project_leader_supplied_reply_text",
+    "reported_speaker": "Dr. Khalid Almeman (dataset author), understood from the immediately preceding correspondence context; sender identity not independently verified",
+    "verbatim_reply_ar": "موافق واعتمد الموضوع",
+    "english_gloss": "Agreed; approve the matter.",
+    "original_message_or_email_thread_inspected": false,
+    "request_delivery_independently_verified": false,
+    "reply_timestamp_independently_verified": false
+  },
+  "interpretation": "Record the leader-reported general affirmative response in the context of the academic dataset-use inquiry. The short reply does not expressly resolve the conflicting licence statements, identify upstream API terms, or separately specify the scope or conditions of weight redistribution. Do not equate the reported response with independently verified or blanket third-party legal clearance.",
+  "decision": "Retain current conservative noncommercial academic scope, attribution and restrictions. Do not expand distribution, change licences or gating, or claim that all upstream rights are cleared. Preserve the previous verification and acceptance records. If reliance on the reply for a particular distribution right is required, retain original correspondence and clarify its scope.",
+  "protected_state": {
+    "main": "7cf616cdb7d7d987bf1933369a4c0eb88beda54f",
+    "code_changed": false,
+    "data_changed": false,
+    "model_changed": false,
+    "results_changed": false,
+    "report_changed": false,
+    "licence_changed": false,
+    "gate_changed": false,
+    "permissions_changed": false,
+    "manifest_changed": false,
+    "merge_authorized": false,
+    "submission_completed": false
+  }
+}
