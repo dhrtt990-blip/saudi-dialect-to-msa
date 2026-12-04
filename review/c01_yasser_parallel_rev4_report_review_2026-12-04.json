@@ -1,0 +1,44 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-04",
+  "status": "member_parallel_report_reviewed_not_promoted",
+  "basis": "Leader relayed Yasser's message and supplied distinct PDF attachment. Original sender not independently verified.",
+  "approved": {
+    "report_sha256": "b1086673b84e4a19bef9177aba77936b94c37038bc4755e8905679502bd84f1c",
+    "report_bytes": 280238,
+    "deck_sha256": "42b9851661fd5620af6e8ce4c7146ff922dd84dc20cda7378d8636e83d853b5b",
+    "approval_record": "review/c01_c07_rev4_final_report_acceptance_2026-12-04.json"
+  },
+  "member_alternative": {
+    "filename": "Travel_V3-R2_Report_C07_Rev4(1).pdf",
+    "sha256": "4db4c4ab43c2ee399b0d34c6bca4ae23429bb1d718962052214e666e08bc68ec",
+    "bytes": 269856,
+    "pages": 6,
+    "distinct_from_approved": true
+  },
+  "review": {
+    "core_results_match": true,
+    "target_status_match": true,
+    "safety_classes_match": true,
+    "t013_character_count_verified": 58,
+    "member_acknowledges_slide_linebreak_intentional": true,
+    "retained_synthetic_row": "Member claims regeneration of pair with code 76515905; template exists but actual retained train/validation membership not independently established. Displayed system prompt abbreviated; no exact full JSONL row supplied.",
+    "r1_r2": "33/41/41 are historical provisional carried-over judgments, not a completed independent R1 evaluation. Public R1 summary human scores null. Avoid attributing score change solely to rewording; rechecks and settlements also occurred.",
+    "latency": "Alternative omits explicit absence of contemporaneous measurement script digest. Historical archive agreement does not establish original script at measurement time.",
+    "access": "Alternative recognizes controlled bundle but omits explicit request path through leader subject to instructor coordination. Approved report contains access path and explicit public-checkout boundary. Marker access not verified.",
+    "license": "Alternative keeps unresolved upstream terms in dataset table but summary simplifies team-held adapter rights; preserve approved qualifications."
+  },
+  "decision": "Keep approved Rev4 and Rev6 unchanged; treat member alternative as review contribution, not new approved artifact or confirmation of exact approved report bytes. No new technical revision recommended. Obtain marker-specific access under instructor authorization; recording and final delivery remain pending.",
+  "protected_state": {
+    "main": "854a52e8b4f192fa8e40a6a7090e31599cefc054",
+    "report_changed": false,
+    "deck_changed": false,
+    "code_changed": false,
+    "data_changed": false,
+    "model_changed": false,
+    "results_changed": false,
+    "licence_changed": false,
+    "marker_access_changed": false,
+    "submission_completed": false
+  }
+}
