@@ -1,0 +1,55 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-05",
+  "status": "instructor_access_request_sent_recipient_confirmation_pending",
+  "authority": "Leader instructed execution of the previously agreed delivery priorities step by step.",
+  "report": {
+    "current": "Travel_V3-R2_Report_C07_Rev4_Yasser_Approved.pdf",
+    "sha256": "4db4c4ab43c2ee399b0d34c6bca4ae23429bb1d718962052214e666e08bc68ec",
+    "rev5_available": false,
+    "decision": "Keep exact approved Rev4 while awaiting actual Rev5 file; member reported acceptance of either."
+  },
+  "deck": {
+    "revision": "Rev6",
+    "sha256": "42b9851661fd5620af6e8ce4c7146ff922dd84dc20cda7378d8636e83d853b5b"
+  },
+  "instructor_access_request": {
+    "sent": true,
+    "provider_sent_label_verified": true,
+    "subject": "NLP course project — marker access to our gated model and evaluation evidence",
+    "recipient_verified_from_course_lecture": true,
+    "attachment": false,
+    "reason_no_attachment": "Rev5 actual PDF not supplied; access request can proceed independently.",
+    "request_scope": "Identify authorized institutional email and Hugging Face account or alternative arrangement; correct evaluated adapter path included.",
+    "response_verified": false,
+    "marker_permissions_granted": false,
+    "marker_access_verified": false,
+    "private_message_identifiers_omitted": true
+  },
+  "recording": {
+    "target_seconds": 420,
+    "proposed_primary_date": "2026-12-07",
+    "fallback": "2026-12-08",
+    "confirmed_time": null,
+    "mohammed_and_musaad_current_report_readback_pending": true,
+    "actual_recording_verified": false
+  },
+  "documentation": {
+    "pr": 25,
+    "prior_head": "67761b28c1e3c7d0d26b0bf96e36036f23e08d27",
+    "ci_run": 47436134866,
+    "ci_conclusion": "success",
+    "ci_scope": "prior head only; new receipt changes head and requires new CI before merge",
+    "main_merge_performed": false
+  },
+  "protected": {
+    "main": "854a52e8b4f192fa8e40a6a7090e31599cefc054",
+    "code_changed": false,
+    "data_changed": false,
+    "results_changed": false,
+    "report_changed": false,
+    "deck_changed": false,
+    "private_evidence_published": false,
+    "submission_completed": false
+  }
+}
