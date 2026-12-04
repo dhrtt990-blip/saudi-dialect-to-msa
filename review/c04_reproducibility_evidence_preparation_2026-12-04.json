@@ -1,0 +1,138 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-04",
+  "finding": "C04",
+  "status": "team_restricted_evidence_prepared_and_integrity_verified_marker_access_pending",
+  "authority": "Leader authorized next technical step following approved consolidated audit.",
+  "destination_folder_name": "00_C04_REPRODUCIBILITY_EVIDENCE_2026-12-04",
+  "destination_scope": "Restricted team audit folder; private identifiers and URLs omitted from public record.",
+  "files": [
+    {
+      "name": "predictions_baseline.jsonl",
+      "bytes": 22330,
+      "sha256": "36d5092ba1fdf8ad6674d52873ac4093103d596914aaefc0e85ecb7dc668e20c",
+      "drive_readback_digest_matches": true,
+      "team_only_permissions_verified": true
+    },
+    {
+      "name": "predictions_tuned.jsonl",
+      "bytes": 22704,
+      "sha256": "91adf0eadc99035cdfc3375230609e2930d558ebbd126f226f7dac78df9ab752",
+      "drive_readback_digest_matches": true,
+      "team_only_permissions_verified": true
+    },
+    {
+      "name": "predictions_full.jsonl",
+      "bytes": 79135,
+      "sha256": "de1d4d533d8d2f1600b70bdb1eb100625f5881b564c0148ce156370dc14bc4fe",
+      "drive_readback_digest_matches": true,
+      "team_only_permissions_verified": true
+    },
+    {
+      "name": "run_meta.json",
+      "bytes": 316,
+      "sha256": "aec4beeeb608da54421653739f1655db3bc6a3f134886421313216c194c22aa3",
+      "drive_readback_digest_matches": true,
+      "team_only_permissions_verified": true
+    },
+    {
+      "name": "metrics.json",
+      "bytes": 513186,
+      "sha256": "2cfc0c05dfc4a9b7d87cdddacd44860baf067f4effe17d00bd19240f7c06c8f0",
+      "drive_readback_digest_matches": true,
+      "team_only_permissions_verified": true
+    },
+    {
+      "name": "V3_R2_judgments_adjudicated.csv",
+      "bytes": 155847,
+      "sha256": "9ccf667e4f01eb2adaa32915e53be6876b701e9f30e182556e26aceaa7311a1d",
+      "drive_readback_digest_matches": true,
+      "team_only_permissions_verified": true
+    },
+    {
+      "name": "Final_scores.json",
+      "bytes": 6413,
+      "sha256": "ef238e553ddf0d2ce900a537dd15e2ac4b284ff714b684a787a8f6117cfc0929",
+      "drive_readback_digest_matches": true,
+      "team_only_permissions_verified": true
+    },
+    {
+      "name": "Final_adjudication_decisions.csv",
+      "bytes": 17000,
+      "sha256": "de72e4add5fd983eb9fa3736ea96ca9d54d1f5b0d9ed1035ec2035a316d4a148",
+      "drive_readback_digest_matches": true,
+      "team_only_permissions_verified": true
+    },
+    {
+      "name": "Final_scoring_run.log",
+      "bytes": 427,
+      "sha256": "a9e75499568d4b3e4b2c79bba6bd66905a628c06133c182030ae68a55f4adc00",
+      "drive_readback_digest_matches": true,
+      "team_only_permissions_verified": true
+    },
+    {
+      "name": "safety_check.json",
+      "bytes": 12323,
+      "sha256": "dbeda3bc5ba8c2f3157a2917a7f6625dd8313da118f3d651359fc5700176c965",
+      "drive_readback_digest_matches": true,
+      "team_only_permissions_verified": true
+    },
+    {
+      "name": "local_latency.csv",
+      "bytes": 839,
+      "sha256": "c5bb7c380f80b6aa15bbac2dc5b162a98dbfd53206a5435f0d82ce3cc582dbdd",
+      "drive_readback_digest_matches": true,
+      "team_only_permissions_verified": true
+    },
+    {
+      "name": "local_latency.json",
+      "bytes": 4939,
+      "sha256": "fbb98b9842a888e32efa41b371576e7db2f96e41a13b23edf12a5d52e6685a10",
+      "drive_readback_digest_matches": true,
+      "team_only_permissions_verified": true
+    },
+    {
+      "name": "READ_FIRST_C04.md",
+      "bytes": 5256,
+      "sha256": "60b11bc5718b3f9d3570d5a498460e75c910414ad91b277fa1bd02da956ab181",
+      "drive_readback_digest_matches": true,
+      "team_only_permissions_verified": true
+    }
+  ],
+  "verification": {
+    "historical_replay_record": "review/v3_r2_reproducibility_audit_2026-12-03.json",
+    "historical_replay_revision": "8f99ae13cccd33044aa94c60dd17797748a5f5ab",
+    "core_prediction_metrics_judgment_aggregate_digests_match_historical_replay": true,
+    "run_metadata_inspected": true,
+    "run_metadata_dry_run": false,
+    "run_metadata_r1_golden_sha256": "e1dbff1b7a8045dc061a622b1233d2ccee8ef4b5901202a2f6391e9c906ef8e6",
+    "supporting_files_integrity_verified_against_team_originals": true,
+    "source_files_preserved": true,
+    "guide_has_exact_replay_command_and_checksum_index": true,
+    "guide_script_paths_checked_at_replay_revision": true,
+    "folder_count": 13,
+    "public_or_domain_access_observed": false,
+    "new_replay_performed": false,
+    "team_members_individual_access_confirmation": false,
+    "marker_account_identified": false,
+    "marker_access_granted": false,
+    "marker_access_verified": false
+  },
+  "c03": {
+    "status": "pending",
+    "owner_reported_hub_publication_previously_accepted": true,
+    "independent_live_page_attempt": "unavailable through available web tool; not evidence of repository failure or marker access",
+    "gate_changed": false
+  },
+  "decision": "C04 preparation and team-only integrity checks complete; full C04 closure requires authorized marker identity, permission scope and recipient readback. C03 remains open. No fresh inference, scoring or latency/safety measurements claimed.",
+  "protected_state": {
+    "main": "7cf616cdb7d7d987bf1933369a4c0eb88beda54f",
+    "report_bytes_changed": false,
+    "code_changed": false,
+    "results_changed": false,
+    "model_changed": false,
+    "manifest_changed": false,
+    "merge_authorized": false,
+    "submission_completed": false
+  }
+}
