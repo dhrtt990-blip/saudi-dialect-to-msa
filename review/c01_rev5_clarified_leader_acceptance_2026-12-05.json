@@ -1,0 +1,73 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-05",
+  "status": "clarified_rev5_leader_approved_reverified_and_synchronized",
+  "authority": "Leader explicitly approved the recommended limited report clarification and completion of associated documentation.",
+  "previous_record": "review/c01_musaad_rev5_review_actions_2026-12-05.json",
+  "previous_approved_report_sha256": "f83fefe7e247ca3c3610cbad38e2076fcc3cb34863215f70a742343d10511c28",
+  "report": {
+    "filename": "Travel_V3-R2_Report_C07_Rev5_Clarified_Approved.pdf",
+    "source_attachment_filename": "Travel_V3-R2_Report_C07_Rev5_Clarification_Candidate.pdf",
+    "sha256": "dd461c126474ade359907d7cf26c9b621cdc52fc9e990230c3f6016af42b642c",
+    "bytes": 871427,
+    "pages": 6,
+    "sections": 10,
+    "editable_source_supplied": false
+  },
+  "hash_reconciliation": {
+    "previous_candidate_record_sha256": "3299274e35715d3239ad76621656cd565a60a2620481a82ab0e8094e706b8d8b",
+    "previous_candidate_record_bytes": 846327,
+    "actual_retrieved_attachment_differs_from_prior_record": true,
+    "explanation": "Prior recorded digest/size do not match the actual latest PDF attachment. No cause asserted. Recovered the latest displayed candidate attachment by exact file reference, independently recomputed its hash and compared actual PDF with approved Rev5. Use the verified actual attachment digest, not the earlier stale digest. Historical receipt preserved."
+  },
+  "verification": {
+    "source_rev5_sha_verified": true,
+    "only_page_2_changed": true,
+    "other_pages_text_and_pixels_identical": true,
+    "all_six_pages_present": true,
+    "page_2_render_visually_reviewed": true,
+    "changes": [
+      "Describe the training example as illustrative; retained split membership not verified; refer to complete JSONL documentation with exact training-time prompt.",
+      "Distinguish provisional carried-over 33/41/41 ratings from adjudicated 33/44/44; neither is a separate final independent R1 evaluation."
+    ],
+    "results_unchanged": true,
+    "approved_pdf_is_exact_recovered_attachment": true,
+    "drive_sha_size_match": true,
+    "team_only_permissions_verified": true,
+    "previous_rev5_renamed_superseded": true,
+    "previous_files_retained": true
+  },
+  "deck": {
+    "filename": "Travel_V3-R2_Diagram_and_Results_Rev6_Approved.pptx",
+    "sha256": "42b9851661fd5620af6e8ce4c7146ff922dd84dc20cda7378d8636e83d853b5b",
+    "bytes": 125244,
+    "unchanged": true
+  },
+  "training_format_document": "docs/TRAINING_FORMAT_EXAMPLE.md",
+  "members": {
+    "leader": "approved clarified version",
+    "yasser": "previous Rev5 and unchanged Rev6 approval",
+    "mohammed": "previous Rev5 and unchanged Rev6 approval",
+    "musaad": "reported review of prior Rev5 and Rev6; requested corrections; explicit final approval not received"
+  },
+  "delivery": {
+    "main": "854a52e8b4f192fa8e40a6a7090e31599cefc054",
+    "pr": 25,
+    "marker_request_sent": true,
+    "instructor_reply_found": false,
+    "marker_access_verified": false,
+    "final_video_verified": false,
+    "blackboard_submitted": false,
+    "final_ci_required": true
+  },
+  "protected": {
+    "main_changed": false,
+    "code_changed": false,
+    "data_changed": false,
+    "model_changed": false,
+    "results_changed": false,
+    "licence_changed": false,
+    "private_evidence_published": false,
+    "private_urls_omitted": true
+  }
+}
