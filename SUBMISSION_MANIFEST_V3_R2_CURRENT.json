@@ -1,0 +1,127 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-05",
+  "status": "approved_artifacts_delivery_preparation_not_submitted",
+  "supersedes_for_current_delivery": "SUBMISSION_MANIFEST_V3_R2.json (historical RC3, preserved unchanged)",
+  "technical_main": "854a52e8b4f192fa8e40a6a7090e31599cefc054",
+  "repository": "https://github.com/dhrtt990-blip/saudi-dialect-to-msa",
+  "report": {
+    "filename": "Travel_V3-R2_Report_C07_Rev5_Approved.pdf",
+    "sha256": "f83fefe7e247ca3c3610cbad38e2076fcc3cb34863215f70a742343d10511c28",
+    "bytes": 270781,
+    "pages": 6,
+    "sections": 10,
+    "exact_member_pdf": true,
+    "editable_source_supplied": false
+  },
+  "deck": {
+    "revision": "Rev6",
+    "sha256": "42b9851661fd5620af6e8ce4c7146ff922dd84dc20cda7378d8636e83d853b5b",
+    "bytes": 125244,
+    "unchanged": true
+  },
+  "preparation_package": {
+    "filename": "Travel_V3-R2_Submission_Readiness_RC4_Rev5_2026-12-05.zip",
+    "bytes": 326079,
+    "sha256": "060515d5683e462324e7a7029952764de59d2f81260f560b5a74c6fa0eda2831",
+    "entries": 9,
+    "checksums_verified": 8,
+    "crc_check": "passed",
+    "stored_locally": true
+  },
+  "preparation_manifest": {
+    "filename": "SUBMISSION_READINESS_MANIFEST_RC4_Rev5.json",
+    "sha256": "68b23aecc48e14009272863954ba6d4aa39591b1896924742cf698d09e0095ab"
+  },
+  "approval_record": "review/c01_c07_rev5_verified_acceptance_2026-12-05.json",
+  "package_record": "review/c05_rc4_rev5_preparation_package_2026-12-05.json",
+  "model": {
+    "repository": "https://huggingface.co/saudi-dialect/d2m-qwen3-1.7b-lora",
+    "evaluated_adapter": "https://huggingface.co/saudi-dialect/d2m-qwen3-1.7b-lora/tree/main/travel-v3-r1",
+    "marker_access_verified": false
+  },
+  "results": {
+    "human_correct": [
+      33,
+      44,
+      44
+    ],
+    "automatic_pass": [
+      82,
+      88,
+      89
+    ],
+    "released": [
+      100,
+      100,
+      90
+    ],
+    "targets": {
+      "T1": "not_met",
+      "T2": "not_met",
+      "T3": "met",
+      "T4": "met"
+    },
+    "file": "results/v3_r2_final_scores.json",
+    "golden_sha256": "415f40b7e754b006709d13c92a7f1b2eabbacdb03f7cf3e1dec3f40d12f26e76"
+  },
+  "ci_checkpoints": [
+    {
+      "commit": "8f99ae13cccd33044aa94c60dd17797748a5f5ab",
+      "run": 47128657549,
+      "passed": 297,
+      "skipped": 1,
+      "scope": "historical reproduction audit"
+    },
+    {
+      "commit": "31df1f11ded7ef1a605a7490ceca35440adb9320",
+      "run": 47139219112,
+      "passed": 301,
+      "skipped": 1,
+      "scope": "historical PR16 post-merge"
+    },
+    {
+      "commit": "854a52e8b4f192fa8e40a6a7090e31599cefc054",
+      "run": 47342716151,
+      "passed": 316,
+      "skipped": 1,
+      "scope": "frozen technical main; separate golden validation test passed"
+    },
+    {
+      "commit": "22218a1d308f425a651c2f89c55141cef55ff10d",
+      "run": 47454426417,
+      "conclusion": "success",
+      "scope": "historical PR25 head; not current after subsequent documentation changes"
+    }
+  ],
+  "qualifications": {
+    "training_pair": "Retained membership of synthetic pair 76515905 remains independently unverified; printed system prompt abbreviated.",
+    "benchmark": "33/41/41 provisional carried-over ratings, not final independent R1 human evaluation; label changes and subsequent rechecking/adjudication disclosed.",
+    "licence": "Upstream rights unresolved; existing team-held rights scope unchanged.",
+    "latency": "Contemporaneous script digest limitation restored in report.",
+    "access": "Request procedure restored; instructor request already sent; actual marker access still unverified."
+  },
+  "training_example": "docs/TRAINING_FORMAT_EXAMPLE.md (illustrative; not verified retained row)",
+  "candidate_report": {
+    "filename": "Travel_V3-R2_Report_C07_Rev5_Clarification_Candidate.pdf",
+    "sha256": "3299274e35715d3239ad76621656cd565a60a2620481a82ab0e8094e706b8d8b",
+    "bytes": 846327,
+    "status": "not_approved_not_synchronized",
+    "scope": "Page 2: correct unverified retained-row claim and clarify provisional carried-over ratings; same core numbers; remaining five pages identical"
+  },
+  "member_status": {
+    "leader": "approved Rev5",
+    "yasser": "reported approved Rev5",
+    "mohammed": "reported approved Rev5",
+    "musaad": "reported review of Rev5/Rev6 and matching results, no explicit unconditional approval"
+  },
+  "gates": {
+    "marker_request_sent": true,
+    "marker_access_verified": false,
+    "final_video_verified": false,
+    "main_consolidation_merged": false,
+    "blackboard_submitted": false
+  },
+  "deadline": "2026-12-14T23:59:00+03:00",
+  "private_evidence_publication": false
+}
