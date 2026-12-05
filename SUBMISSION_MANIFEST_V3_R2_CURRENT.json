@@ -6,35 +6,35 @@
   "technical_main": "854a52e8b4f192fa8e40a6a7090e31599cefc054",
   "repository": "https://github.com/dhrtt990-blip/saudi-dialect-to-msa",
   "report": {
-    "filename": "Travel_V3-R2_Report_C07_Rev5_Approved.pdf",
-    "sha256": "f83fefe7e247ca3c3610cbad38e2076fcc3cb34863215f70a742343d10511c28",
-    "bytes": 270781,
+    "filename": "Travel_V3-R2_Report_C07_Rev5_Clarified_Approved.pdf",
+    "source_attachment_filename": "Travel_V3-R2_Report_C07_Rev5_Clarification_Candidate.pdf",
+    "sha256": "dd461c126474ade359907d7cf26c9b621cdc52fc9e990230c3f6016af42b642c",
+    "bytes": 871427,
     "pages": 6,
     "sections": 10,
-    "exact_member_pdf": true,
     "editable_source_supplied": false
   },
   "deck": {
-    "revision": "Rev6",
+    "filename": "Travel_V3-R2_Diagram_and_Results_Rev6_Approved.pptx",
     "sha256": "42b9851661fd5620af6e8ce4c7146ff922dd84dc20cda7378d8636e83d853b5b",
     "bytes": 125244,
     "unchanged": true
   },
   "preparation_package": {
-    "filename": "Travel_V3-R2_Submission_Readiness_RC4_Rev5_2026-12-05.zip",
-    "bytes": 326079,
-    "sha256": "060515d5683e462324e7a7029952764de59d2f81260f560b5a74c6fa0eda2831",
+    "filename": "Travel_V3-R2_Submission_Readiness_RC4_Rev6_2026-12-05.zip",
+    "bytes": 906810,
+    "sha256": "2fd14aad0d96a36bc4fc1ec494c82b62233aa881aa5fec824d71d4a402057509",
     "entries": 9,
     "checksums_verified": 8,
     "crc_check": "passed",
     "stored_locally": true
   },
   "preparation_manifest": {
-    "filename": "SUBMISSION_READINESS_MANIFEST_RC4_Rev5.json",
-    "sha256": "68b23aecc48e14009272863954ba6d4aa39591b1896924742cf698d09e0095ab"
+    "filename": "SUBMISSION_READINESS_MANIFEST_RC4_Rev6.json",
+    "sha256": "db047314ce73dd5418530144a1e8a07e2ae3d89f0af279bef1f421afab0c8206"
   },
-  "approval_record": "review/c01_c07_rev5_verified_acceptance_2026-12-05.json",
-  "package_record": "review/c05_rc4_rev5_preparation_package_2026-12-05.json",
+  "approval_record": "review/c01_rev5_clarified_leader_acceptance_2026-12-05.json",
+  "package_record": "review/c05_rc4_rev6_preparation_package_2026-12-05.json",
   "model": {
     "repository": "https://huggingface.co/saudi-dialect/d2m-qwen3-1.7b-lora",
     "evaluated_adapter": "https://huggingface.co/saudi-dialect/d2m-qwen3-1.7b-lora/tree/main/travel-v3-r1",
@@ -92,28 +92,33 @@
       "run": 47454426417,
       "conclusion": "success",
       "scope": "historical PR25 head; not current after subsequent documentation changes"
+    },
+    {
+      "commit": "5bf2edd33a0978dd7a61ea705e06df7606c0f36f",
+      "run": 47512673002,
+      "conclusion": "success",
+      "scope": "CI #116 historical documentation head; final head recheck required"
     }
   ],
   "qualifications": {
-    "training_pair": "Retained membership of synthetic pair 76515905 remains independently unverified; printed system prompt abbreviated.",
-    "benchmark": "33/41/41 provisional carried-over ratings, not final independent R1 human evaluation; label changes and subsequent rechecking/adjudication disclosed.",
+    "training_pair": "Report now expressly says illustrative and unverified retained membership; full valid JSONL example in docs/TRAINING_FORMAT_EXAMPLE.md.",
+    "benchmark": "Report explicitly distinguishes provisional carried-over 33/41/41 from adjudicated 33/44/44, not an independent final R1 human evaluation.",
     "licence": "Upstream rights unresolved; existing team-held rights scope unchanged.",
     "latency": "Contemporaneous script digest limitation restored in report.",
-    "access": "Request procedure restored; instructor request already sent; actual marker access still unverified."
+    "access": "Request procedure restored; instructor request already sent; actual marker access still unverified.",
+    "hash_reconciliation": {
+      "previous_candidate_record_sha256": "3299274e35715d3239ad76621656cd565a60a2620481a82ab0e8094e706b8d8b",
+      "previous_candidate_record_bytes": 846327,
+      "actual_retrieved_attachment_differs_from_prior_record": true,
+      "explanation": "Prior recorded digest/size do not match the actual latest PDF attachment. No cause asserted. Recovered the latest displayed candidate attachment by exact file reference, independently recomputed its hash and compared actual PDF with approved Rev5. Use the verified actual attachment digest, not the earlier stale digest. Historical receipt preserved."
+    }
   },
   "training_example": "docs/TRAINING_FORMAT_EXAMPLE.md (illustrative; not verified retained row)",
-  "candidate_report": {
-    "filename": "Travel_V3-R2_Report_C07_Rev5_Clarification_Candidate.pdf",
-    "sha256": "3299274e35715d3239ad76621656cd565a60a2620481a82ab0e8094e706b8d8b",
-    "bytes": 846327,
-    "status": "not_approved_not_synchronized",
-    "scope": "Page 2: correct unverified retained-row claim and clarify provisional carried-over ratings; same core numbers; remaining five pages identical"
-  },
   "member_status": {
-    "leader": "approved Rev5",
-    "yasser": "reported approved Rev5",
-    "mohammed": "reported approved Rev5",
-    "musaad": "reported review of Rev5/Rev6 and matching results, no explicit unconditional approval"
+    "leader": "approved clarified version",
+    "yasser": "previous Rev5 and unchanged Rev6 approval",
+    "mohammed": "previous Rev5 and unchanged Rev6 approval",
+    "musaad": "reported review of prior Rev5 and Rev6; requested corrections; explicit final approval not received"
   },
   "gates": {
     "marker_request_sent": true,
@@ -123,5 +128,6 @@
     "blackboard_submitted": false
   },
   "deadline": "2026-12-14T23:59:00+03:00",
-  "private_evidence_publication": false
+  "private_evidence_publication": false,
+  "previous_report_sha256": "f83fefe7e247ca3c3610cbad38e2076fcc3cb34863215f70a742343d10511c28"
 }
