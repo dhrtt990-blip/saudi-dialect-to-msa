@@ -1,0 +1,69 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-05",
+  "finding": "C01/C04",
+  "status": "rev5_exact_reference_pdf_verified_and_adopted_under_leader_delivery_instruction",
+  "authority": "Leader requested executing the agreed delivery priorities and then supplied the previously missing exact Rev5 PDF for the stated verification and adoption step.",
+  "report": {
+    "filename": "Travel_V3-R2_Report_C07_Rev5_Approved.pdf",
+    "sha256": "f83fefe7e247ca3c3610cbad38e2076fcc3cb34863215f70a742343d10511c28",
+    "bytes": 270781,
+    "pages": 6,
+    "sections": 10,
+    "exact_member_pdf": true,
+    "editable_source_supplied": false
+  },
+  "deck": {
+    "revision": "Rev6",
+    "sha256": "42b9851661fd5620af6e8ce4c7146ff922dd84dc20cda7378d8636e83d853b5b",
+    "bytes": 125244,
+    "unchanged": true
+  },
+  "verification": {
+    "local_sha_size_match_reference": true,
+    "previous_yasser_rev4_sha_verified": true,
+    "normalized_full_document_text_diff_exactly_two_intended_changes_excluding_page_reflow_and_linebreak_hyphenation": true,
+    "numeric_sequences_identical": true,
+    "six_page_render_review": true,
+    "changes": [
+      "Section 8: archival timing script matches repository script; no contemporaneous script digest recorded.",
+      "Appendix B: marker read-only access request through leader in coordination with instructor; Hub access conditions."
+    ],
+    "drive_copy_sha_size_match": true,
+    "team_only_permissions_verified": true,
+    "both_rev4_copies_marked_superseded": true,
+    "prior_files_preserved": true
+  },
+  "supersedes": "review/c01_yasser_report_leader_acceptance_2026-12-05.json",
+  "members": {
+    "leader": "adopted under instruction and supplied exact PDF",
+    "yasser": "reported Rev5 approval and reference hash",
+    "mohammed": "reported explicit Rev5/Rev6 approval using same reference hash, not independently calculated by member",
+    "musaad": "previous Rev3/Rev6 readback; Rev5 approval pending"
+  },
+  "qualifications": {
+    "training_pair": "Retained membership of synthetic pair 76515905 remains independently unverified; printed system prompt abbreviated.",
+    "benchmark": "33/41/41 provisional carried-over ratings, not final independent R1 human evaluation; label changes and subsequent rechecking/adjudication disclosed.",
+    "licence": "Upstream rights unresolved; existing team-held rights scope unchanged.",
+    "latency": "Contemporaneous script digest limitation restored in report.",
+    "access": "Request procedure restored; instructor request already sent; actual marker access still unverified."
+  },
+  "delivery": {
+    "private_urls_omitted": true,
+    "recording_pending": true,
+    "marker_access_pending": true,
+    "submission_pending": true,
+    "pr": 25,
+    "pr_draft": true,
+    "main": "854a52e8b4f192fa8e40a6a7090e31599cefc054"
+  },
+  "protected": {
+    "code_changed": false,
+    "data_changed": false,
+    "results_changed": false,
+    "model_changed": false,
+    "license_changed": false,
+    "private_evidence_published": false,
+    "main_changed": false
+  }
+}
