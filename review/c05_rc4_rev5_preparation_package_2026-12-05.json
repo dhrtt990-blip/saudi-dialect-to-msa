@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-05",
+  "status": "rc4_rev5_preparation_package_verified_not_final_submission",
+  "approval_record": "review/c01_c07_rev5_verified_acceptance_2026-12-05.json",
+  "approval_commit": "809136cd622f2c0164b4fcfa3c4f48074c10dce0",
+  "package": {
+    "filename": "Travel_V3-R2_Submission_Readiness_RC4_Rev5_2026-12-05.zip",
+    "bytes": 326079,
+    "sha256": "060515d5683e462324e7a7029952764de59d2f81260f560b5a74c6fa0eda2831",
+    "entries": 9,
+    "checksums_verified": 8,
+    "crc_check": "passed",
+    "stored_locally": true
+  },
+  "manifest": {
+    "filename": "SUBMISSION_READINESS_MANIFEST_RC4_Rev5.json",
+    "sha256": "68b23aecc48e14009272863954ba6d4aa39591b1896924742cf698d09e0095ab"
+  },
+  "report_sha256": "f83fefe7e247ca3c3610cbad38e2076fcc3cb34863215f70a742343d10511c28",
+  "deck_sha256": "42b9851661fd5620af6e8ce4c7146ff922dd84dc20cda7378d8636e83d853b5b",
+  "previous_package_preserved": true,
+  "member_status": "Leader adopted; Yasser and Mohammed reported approval; Musaad Rev5 confirmation pending",
+  "instructor_request_sent": true,
+  "marker_access_verified": false,
+  "recording_verified": false,
+  "submission_completed": false,
+  "frozen_main": "854a52e8b4f192fa8e40a6a7090e31599cefc054",
+  "main_changed": false,
+  "pr": 25,
+  "latest_head_ci_recheck_required": true,
+  "private_urls_omitted": true
+}

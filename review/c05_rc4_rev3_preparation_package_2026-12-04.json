@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-04",
+  "status": "rc4_rev3_preparation_package_verified_not_final_submission",
+  "approval_record": "review/c01_c07_rev4_final_report_acceptance_2026-12-04.json",
+  "approval_commit": "fd9f671f272afc2d325793d0192911b6b6cb67cb",
+  "package": {
+    "name": "Travel_V3-R2_Submission_Readiness_RC4_Rev3_2026-12-04.zip",
+    "bytes": 468954,
+    "sha256": "27cded067c1c7c9c8677d59b4bd792a94174a6d8e4d9e09668c2e6100ef9d2b2",
+    "entries": 9,
+    "checksums_verified": 8,
+    "crc_check": "passed",
+    "stored_locally": true,
+    "shared_upload": false
+  },
+  "manifest": {
+    "name": "SUBMISSION_READINESS_MANIFEST_RC4_Rev3.json",
+    "sha256": "727cfcbb73d00740f448d144c57cbdcf121f2c4606cc5f8dba77d669f99d8ab4",
+    "historical_manifest_unchanged": true
+  },
+  "changes": "Replace previous report PDF and editable source with exact Rev4, retain verified Rev6 and recording plan, update links and QA status. Previous preparation ZIP verified before derivation and preserved. No private URLs or evidence published.",
+  "remaining": [
+    "Notify team of current report; actual readback not yet recorded",
+    "Recording-machine playback and preflight; actual local group recording and review",
+    "Instructor-authorized marker access to gated model and restricted evidence",
+    "Final manifest and four-item submission, final main SHA/CI recheck and receipt"
+  ],
+  "frozen_main": "854a52e8b4f192fa8e40a6a7090e31599cefc054",
+  "main_changed": false,
+  "submission_completed": false
+}

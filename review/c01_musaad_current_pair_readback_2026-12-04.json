@@ -1,0 +1,90 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-04",
+  "finding": "C01",
+  "status": "musaad_current_pair_readback_confirmed_delivery_checks_remain",
+  "basis": "Latest member statement attributed to Musaad relayed by project leader in project conversation; original account and message independently unverified. Confirms current exact named versions opened and visually reviewed, not an express unconditional approval of every delivery gate.",
+  "supersedes_prior_readback": "review/c01_musaad_superseding_conditional_review_2026-12-04.json",
+  "current_approval_record": "review/c01_unified_revision_acceptance_2026-12-04.json",
+  "current_approval_commit": "9f346cbd57e0409685e03a00b4eafb787363f57c",
+  "manifest_record": "review/c05_rc4_rev2_preparation_package_2026-12-04.json",
+  "manifest_commit": "8260159f3f6f890884057dd6122b2996efe40576",
+  "artifacts": [
+    {
+      "name": "Travel_V3-R2_Report_C07_Rev3_Approved.pdf",
+      "sha256": "fee84683cc350a25b6dc08e3d3fd18e718e109e71874d37e8231155d92494a62",
+      "bytes": 279665
+    },
+    {
+      "name": "Travel_V3-R2_Diagram_and_Results_Rev6_Approved.pptx",
+      "sha256": "42b9851661fd5620af6e8ce4c7146ff922dd84dc20cda7378d8636e83d853b5b",
+      "bytes": 125244
+    }
+  ],
+  "member_report": {
+    "current_report_opened_and_reviewed": true,
+    "current_deck_opened_and_reviewed": true,
+    "results_correct": [
+      33,
+      44,
+      44
+    ],
+    "automatic_passes": [
+      82,
+      88,
+      89
+    ],
+    "target_status": [
+      "not_met",
+      "not_met",
+      "met",
+      "met"
+    ],
+    "safety_classes": [
+      8,
+      2,
+      2
+    ],
+    "diagram_improvement_acknowledged": true,
+    "recording_plan_420_seconds_confirmed": true,
+    "contributions_checked_reported": true,
+    "new_corrective_artifact_changes_requested": false,
+    "results_narration_commitment_reported": true,
+    "new_inference": false
+  },
+  "checks": [
+    {
+      "id": 1,
+      "status": "verified_existing",
+      "evidence": "Current approved artifacts' exact SHA-256 values in unified revision acceptance and actual RC4 Rev2 manifest, both inspected."
+    },
+    {
+      "id": 2,
+      "status": "verified_existing",
+      "evidence": "Both exact artifacts in current approved delivery folder; provider readback digests and sizes match manifest; both retain four team-only permissions. Earlier RC1 folder mentioned by member not used as current delivery folder; no old folder edited."
+    },
+    {
+      "id": 3,
+      "status": "pending",
+      "evidence": "Marker-specific model and private evidence access remains unverified; previous external account evidence insufficient. Coordinate with instructor."
+    },
+    {
+      "id": 4,
+      "status": "verified_preserved_not_resolved",
+      "evidence": "Current final scores and dataset card checked; T1/T2 not met, upstream rights unresolved; no scientific or licensing changes."
+    }
+  ],
+  "decision": "Count Musaad's current pair opening/review as confirmed for C01. No further artifact revision required on this feedback. Do not conflate member readback with instructor approval, marker access, or final delivery. Leader approved current pair; Yasser and Mohammed current-pair direct readback not established in this record. Record native playback check separately; member visual inspection not a test of the recording machine.",
+  "protected_state": {
+    "main": "854a52e8b4f192fa8e40a6a7090e31599cefc054",
+    "report_changed": false,
+    "deck_changed": false,
+    "code_changed": false,
+    "data_changed": false,
+    "results_changed": false,
+    "licence_changed": false,
+    "manifest_changed": false,
+    "marker_access_changed": false,
+    "submission_completed": false
+  }
+}

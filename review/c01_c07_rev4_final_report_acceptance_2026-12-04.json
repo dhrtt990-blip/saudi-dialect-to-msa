@@ -1,0 +1,52 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-04",
+  "finding": "C01/C04",
+  "status": "c07_rev4_rev6_exact_pair_leader_approved_synchronized",
+  "authority": "Project leader explicitly approved final recommendation to adopt C07-Rev4 with unchanged Rev6.",
+  "source_revision": {
+    "commit": "28ecbec96c1a9be2e99bfeda457870f1456ea07d",
+    "path": "review/c01_yasser_current_pair_final_documentation_review_2026-12-04.json",
+    "blob": "f6d4a9ef914f00f38f891aa2ff2e6859defd9d0f"
+  },
+  "approved_report": {
+    "filename": "Travel_V3-R2_Report_C07_Rev4_Approved.pdf",
+    "bytes": 280238,
+    "sha256": "b1086673b84e4a19bef9177aba77936b94c37038bc4755e8905679502bd84f1c",
+    "source_docx_sha256": "62639ac277ea61220df0fc26d80a1f365af5f46fd8966f3468ebc149eee807e5"
+  },
+  "approved_deck": {
+    "filename": "Travel_V3-R2_Diagram_and_Results_Rev6_Approved.pptx",
+    "bytes": 125244,
+    "sha256": "42b9851661fd5620af6e8ce4c7146ff922dd84dc20cda7378d8636e83d853b5b",
+    "unchanged": true
+  },
+  "delivery": {
+    "folder": "00_APPROVED_CURRENT_2026-12-04",
+    "local_report_source_and_pdf_hashes_recomputed": true,
+    "drive_report_and_deck_metadata_match": true,
+    "team_only_permissions_verified": true,
+    "prior_seven_files_preserved": true,
+    "private_urls_omitted": true
+  },
+  "members": {
+    "leader": "approved_exact_current_pair",
+    "musaad": "Rev3 and identical Rev6 reviewed; Rev4 not yet confirmed",
+    "yasser": "Rev3 and Rev6 conditional review addressed by Rev4; explicit successor confirmation not yet received",
+    "mohammed": "current pair direct readback not established"
+  },
+  "decision": "C07-Rev4 supersedes C07-Rev3 for delivery; retain Rev6. No new full scientific review required. Inform team of exact current report and obtain readback as appropriate; do not infer new member consent. Marker access, actual recording, final delivery remain pending. Preserve all earlier approvals and private evidence restrictions.",
+  "protected_state": {
+    "main": "854a52e8b4f192fa8e40a6a7090e31599cefc054",
+    "code_changed": false,
+    "data_changed": false,
+    "model_changed": false,
+    "results_changed": false,
+    "licence_changed": false,
+    "historical_manifest_changed": false,
+    "private_evidence_published": false,
+    "marker_access_verified": false,
+    "merge_authorized": false,
+    "submission_completed": false
+  }
+}

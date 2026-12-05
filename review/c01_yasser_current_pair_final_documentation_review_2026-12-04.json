@@ -1,0 +1,116 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-04",
+  "finding": "C01/C04",
+  "status": "yasser_current_pair_review_received_and_scoped_report_revision_candidate_verified",
+  "basis": "Leader supplied Yasser's conditional current-pair review and authorized handling it directly rather than delegating. Sender/original message independently unverified. Yasser reports availability 7 or 8 December and readiness for 45-second Problem Statement; exact meeting time not agreed.",
+  "member_review": {
+    "current_report_opened_reported": true,
+    "current_deck_opened_reported": true,
+    "previous_selected_changes_acknowledged": true,
+    "approval_conditional": true,
+    "conditions": "reproducibility access route and transient Appendix B wording",
+    "other_items_discretionary": true
+  },
+  "current_approved_pair": {
+    "report": "C07-Rev3",
+    "report_sha256": "fee84683cc350a25b6dc08e3d3fd18e718e109e71874d37e8231155d92494a62",
+    "deck": "Rev6",
+    "deck_sha256": "42b9851661fd5620af6e8ce4c7146ff922dd84dc20cda7378d8636e83d853b5b"
+  },
+  "candidate": {
+    "docx": {
+      "name": "Travel_V3-R2_Report_C07_Rev4.docx",
+      "sha256": "62639ac277ea61220df0fc26d80a1f365af5f46fd8966f3468ebc149eee807e5",
+      "bytes": 155127
+    },
+    "pdf": {
+      "name": "Travel_V3-R2_Report_C07_Rev4.pdf",
+      "sha256": "b1086673b84e4a19bef9177aba77936b94c37038bc4755e8905679502bd84f1c",
+      "bytes": 280238
+    },
+    "deck_unchanged": true
+  },
+  "disposition": [
+    {
+      "item": "II-1 Reproducibility",
+      "status": "report_clarified_access_pending",
+      "details": "C04 folder listed again: all 13 expected filenames and sizes match historic receipt. Guide directly inspected; checksum index, exact historical replay revision and commands provided. Existing C04 digest verification record retained, no fresh replay or blanket new checksum verification asserted. Appendix B states public checkout alone cannot replay all scores, team evidence-handling and licence restrictions, authorized read-only request via project leader subject to instructor coordination. No private publication or new marker permissions."
+    },
+    {
+      "item": "II-2 Transient status",
+      "status": "corrected_in_candidate",
+      "details": "Remove both pending recording/submission clauses from durable report. Preserve actual open gates in technical closure record; no claim final video or delivery is complete."
+    },
+    {
+      "item": "III Benchmark",
+      "status": "clarified",
+      "details": "Section 4 explains fuller contextual label wording after outputs, frozen fields unchanged, automatic passes 82/88/89 unchanged, potential effect on human judgments, R1 public human scores pending. Preserve initial kappa and nonblind/adjudication disclosure; no human-score invariance claim."
+    },
+    {
+      "item": "IV-1 Arabic whitespace",
+      "status": "verified_no_change_needed",
+      "details": "PPTX slide 1 input/output contain a soft line break after comma, not joined words. Whitespace-normalized text equals actual t013 source and saved full pipeline output, and report. Native playback still pending."
+    },
+    {
+      "item": "IV-2 Diagram",
+      "status": "verified_no_change_needed",
+      "details": "Same exact image bytes in both DOCX and PPTX SHA-256 2ede8a462588648f4fc8c7bdbf67e8907111d5fb5887d24ca5f2695f91e44f31; both PDF renders show new diagram."
+    },
+    {
+      "item": "IV-3 Failure explanations",
+      "status": "corrected_in_candidate",
+      "details": "Both safety examples distinguished from t010; full pipeline identified; loss of discount question explained rather than internal fact 3. Actual t010 saved release OK, no source facts extracted; both final judgments meaning_changed with fact 3 lost."
+    },
+    {
+      "item": "V Optional",
+      "status": "selected_clarity_only",
+      "details": "Expand t013 steps and metric rationale; shorten/internal audit wording, correct above and not remeasured, remove unexplained placeholders sentence. Leave training example explicitly illustrative, original numeric precision, contribution statements and license limitations. Seven scoped MIT blobs previously verified at same unchanged main; no broader licensing claim. No data/results modifications."
+    }
+  ],
+  "verification": {
+    "source_digests_recomputed": true,
+    "changed_archive_entries": [
+      "word/document.xml"
+    ],
+    "changed_paragraph_indices": [
+      14,
+      27,
+      34,
+      35,
+      51,
+      52,
+      56,
+      58,
+      62,
+      75
+    ],
+    "report_pages": 6,
+    "sections": 10,
+    "tables_identical": 8,
+    "all_six_pages_visual_review": true,
+    "diagram_identical": true,
+    "deck_bytes_unchanged": true,
+    "results_unchanged": true,
+    "private_evidence_folder_names_and_sizes_verified": 13,
+    "prior_c04_hash_receipt_preserved": true,
+    "new_replay": false,
+    "marker_access_verified": false,
+    "approval_of_new_candidate_pending": true
+  },
+  "decision": "Candidate C07-Rev4 ready for exact leader approval, continue with existing approved Rev6. Retain prior report, approval record, preparation package and main until actual approval and synchronization. Yasser's latest conditional review has been addressed editorially, but neither new candidate member readback nor marker-specific access is asserted. No additional discretionary changes recommended.",
+  "protected_state": {
+    "main": "854a52e8b4f192fa8e40a6a7090e31599cefc054",
+    "code_changed": false,
+    "data_changed": false,
+    "model_changed": false,
+    "results_changed": false,
+    "licence_changed": false,
+    "approved_report_replaced": false,
+    "deck_changed": false,
+    "manifest_changed": false,
+    "private_evidence_published": false,
+    "merge_authorized": false,
+    "submission_completed": false
+  }
+}

@@ -1,13 +1,13 @@
 # Team recording run sheet — final rehearsal draft
 
-Target: 7:00; English, each member's own voice. Record together at the planned meeting. Meeting date/time to be coordinated. Rev4 slides only for design and results.
+Target: 7:00; English, each member's own voice. Record together at the planned meeting. Proposed meeting: 7 or 8 December 2026; confirm exact time with all four members. Check Rev6 in the recording machine's actual presentation software before recording. Rev6 slides only for design and results.
 
 | Time | Presenter | Show |
 |---|---|---|
 | 00:00–00:45 | Yasser | Real t040 input and observed output in plain text (not a slide). Describe fictional travel-desk user and fact-preserving rewrite. |
-| 00:45–02:00 | Leader | Rev4 slide 1, system diagram and t013. |
+| 00:45–02:00 | Leader | Rev6 slide 1, system diagram and t013. |
 | 02:00–05:00 | Mohammed | Verified local app on demo Mac: t013, t040 and actual failure (sv10 if observed). One continuous screen-and-voice take. |
-| 05:00–06:15 | Musaad | Rev4 slide 2; 82/88/89 automatic, 33/44/44 correct; T1/T2 not met, T3/T4 met. |
+| 05:00–06:15 | Musaad | Rev6 slide 2; 82/88/89 automatic, 33/44/44 correct; T1/T2 not met, T3/T4 met. |
 | 06:15–07:00 | Leader | Plain text or app screen; key lesson and limitation. |
 
 ## Leader script — System Design (~75 seconds)
@@ -20,4 +20,4 @@ Our main lesson is that better automatic checks do not necessarily mean better p
 
 ## Before and after recording
 
-Verify model, Golden digest, local app and mic; rehearse cases without claiming a new benchmark. Use the matching two-slide Rev4 deck and actual observed output. Do not substitute authored text for model output. Keep raw demo; join separately recorded segments outside the unedited demo itself. Review English audio, screen readability, 5–8 minute duration, playback and all four submission items. Do not expose private paths, credentials or customer data. No submission until leader approval.
+Verify model, Golden digest, local app and mic; rehearse cases without claiming a new benchmark. Use the matching two-slide Rev6 deck and actual observed output. Do not substitute authored text for model output. Keep raw demo; join separately recorded segments outside the unedited demo itself. Review English audio, screen readability, 5–8 minute duration, playback and all four submission items. Submit the MP4, or grant link-viewer access to the video file only and test it in a signed-out browser; never expose the restricted evidence folder. Do not expose private paths, credentials or customer data. No submission until leader approval.

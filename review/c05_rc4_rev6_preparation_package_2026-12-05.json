@@ -1,0 +1,45 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-05",
+  "status": "rc4_rev6_clarified_report_preparation_package_verified_not_submitted",
+  "approval_record": "review/c01_rev5_clarified_leader_acceptance_2026-12-05.json",
+  "approval_commit": "6fef098bcf50fd18cd82605d67391793bc6ab694",
+  "package": {
+    "filename": "Travel_V3-R2_Submission_Readiness_RC4_Rev6_2026-12-05.zip",
+    "bytes": 906810,
+    "sha256": "2fd14aad0d96a36bc4fc1ec494c82b62233aa881aa5fec824d71d4a402057509",
+    "entries": 9,
+    "checksums_verified": 8,
+    "crc_check": "passed",
+    "stored_locally": true
+  },
+  "manifest": {
+    "filename": "SUBMISSION_READINESS_MANIFEST_RC4_Rev6.json",
+    "sha256": "db047314ce73dd5418530144a1e8a07e2ae3d89f0af279bef1f421afab0c8206"
+  },
+  "report": {
+    "filename": "Travel_V3-R2_Report_C07_Rev5_Clarified_Approved.pdf",
+    "source_attachment_filename": "Travel_V3-R2_Report_C07_Rev5_Clarification_Candidate.pdf",
+    "sha256": "dd461c126474ade359907d7cf26c9b621cdc52fc9e990230c3f6016af42b642c",
+    "bytes": 871427,
+    "pages": 6,
+    "sections": 10,
+    "editable_source_supplied": false
+  },
+  "deck": {
+    "filename": "Travel_V3-R2_Diagram_and_Results_Rev6_Approved.pptx",
+    "sha256": "42b9851661fd5620af6e8ce4c7146ff922dd84dc20cda7378d8636e83d853b5b",
+    "bytes": 125244,
+    "unchanged": true
+  },
+  "previous_package_sha256": "060515d5683e462324e7a7029952764de59d2f81260f560b5a74c6fa0eda2831",
+  "previous_package_preserved": true,
+  "member_approval_current_pdf": "leader approved; prior team approvals not attributed to new PDF",
+  "marker_access_verified": false,
+  "recording_verified": false,
+  "submission_completed": false,
+  "pr": 25,
+  "main": "854a52e8b4f192fa8e40a6a7090e31599cefc054",
+  "main_changed": false,
+  "private_urls_omitted": true
+}

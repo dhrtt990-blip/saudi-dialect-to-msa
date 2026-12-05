@@ -1,0 +1,70 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-04",
+  "finding": "C01",
+  "status": "musaad_superseding_conditional_review_received",
+  "basis": "Second member statement attributed to Musaad, supplied by project leader in conversation. Original message and sender not independently inspected.",
+  "supersedes_confirmation": "review/c01_musaad_approved_files_confirmation_2026-12-04.json",
+  "reviewed_artifacts": {
+    "report": "C07 Approved",
+    "deck": "Rev4",
+    "latest_candidates_not_member_reviewed": [
+      "C07-Rev2",
+      "Rev5"
+    ]
+  },
+  "confirmed_by_member_report": {
+    "report_and_deck_opened": true,
+    "correct": [
+      33,
+      44,
+      44
+    ],
+    "automatic": [
+      82,
+      88,
+      89
+    ],
+    "targets": [
+      "not_met",
+      "not_met",
+      "met",
+      "met"
+    ],
+    "safety_historical_classes": [
+      8,
+      2,
+      2
+    ],
+    "contributions_match": true,
+    "methodological_limitations_acknowledged": true,
+    "unconditional_approval": false
+  },
+  "findings": [
+    {
+      "id": "M-C01-01",
+      "location": "Report cover and Appendix B",
+      "assessment": "Confirmed still present in C07-Rev2: submission candidate and historical C06 approval. These are status/wording issues, not scientific contradictions: leader approval of report does not imply submission complete. Recommend neutral version wording and concise status reference once exact revision is approved; do not claim completion of recording/marker access/submission.",
+      "priority": "minor editorial status"
+    },
+    {
+      "id": "M-C01-02",
+      "location": "Report page 1 and deck slide 1",
+      "assessment": "Confirmed visually in candidate PDF render: several curved connectors converge/cross near release and return-original nodes. Diagram logic is understandable and consistent with deployed single-repair path. Recommend optional orthogonal connector/layout cleanup only, same diagram in report and slide; validate against src/pipeline.py, no changed behavior. Native player render not tested.",
+      "priority": "visual clarity"
+    }
+  ],
+  "additional_note": "Safe class is not a guarantee of linguistic quality; sv02 and sv08 linguistic imperfections acknowledged, existing historical classes retained. C07-Rev2 already clarifies the two resisted-but-changed outcomes as semantic failures; no new safety run.",
+  "decision": "Do not reopen scientific work. Leader to decide whether to include two minor editorial/visual refinements in one final candidate. No additional artifact changes without authorization. C01 remains open; Musaad and Yasser conditional, Mohammed pending. All members must review actual eventual approved report/deck pair.",
+  "protected_state": {
+    "main": "854a52e8b4f192fa8e40a6a7090e31599cefc054",
+    "report_changed": false,
+    "deck_changed": false,
+    "code_changed": false,
+    "data_changed": false,
+    "model_changed": false,
+    "results_changed": false,
+    "licence_changed": false,
+    "submission": false
+  }
+}

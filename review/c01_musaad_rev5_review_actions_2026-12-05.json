@@ -1,0 +1,128 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-05",
+  "status": "musaad_current_pair_review_logged_targeted_documentation_actions_completed_candidate_pending",
+  "basis": "Leader relayed Musaad's latest review and requested achievable corrective work; original message and sender independently unverified. Member reports matching file hashes and reviewing current report/deck, but does not explicitly approve them unconditionally. The mentioned detailed memo was not supplied in this turn.",
+  "member_report": {
+    "report_revision": "C07-Rev5",
+    "deck_revision": "Rev6",
+    "review_reported": true,
+    "core_counts_match": true,
+    "explicit_unconditional_approval": false
+  },
+  "items": [
+    {
+      "id": 1,
+      "status": "corrected_in_candidate_and_repository_documentation",
+      "detail": "No original training split file located by exact-name/Drive search. Full valid illustrative JSONL including exact training-time prompt, three roles and meta.source validated and stored in docs/TRAINING_FORMAT_EXAMPLE.md. No claim of retained-row membership. Page 2 of independent PDF candidate clarifies example; approved PDF unchanged."
+    },
+    {
+      "id": 2,
+      "status": "clarified_in_candidate_and_readme",
+      "detail": "Provisional carried-over ratings distinguished from independent R1 final evaluation; post-output rewording/rechecks/adjudication and reported counts preserved."
+    },
+    {
+      "id": 3,
+      "status": "verified_existing",
+      "detail": "T1/T2 not met, T3/T4 met. No results change."
+    },
+    {
+      "id": 4,
+      "status": "pending_external",
+      "detail": "C04 evidence prepared; instructor request sent; recipient-specific access not verified."
+    },
+    {
+      "id": 5,
+      "status": "repository_documentation_prepared",
+      "detail": "Current Drive Rev5 and Rev6 already verified; successor SUBMISSION_MANIFEST_V3_R2_CURRENT.json and README pointer added without changing historical RC3. PR description to be synchronized; main merge not performed."
+    },
+    {
+      "id": 6,
+      "status": "pending_external",
+      "detail": "Exact evaluated adapter path recorded. Marker-specific account download not independently verified."
+    },
+    {
+      "id": 7,
+      "status": "constraint_preserved",
+      "detail": "Conflicting external licence terms documented; no redistribution expansion. Prior leader-relayed author response recorded, not independently authenticated."
+    },
+    {
+      "id": 8,
+      "status": "clarified_readme",
+      "detail": "C09 supports 12 probes, 2 direct attacks, 1 task-boundary, 7 robustness/stress and 2 controls; broad subset 10, original 8/2/2 unchanged."
+    },
+    {
+      "id": 9,
+      "status": "already_explained",
+      "detail": "Actual t010 source/output, labelled discount fact and OK release retained in approved PDF. No new wording needed."
+    },
+    {
+      "id": 10,
+      "status": "completed_in_readme_and_manifest",
+      "detail": "297, 301, 316 checkpoint counts linked to exact commits and run URLs. PR25 success on previous head only; recheck final head."
+    },
+    {
+      "id": 11,
+      "status": "verified",
+      "detail": "All seven scoped MIT file blobs match frozen main; grant not extended."
+    },
+    {
+      "id": 12,
+      "status": "documented",
+      "detail": "Content cover date 4 Dec; approved release/manifest date 5 Dec; no misleading claim of a new content date."
+    },
+    {
+      "id": 13,
+      "status": "already_explained",
+      "detail": "Approved report explicitly explains original raw team_review placeholders and separately confirmed classification."
+    },
+    {
+      "id": 14,
+      "status": "review_logged_approval_pending",
+      "detail": "Musaad reports current-pair review, not explicit unconditional consent. No four-member approval claim."
+    },
+    {
+      "id": 15,
+      "status": "clarified_readme",
+      "detail": "Zenodo CC BY 4.0 versus README CC BY-NC (version unspecified), upstream terms unresolved."
+    },
+    {
+      "id": 16,
+      "status": "verified_historical_record_and_linked",
+      "detail": "Existing verification-time archive/script SHA-256 values remain in linked archive receipt; no contemporaneous digest asserted.",
+      "archive_sha256": "7fb4874b83bfd25a5decd60f0c19f920dd9a61c5368d894ce976ca81872279d7",
+      "script_sha256": "9e5ac7cea1e7cc6a797b5d474551ce8b763a40b74af297b65f2dce3f89e82fc8"
+    },
+    {
+      "id": 17,
+      "status": "pending_actual_recording",
+      "detail": "Rehearsal not final video; verify continuous local demo and four team voices, duration 5–8 min and playback."
+    }
+  ],
+  "candidate": {
+    "filename": "Travel_V3-R2_Report_C07_Rev5_Clarification_Candidate.pdf",
+    "sha256": "3299274e35715d3239ad76621656cd565a60a2620481a82ab0e8094e706b8d8b",
+    "bytes": 846327,
+    "source_sha256": "f83fefe7e247ca3c3610cbad38e2076fcc3cb34863215f70a742343d10511c28",
+    "pages": 6,
+    "only_page_2_changed": true,
+    "other_pages_text_and_pixels_identical": true,
+    "all_figures_and_tables_preserved": true,
+    "method": "PDF-only text patch because exact member editable source unavailable; candidate not promoted",
+    "approval_pending": true
+  },
+  "current_manifest": "SUBMISSION_MANIFEST_V3_R2_CURRENT.json",
+  "historical_manifest_preserved": true,
+  "scope": "Documentation-only; no new experiment, no grading estimate, no raw evidence published, no permission grant, no merge or submission.",
+  "protected": {
+    "main": "854a52e8b4f192fa8e40a6a7090e31599cefc054",
+    "report_changed": false,
+    "deck_changed": false,
+    "model_changed": false,
+    "code_changed": false,
+    "data_changed": false,
+    "results_changed": false,
+    "license_changed": false,
+    "main_changed": false
+  }
+}

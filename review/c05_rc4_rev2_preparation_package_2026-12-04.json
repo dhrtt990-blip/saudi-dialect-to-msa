@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-04",
+  "status": "successor_preparation_package_verified_not_final_submission",
+  "approved_pair_record": "review/c01_unified_revision_acceptance_2026-12-04.json",
+  "approved_pair_record_commit": "9f346cbd57e0409685e03a00b4eafb787363f57c",
+  "package": {
+    "name": "Travel_V3-R2_Submission_Readiness_RC4_Rev2_2026-12-04.zip",
+    "bytes": 468067,
+    "sha256": "6f71422960cea56ab7b06efc062254d3c6688ead562c610e9e0128578c6004de",
+    "entries": 9,
+    "checksums_verified": 8,
+    "crc_check": "passed",
+    "stored_locally": true,
+    "not_uploaded_to_shared_folder": true
+  },
+  "manifest": {
+    "name": "SUBMISSION_READINESS_MANIFEST_RC4_Rev2.json",
+    "sha256": "6b7afece8ad177fce7787cb22692d8270ed174a213e6c335979da9d762c60330",
+    "historical_manifest_unchanged": true
+  },
+  "changes": "Use exact approved C07-Rev3 PDF and Rev6 PPTX, update recording run sheet, submission links and QA checklist; preserve previous archive. Editable report and team links remain in restricted local preparation package; no private URLs in repository receipt.",
+  "pending": [
+    "All three members open exact new report and deck",
+    "Native slide playback check",
+    "Final 5–8 minute team recording and QA",
+    "Instructor-authorized marker access",
+    "Final package, final main SHA/CI and Blackboard submission"
+  ],
+  "frozen_main": "854a52e8b4f192fa8e40a6a7090e31599cefc054",
+  "main_changed": false,
+  "submission_completed": false
+}

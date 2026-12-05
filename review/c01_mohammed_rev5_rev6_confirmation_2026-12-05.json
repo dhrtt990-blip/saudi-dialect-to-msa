@@ -1,0 +1,62 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-05",
+  "finding": "C01",
+  "status": "mohammed_reported_rev5_rev6_explicit_approval_rev5_artifact_unavailable",
+  "basis": "Leader-relayed message signed Mohammed Alrashdi; original sender/message not independently inspected.",
+  "member": "Mohammed",
+  "reported_approval": {
+    "report": "Travel_V3-R2_Report_C07_Rev5.pdf",
+    "bytes": 270781,
+    "reference_sha256": "f83fefe7e247ca3c3610cbad38e2076fcc3cb34863215f70a742343d10511c28",
+    "sha_source": "Yasser's reference hash relayed by Mohammed, not a member-computed digest",
+    "deck": "Rev6",
+    "deck_sha256": "42b9851661fd5620af6e8ce4c7146ff922dd84dc20cda7378d8636e83d853b5b",
+    "explicit_approval": true,
+    "no_additional_technical_results_findings": true
+  },
+  "member_review_scope": {
+    "latency_provenance_clarification": true,
+    "controlled_marker_access_route": true,
+    "denominators": [
+      100,
+      90,
+      40,
+      60
+    ],
+    "human_correct": [
+      33,
+      44,
+      44
+    ],
+    "target_status": [
+      "not_met",
+      "not_met",
+      "met",
+      "met"
+    ],
+    "current_folder_reported_rev4_yasser_only": true,
+    "old_rev4_superseded_reported": true
+  },
+  "independent_readback": {
+    "rev5_exact_file_found": false,
+    "rev5_content_verified": false,
+    "rev6_provider_digest_and_size_verified": true,
+    "main_unchanged": true,
+    "current_pr": 25,
+    "prior_pr_head": "be78e5a252c6201f03834afaa2d38fb22a444f42"
+  },
+  "decision": "Count Mohammed's explicit reported approval of the named Rev5 and Rev6; do not claim approval of current Rev4 Yasser or independently verified Rev5 bytes. Yasser has reported approval of Rev5 and acceptance of Rev4. Musaad's Rev5 approval not yet received. Leader-approved current Rev4 Yasser remains active until Rev5 received, verified and adopted. No new scientific work. Marker access request sent; actual recipient access and recording remain unverified.",
+  "protected_state": {
+    "main": "854a52e8b4f192fa8e40a6a7090e31599cefc054",
+    "report_changed": false,
+    "deck_changed": false,
+    "code_changed": false,
+    "data_changed": false,
+    "results_changed": false,
+    "licence_changed": false,
+    "private_evidence_published": false,
+    "marker_access_changed": false,
+    "submission_completed": false
+  }
+}

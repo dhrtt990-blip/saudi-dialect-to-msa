@@ -1,0 +1,133 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-05",
+  "status": "approved_artifacts_delivery_preparation_not_submitted",
+  "supersedes_for_current_delivery": "SUBMISSION_MANIFEST_V3_R2.json (historical RC3, preserved unchanged)",
+  "technical_main": "854a52e8b4f192fa8e40a6a7090e31599cefc054",
+  "repository": "https://github.com/dhrtt990-blip/saudi-dialect-to-msa",
+  "report": {
+    "filename": "Travel_V3-R2_Report_C07_Rev5_Clarified_Approved.pdf",
+    "source_attachment_filename": "Travel_V3-R2_Report_C07_Rev5_Clarification_Candidate.pdf",
+    "sha256": "dd461c126474ade359907d7cf26c9b621cdc52fc9e990230c3f6016af42b642c",
+    "bytes": 871427,
+    "pages": 6,
+    "sections": 10,
+    "editable_source_supplied": false
+  },
+  "deck": {
+    "filename": "Travel_V3-R2_Diagram_and_Results_Rev6_Approved.pptx",
+    "sha256": "42b9851661fd5620af6e8ce4c7146ff922dd84dc20cda7378d8636e83d853b5b",
+    "bytes": 125244,
+    "unchanged": true
+  },
+  "preparation_package": {
+    "filename": "Travel_V3-R2_Submission_Readiness_RC4_Rev6_2026-12-05.zip",
+    "bytes": 906810,
+    "sha256": "2fd14aad0d96a36bc4fc1ec494c82b62233aa881aa5fec824d71d4a402057509",
+    "entries": 9,
+    "checksums_verified": 8,
+    "crc_check": "passed",
+    "stored_locally": true
+  },
+  "preparation_manifest": {
+    "filename": "SUBMISSION_READINESS_MANIFEST_RC4_Rev6.json",
+    "sha256": "db047314ce73dd5418530144a1e8a07e2ae3d89f0af279bef1f421afab0c8206"
+  },
+  "approval_record": "review/c01_rev5_clarified_leader_acceptance_2026-12-05.json",
+  "package_record": "review/c05_rc4_rev6_preparation_package_2026-12-05.json",
+  "model": {
+    "repository": "https://huggingface.co/saudi-dialect/d2m-qwen3-1.7b-lora",
+    "evaluated_adapter": "https://huggingface.co/saudi-dialect/d2m-qwen3-1.7b-lora/tree/main/travel-v3-r1",
+    "marker_access_verified": false
+  },
+  "results": {
+    "human_correct": [
+      33,
+      44,
+      44
+    ],
+    "automatic_pass": [
+      82,
+      88,
+      89
+    ],
+    "released": [
+      100,
+      100,
+      90
+    ],
+    "targets": {
+      "T1": "not_met",
+      "T2": "not_met",
+      "T3": "met",
+      "T4": "met"
+    },
+    "file": "results/v3_r2_final_scores.json",
+    "golden_sha256": "415f40b7e754b006709d13c92a7f1b2eabbacdb03f7cf3e1dec3f40d12f26e76"
+  },
+  "ci_checkpoints": [
+    {
+      "commit": "8f99ae13cccd33044aa94c60dd17797748a5f5ab",
+      "run": 47128657549,
+      "passed": 297,
+      "skipped": 1,
+      "scope": "historical reproduction audit"
+    },
+    {
+      "commit": "31df1f11ded7ef1a605a7490ceca35440adb9320",
+      "run": 47139219112,
+      "passed": 301,
+      "skipped": 1,
+      "scope": "historical PR16 post-merge"
+    },
+    {
+      "commit": "854a52e8b4f192fa8e40a6a7090e31599cefc054",
+      "run": 47342716151,
+      "passed": 316,
+      "skipped": 1,
+      "scope": "frozen technical main; separate golden validation test passed"
+    },
+    {
+      "commit": "22218a1d308f425a651c2f89c55141cef55ff10d",
+      "run": 47454426417,
+      "conclusion": "success",
+      "scope": "historical PR25 head; not current after subsequent documentation changes"
+    },
+    {
+      "commit": "5bf2edd33a0978dd7a61ea705e06df7606c0f36f",
+      "run": 47512673002,
+      "conclusion": "success",
+      "scope": "CI #116 historical documentation head; final head recheck required"
+    }
+  ],
+  "qualifications": {
+    "training_pair": "Report now expressly says illustrative and unverified retained membership; full valid JSONL example in docs/TRAINING_FORMAT_EXAMPLE.md.",
+    "benchmark": "Report explicitly distinguishes provisional carried-over 33/41/41 from adjudicated 33/44/44, not an independent final R1 human evaluation.",
+    "licence": "Upstream rights unresolved; existing team-held rights scope unchanged.",
+    "latency": "Contemporaneous script digest limitation restored in report.",
+    "access": "Request procedure restored; instructor request already sent; actual marker access still unverified.",
+    "hash_reconciliation": {
+      "previous_candidate_record_sha256": "3299274e35715d3239ad76621656cd565a60a2620481a82ab0e8094e706b8d8b",
+      "previous_candidate_record_bytes": 846327,
+      "actual_retrieved_attachment_differs_from_prior_record": true,
+      "explanation": "Prior recorded digest/size do not match the actual latest PDF attachment. No cause asserted. Recovered the latest displayed candidate attachment by exact file reference, independently recomputed its hash and compared actual PDF with approved Rev5. Use the verified actual attachment digest, not the earlier stale digest. Historical receipt preserved."
+    }
+  },
+  "training_example": "docs/TRAINING_FORMAT_EXAMPLE.md (illustrative; not verified retained row)",
+  "member_status": {
+    "leader": "approved clarified version",
+    "yasser": "previous Rev5 and unchanged Rev6 approval",
+    "mohammed": "previous Rev5 and unchanged Rev6 approval",
+    "musaad": "reported review of prior Rev5 and Rev6; requested corrections; explicit final approval not received"
+  },
+  "gates": {
+    "marker_request_sent": true,
+    "marker_access_verified": false,
+    "final_video_verified": false,
+    "main_consolidation_merged": false,
+    "blackboard_submitted": false
+  },
+  "deadline": "2026-12-14T23:59:00+03:00",
+  "private_evidence_publication": false,
+  "previous_report_sha256": "f83fefe7e247ca3c3610cbad38e2076fcc3cb34863215f70a742343d10511c28"
+}

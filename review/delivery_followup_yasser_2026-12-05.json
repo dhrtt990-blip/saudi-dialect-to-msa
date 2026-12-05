@@ -1,0 +1,61 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-05",
+  "status": "delivery_followup_partially_completed",
+  "basis": "Leader requested execution of Yasser's six follow-up steps; member message relayed in conversation.",
+  "report": {
+    "current": "Travel_V3-R2_Report_C07_Rev4_Yasser_Approved.pdf",
+    "sha256": "4db4c4ab43c2ee399b0d34c6bca4ae23429bb1d718962052214e666e08bc68ec",
+    "candidate_rev5": {
+      "reported_bytes": 270781,
+      "reported_sha256": "f83fefe7e247ca3c3610cbad38e2076fcc3cb34863215f70a742343d10511c28",
+      "file_available": false,
+      "verified": false,
+      "approved": false
+    },
+    "decision": "Keep current leader-approved exact Rev4, also accepted by Yasser in relayed statement. No candidate promotion before receiving and verifying actual PDF."
+  },
+  "folder": {
+    "old_rev4_renamed": "SUPERSEDED_Travel_V3-R2_Report_C07_Rev4_Approved.pdf",
+    "bytes_permissions_parent_unchanged": true,
+    "previous_artifacts_retained": true,
+    "current_report_and_rev6_unchanged": true
+  },
+  "documentation": {
+    "guide_commit": "336961c67121b7c8a7b43edf78ab4287d4aed37f",
+    "plan_commit": "8abd8f62bcbee325f905eb3d2c98ef75dab0c707",
+    "scope": "Rev6 active instructions; historical Rev4 references retained as historical; recording target and exact model path; no code changes."
+  },
+  "instructor": {
+    "draft_prepared": true,
+    "recipient_grounded_in_course_lecture_title_page": true,
+    "sent": false,
+    "rev5_attachment_available": false,
+    "marker_email_confirmed": false,
+    "marker_access_verified": false
+  },
+  "team": {
+    "yasser_reported_both_rev4_and_rev5_acceptable": true,
+    "yasser_recording_ready_reported": true,
+    "mohammed_current_confirmation_pending": true,
+    "musaad_current_confirmation_pending": true,
+    "proposed_recording_dates": [
+      "2026-12-07",
+      "2026-12-08"
+    ],
+    "confirmed_meeting": false
+  },
+  "delivery": {
+    "video_verified": false,
+    "final_submission": false,
+    "final_main_ci_recheck_required": true
+  },
+  "protected": {
+    "main": "854a52e8b4f192fa8e40a6a7090e31599cefc054",
+    "results_changed": false,
+    "code_changed": false,
+    "data_changed": false,
+    "licence_changed": false,
+    "private_evidence_published": false
+  }
+}

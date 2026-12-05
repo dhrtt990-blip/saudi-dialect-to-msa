@@ -1,0 +1,118 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-04",
+  "finding": "C01",
+  "status": "yasser_readback_confirmed_approval_conditional_19_findings_reviewed",
+  "basis": "Leader-relayed member review of C07 PDF and Rev4 PPTX; identity inferred as Yasser from contribution references; original message not independently inspected.",
+  "member": {
+    "name": "Yasser",
+    "opened_report_and_deck_reported": true,
+    "arithmetic_crosschecks_reported": true,
+    "unconditional_approval": false,
+    "conditions_pending": true
+  },
+  "artifacts": {
+    "report_sha256": "bdf2de9a768b65f454415eb120a3ccbc4b14f8c2217ede3542d07f0bcf6df5bf",
+    "deck_sha256": "d333970819a9674b48e9d7c8651383d8e5834c3c9b67e69c40192657a7c41036"
+  },
+  "findings": [
+    {
+      "id": 1,
+      "assessment": "Valid access limitation. Existing restricted C04 evidence and authorized marker access required; do not publish private judgments, predictions or logs merely because team data has a licence. Explain reproducibility boundary; private access remains unresolved."
+    },
+    {
+      "id": 2,
+      "assessment": "Remove candidate wording only in new approved revision; separate governance status from scientific limitations. Do not imply recording/access/submission complete; preserve evidence limitations."
+    },
+    {
+      "id": 3,
+      "assessment": "Direct row-by-row comparison at R1 freeze 51127bdfb65a19adb763501d139515dd4479ff27 and current R2: all 100 IDs, source, reference, must_keep and missing fields identical, label counts per row equal; 274 reworded labels in 96 rows. Label wording can affect human ratings; automatic counts 82/88/89 and releases 100/100/90 unchanged; R1 public summary human correctness null/pending, carried-over historical checkpoint 33/41/41 provisional vs final 33/44/44. Do not claim human scores unchanged."
+    },
+    {
+      "id": 4,
+      "assessment": "Confirmed wording ambiguity; clarify 40 problematic among 90 releases; no numerical change."
+    },
+    {
+      "id": 5,
+      "assessment": "Correct above and remove audit-style wording; keep historical measurement and missing contemporaneous digest limitation in concise report or referenced evidence."
+    },
+    {
+      "id": 6,
+      "assessment": "Strengthen metric rationale and compress internal audit identifiers; retain counts/agreement/assistance and no fresh inference."
+    },
+    {
+      "id": 7,
+      "assessment": "Expand t013 trace using actual saved outcome; avoid unsupported claim that must_keep is nonempty; t013 must_keep empty."
+    },
+    {
+      "id": 8,
+      "assessment": "Clarify R1 trained adapter reused for R2 relabelled benchmark and saved predictions."
+    },
+    {
+      "id": 9,
+      "assessment": "Verified actual t010 full prediction (released OK, no source facts extracted, no repair) and final adjudicated row jf92ba4dbbb5d, both meaning_changed and fact 3 lost. Use this real golden failure. Preserve original safety classes 8/2/2; explicitly count four semantic failures across resisted-changed and failed categories, not four attack successes."
+    },
+    {
+      "id": 10,
+      "assessment": "Actual retained synthetic row not verified; use only a hash-verified retained row or accurately labelled illustrative JSON with exact training prompt from training commit. No unverified retained-row claim."
+    },
+    {
+      "id": 11,
+      "assessment": "Clarify placeholders or move detailed preservation statement to evidence record."
+    },
+    {
+      "id": 12,
+      "assessment": "Remove procedural access sentence and normalize member-confirmed wording; retain contributions and AI tool disclosure."
+    },
+    {
+      "id": 13,
+      "assessment": "Round presentation values without changing source values; retain meaningful small times and units."
+    },
+    {
+      "id": 14,
+      "assessment": "Consolidate repeated licensing caveat while retaining uncertainty and attribution."
+    },
+    {
+      "id": 15,
+      "assessment": "All seven exact licensed script blobs checked at frozen current main and match scoped MIT grant. Other code is not covered by this grant; no blanket licence or new grant."
+    },
+    {
+      "id": 16,
+      "assessment": "Add exact T1–T4 thresholds with units and observed values; retain T1/T2 not met."
+    },
+    {
+      "id": 17,
+      "assessment": "Clarify denominator 100 for system table, T2 90, T4 40/60."
+    },
+    {
+      "id": 18,
+      "assessment": "Label primary metric adjudicated human-correct / 100."
+    },
+    {
+      "id": 19,
+      "assessment": "Arabic wrapping visible in Rev4 PDF extraction; re-layout date phrase and T4 box and visually check actual PPTX render and intended player. No live native rendering claim."
+    }
+  ],
+  "video": "Use 5–8 minute formal submission table, target 7 minutes.",
+  "verified_sources": {
+    "r1_summary": "results/public_v3_r1_summary.json",
+    "r2_scores": "results/v3_r2_final_scores.json",
+    "linkage": "review/v3_r2_linkage.json",
+    "error_analysis": "docs/ERROR_ANALYSIS_V3_R2.md",
+    "license_scope": "docs/CODE_LICENSE_SCOPE.md",
+    "private_full_predictions_sha256": "de1d4d533d8d2f1600b70bdb1eb100625f5881b564c0148ce156370dc14bc4fe",
+    "private_final_judgments_sha256": "9ccf667e4f01eb2adaa32915e53be6876b701e9f30e182556e26aceaa7311a1d"
+  },
+  "decision": "Review accepted as conditional feedback only; propose separate C07 successor report and Rev5 deck after leader approval, maintain frozen experiment, current main, historical artifacts and restricted evidence. Recheck exact revised versions with members. No grade estimate.",
+  "protected_state": {
+    "main": "854a52e8b4f192fa8e40a6a7090e31599cefc054",
+    "code_changed": false,
+    "data_changed": false,
+    "results_changed": false,
+    "report_changed": false,
+    "deck_changed": false,
+    "license_changed": false,
+    "private_evidence_published": false,
+    "submission": false
+  }
+}

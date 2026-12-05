@@ -1,0 +1,43 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-05",
+  "status": "rc4_rev4_preparation_package_verified_not_final_submission",
+  "approval_record": "review/c01_yasser_report_leader_acceptance_2026-12-05.json",
+  "approval_commit": "3b9ee944faa2ddbb859c70e601808033a1c6216c",
+  "package": {
+    "filename": "Travel_V3-R2_Submission_Readiness_RC4_Rev4_2026-12-05.zip",
+    "bytes": 324312,
+    "sha256": "8949f963e882c1b2f6175eafc87e7ce7e2aa1d080b89c7c51e38920e7c137969",
+    "entries": 9,
+    "checksums_verified": 8,
+    "crc_check": "passed",
+    "stored_locally": true,
+    "shared_upload": false
+  },
+  "manifest": {
+    "filename": "SUBMISSION_READINESS_MANIFEST_RC4_Rev4.json",
+    "sha256": "a46d261927cf3dedd4f04ce36a465c1b3a029f2cc24975300b7aed1d0366a326"
+  },
+  "report": {
+    "filename": "Travel_V3-R2_Report_C07_Rev4_Yasser_Approved.pdf",
+    "sha256": "4db4c4ab43c2ee399b0d34c6bca4ae23429bb1d718962052214e666e08bc68ec",
+    "exact_member_pdf": true,
+    "editable_source_supplied": false
+  },
+  "deck": {
+    "sha256": "42b9851661fd5620af6e8ce4c7146ff922dd84dc20cda7378d8636e83d853b5b",
+    "unchanged": true
+  },
+  "previous_zip_preserved": true,
+  "previous_docx_preserved_in_previous_archive_not_misrepresented_as_current_source": true,
+  "qualifications_documented": "03_Leader_Private_QA/Report_Evidence_Qualifications.md",
+  "remaining": [
+    "Notify members of exact adopted file; no inferred member approvals",
+    "Actual team recording and playback QA",
+    "Coordinate instructor-authorized marker access to gated adapter and controlled C04 evidence",
+    "Final four-item submission manifest, main SHA/CI and Blackboard receipt"
+  ],
+  "frozen_main": "854a52e8b4f192fa8e40a6a7090e31599cefc054",
+  "main_changed": false,
+  "submission_completed": false
+}

@@ -1,0 +1,50 @@
+{
+  "schema_version": 1,
+  "recorded_date": "2026-12-04",
+  "finding": "C01",
+  "status": "member_readback_partially_confirmed",
+  "basis": "Confirmation text attributed to Musaad, relayed by project leader in project conversation; original sender account and message timestamp not independently inspected.",
+  "reviewed_artifacts": {
+    "report": {
+      "name": "Travel_V3-R2_Report_C07_Approved.pdf",
+      "sha256": "bdf2de9a768b65f454415eb120a3ccbc4b14f8c2217ede3542d07f0bcf6df5bf",
+      "bytes": 291195
+    },
+    "slides": {
+      "name": "Travel_V3-R2_Diagram_and_Results_Rev4.pptx",
+      "sha256": "d333970819a9674b48e9d7c8651383d8e5834c3c9b67e69c40192657a7c41036",
+      "bytes": 269613
+    }
+  },
+  "verification": {
+    "provider_digest_readback_matches": true,
+    "team_only_permissions_verified": true,
+    "member_local_file_digest_independently_verified": false
+  },
+  "members": {
+    "leader": {
+      "approval_record": "review/c07_academic_documentation_acceptance_2026-12-04.json",
+      "approval": true
+    },
+    "musaad": {
+      "confirmation_received": true,
+      "report_opened_and_reviewed_reported": true,
+      "rev4_pptx_opened_and_reviewed_reported": true,
+      "own_contributions_reviewed_reported": true,
+      "results_cross_checked_against_available_record_reported": true,
+      "methodological_limitations_and_t1_t2_not_met_acknowledged": true,
+      "no_new_corrective_comments_reported": true,
+      "approval_reported": true
+    },
+    "yasser": {
+      "confirmation_pending": true
+    },
+    "mohammed": {
+      "confirmation_pending": true
+    }
+  },
+  "scope": "Approval/readback statements, not fresh scientific evaluation or independent verification of member device bytes. Preserve original message privately. C01 not fully closed.",
+  "frozen_main": "854a52e8b4f192fa8e40a6a7090e31599cefc054",
+  "main_changed": false,
+  "final_submission": false
+}
