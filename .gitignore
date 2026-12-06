@@ -27,6 +27,7 @@ logs/
 # Corpus-derived training files are rebuilt by `python -m src.data_prep`; the report next to them is committed.
 data/processed/*.jsonl
 data/processed_v3_r1/
+data/processed_v3_r2/
 
 # Per-example outputs and rating sheets stay in the private team bundle
 # (docs/START_TRAVEL_V3_R2.md, step 5). The public record is results/public_*.json and review/.

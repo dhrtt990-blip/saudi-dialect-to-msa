@@ -20,7 +20,7 @@ Before: 322 fact-label entries; candidate: 335. Both have 100 rows and 40 rows w
 
 Two other observed scope issues (t068, receipt/email and t080, father's illness) are not part of this 11-row patch and remain unchanged, with semantic assessment required. The original 11-case report is still needed for an exact reconciliation. This technical candidate is not a retroactively team-signed gold, a frozen active benchmark or evidence of V3 model performance.
 
-- Candidate: [JSONL](../data/golden_v3_r1_candidate.jsonl), SHA-256 `e1dbff1b7a8045dc061a622b1233d2ccee8ef4b5901202a2f6391e9c906ef8e6`.
+- Candidate: [JSONL](https://github.com/dhrtt990-blip/saudi-dialect-to-msa/blob/bb4b3e358969bceae47fc6369d8a46c31115abaa/data/golden_v3_r1_candidate.jsonl), SHA-256 `e1dbff1b7a8045dc061a622b1233d2ccee8ef4b5901202a2f6391e9c906ef8e6`.
 - [Change log CSV](../review/v3_r1_technical_changes.csv), [manifest](../review/v3_r1_revision_manifest.json).
 - Validate with `python -m src.validate_golden data/golden_v3_r1_candidate.jsonl` and `python -m pytest -q tests/test_golden_v3_r1_candidate.py`.
 - Before activation: reconcile original 11 cases, record explicit approval of the exact candidate and freeze commit, confirm split isolation, then run new evaluation. Never reuse V2.2 scores as V3 scores.

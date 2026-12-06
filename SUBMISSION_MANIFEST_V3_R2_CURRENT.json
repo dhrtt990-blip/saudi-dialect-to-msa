@@ -101,7 +101,7 @@
     }
   ],
   "qualifications": {
-    "training_pair": "Report now expressly says illustrative and unverified retained membership; full valid JSONL example in docs/TRAINING_FORMAT_EXAMPLE.md.",
+    "training_pair": "The approved PDF records the earlier membership uncertainty. The 6 December readback found this exact JSON object once in the original, hash-verified training split at line 5114. See docs/TRAINING_FORMAT_EXAMPLE.md.",
     "benchmark": "Report explicitly distinguishes provisional carried-over 33/41/41 from adjudicated 33/44/44, not an independent final R1 human evaluation.",
     "licence": "Upstream rights unresolved; existing team-held rights scope unchanged.",
     "latency": "Contemporaneous script digest limitation restored in report.",
@@ -113,18 +113,24 @@
       "explanation": "Prior recorded digest/size do not match the actual latest PDF attachment. No cause asserted. Recovered the latest displayed candidate attachment by exact file reference, independently recomputed its hash and compared actual PDF with approved Rev5. Use the verified actual attachment digest, not the earlier stale digest. Historical receipt preserved."
     }
   },
-  "training_example": "docs/TRAINING_FORMAT_EXAMPLE.md (illustrative; not verified retained row)",
+  "training_example": "docs/TRAINING_FORMAT_EXAMPLE.md (synthetic example verified in the archived training split, 6 December)",
   "member_status": {
     "leader": "approved clarified version",
     "yasser": "previous Rev5 and unchanged Rev6 approval",
     "mohammed": "previous Rev5 and unchanged Rev6 approval",
     "musaad": "reported review of prior Rev5 and Rev6; requested corrections; explicit final approval not received"
   },
+  "documentation_merge_readback": {
+    "date": "2026-12-06",
+    "main": "23ef66682ad98ac541d121dda78f7d44479dcf40",
+    "post_merge_ci_run": 47514102230,
+    "conclusion": "success"
+  },
   "gates": {
     "marker_request_sent": true,
     "marker_access_verified": false,
     "final_video_verified": false,
-    "main_consolidation_merged": false,
+    "main_consolidation_merged": true,
     "blackboard_submitted": false
   },
   "deadline": "2026-12-14T23:59:00+03:00",
